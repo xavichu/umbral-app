@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P(A|B) no es P(B|A): el error de la probabilidad condicionada | UMBRAL</title>
+<meta name="description" content="Un test fiable al 95 % y un positivo no significan un 95 % de estar enfermo. Cómo usar el teorema de Bayes sin confundir las condicionadas.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/probabilidad-condicionada-al-reves.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="P(A|B) no es P(B|A): el error de la probabilidad condicionada | UMBRAL">
+<meta property="og:description" content="Un test fiable al 95 % y un positivo no significan un 95 % de estar enfermo. Cómo usar el teorema de Bayes sin confundir las condicionadas.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/probabilidad-condicionada-al-reves.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/icon-512.png">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "P(A|B) no es P(B|A): el error de la probabilidad condicionada", "description": "Un test fiable al 95 % y un positivo no significan un 95 % de estar enfermo. Cómo usar el teorema de Bayes sin confundir las condicionadas.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>P(A|B) no es P(B|A): el error de la probabilidad condicionada</h1>
+
+<p>Confundir <span class="math">P(A|B)</span> con <span class="math">P(B|A)</span> es uno de los errores más frecuentes en Estadística y Bioestadística, y también uno de los más peligrosos fuera del aula.</p>
+<h2>Un ejemplo con números</h2>
+<p>Una enfermedad afecta al 1 % de la población. Un test da positivo en el 95 % de los enfermos y, por error, en el 5 % de los sanos. Si alguien da positivo, ¿qué probabilidad tiene de estar enfermo?</p>
+<p>La respuesta intuitiva es 95 %, pero eso es <span class="math">P(positivo | enfermo)</span>. Lo que preguntan es <span class="math">P(enfermo | positivo)</span>.</p>
+<h2>Con el teorema de Bayes</h2>
+<p>Probabilidad total de dar positivo: <span class="math">P(+) = 0,01·0,95 + 0,99·0,05 = 0,0095 + 0,0495 = 0,059</span>.</p>
+<p>Entonces <span class="math">P(enfermo | +) = 0,0095 / 0,059 ≈ 0,16</span>. Solo un 16 %: como la enfermedad es rara, la mayoría de los positivos son falsos positivos.</p>
+<div class="note"><strong>Regla:</strong> <span class="math">P(A|B) = P(B|A)·P(A) / P(B)</span>. Las dos condicionadas solo coinciden si <span class="math">P(A) = P(B)</span>.</div>
+<h2>Cómo evitarlo</h2>
+<ul><li>Lee la pregunta y escribe qué se sabe ya («dado que…»): eso va detrás de la barra.</li>
+<li>Dibuja un árbol o imagina 10 000 personas y cuenta casos: 100 enfermas, 95 positivos entre ellas, 495 positivos entre las sanas.</li></ul>
+
+<h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/estadistica.html">Estadística</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/id6837676410">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/JTySGGSJ">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/id6837676410">App Store</a><br><a href="https://testflight.apple.com/join/JTySGGSJ">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>
