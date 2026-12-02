@@ -1,6 +1,8 @@
 name: Revisar enlaces rotos
 
 # Cada mes (día 1) y a mano: comprueba los enlaces de la web, el README y el contenido abierto.
+# Excluidos: App Store y TestFlight (bloquean robots), Procomún (devuelve 500 a robots aunque las fichas funcionan)
+# e INE (cadena de certificados que lychee no reconoce). Esos se revisan a mano en la revisión mensual.
 on:
   schedule:
     - cron: '17 6 1 * *'
@@ -24,6 +26,8 @@ jobs:
             --exclude 'testflight\.apple\.com'
             --exclude 'apps\.apple\.com'
             --exclude 'mailto:'
+            --exclude 'procomun\.intef\.es'
+            --exclude 'www\.ine\.es'
             --root-dir ${{ github.workspace }}
             './**/*.html' README.md 'contenido/*.json' 'contenido/*.md'
           output: lychee-informe.md
