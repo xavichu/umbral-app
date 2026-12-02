@@ -1,0 +1,4532 @@
+{
+ "format": "umbral.package/1",
+ "id": "proporciones",
+ "version": "1.0.0",
+ "defaultLanguage": "es",
+ "languages": [
+  "es"
+ ],
+ "title": "Razonamiento proporcional",
+ "objective": "Resolver sin ayuda problemas de razones, proporcionalidad directa e inversa, porcentajes y escalas en contextos nuevos, y explicar por qué el método funciona.",
+ "summary": {
+  "es": "Razones, proporciones, porcentajes, proporcionalidad inversa y escalas.",
+  "en": "Ratios, proportions, percentages, inverse proportion and scales."
+ },
+ "symbol": "scalemass",
+ "level": "eso",
+ "grades": {
+  "es": "1.º–2.º ESO",
+  "en": "Ages 12–14"
+ },
+ "diagnostic": [
+  "fr.equivChoice",
+  "ra.mezcla",
+  "eq.completa",
+  "co.esProp",
+  "rt.directa",
+  "rt.error",
+  "pc.descuento",
+  "ra.explica"
+ ],
+ "priorKnowledge": [
+  {
+   "es": "Multiplicar y dividir con números decimales sencillos.",
+   "en": "Multiply and divide simple decimals."
+  },
+  {
+   "es": "Entender una fracción como reparto o división (lo comprobamos en «Fracciones y división»).",
+   "en": "Understand a fraction as sharing or division (we check it in “Fractions and division”)."
+  }
+ ],
+ "misconceptions": {
+  "aditivo": {
+   "label": "Sumar la diferencia en lugar de multiplicar (razonamiento aditivo)",
+   "review": "equivalentes"
+  },
+  "invertida": {
+   "label": "Invertir la relación entre magnitudes",
+   "review": "constante"
+  },
+  "directaEnInversa": {
+   "label": "Tratar como directa una proporcionalidad inversa",
+   "review": "reglaTres"
+  },
+  "porcentajeBase": {
+   "label": "Aplicar el porcentaje sobre la base equivocada",
+   "review": "porcentajes"
+  },
+  "porcentajeSuma": {
+   "label": "Sumar o restar porcentajes sucesivos",
+   "review": "porcentajes"
+  },
+  "unidades": {
+   "label": "Conversión de unidades (cm, m, km)"
+  },
+  "fraccionSuma": {
+   "label": "Sumar numerador y denominador para obtener fracciones equivalentes",
+   "review": "fracciones"
+  },
+  "diferenciaRazon": {
+   "label": "Comparar razones por diferencias",
+   "review": "equivalentes"
+  },
+  "noOrigen": {
+   "label": "Considerar proporcional una relación que no pasa por el origen"
+  },
+  "valorUnitario": {
+   "label": "Confundir el valor unitario (qué se divide entre qué)",
+   "review": "constante"
+  }
+ },
+ "scenarios": {
+  "direct": [
+   {
+    "interest": "cocina",
+    "setup": "Una receta de bizcocho para {a} personas lleva {b} g de harina.",
+    "ask": "¿Cuánta harina hace falta para {c} personas?",
+    "unit": "g",
+    "perUnit": "por persona",
+    "rates": [
+     30,
+     40,
+     45,
+     50,
+     60
+    ],
+    "aValues": [
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "interest": "deporte",
+    "setup": "A ritmo constante, Lucía recorre {b} m en {a} minutos.",
+    "ask": "¿Cuántos metros recorre en {c} minutos?",
+    "unit": "m",
+    "perUnit": "por minuto",
+    "rates": [
+     150,
+     180,
+     200,
+     220,
+     250
+    ],
+    "aValues": [
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "interest": "musica",
+    "setup": "Todas las canciones de un disco duran lo mismo: {a} canciones suman {b} minutos.",
+    "ask": "¿Cuántos minutos suman {c} canciones?",
+    "unit": "min",
+    "perUnit": "por canción",
+    "rates": [
+     3,
+     3.5,
+     4,
+     4.5
+    ],
+    "aValues": [
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "interest": "videojuegos",
+    "setup": "En un juego, {a} gemas se cambian por {b} monedas.",
+    "ask": "¿Cuántas monedas te dan por {c} gemas?",
+    "unit": "monedas",
+    "perUnit": "por gema",
+    "rates": [
+     12,
+     15,
+     20,
+     25
+    ],
+    "aValues": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "interest": "viajes",
+    "setup": "Un tren que va a velocidad constante recorre {b} km en {a} horas.",
+    "ask": "¿Cuántos kilómetros recorre en {c} horas?",
+    "unit": "km",
+    "perUnit": "por hora",
+    "rates": [
+     80,
+     90,
+     110,
+     120
+    ],
+    "aValues": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "interest": "dinero",
+    "setup": "{a} kg de manzanas cuestan {b} €.",
+    "ask": "¿Cuánto cuestan {c} kg?",
+    "unit": "€",
+    "perUnit": "por kilo",
+    "rates": [
+     1.5,
+     1.8,
+     2.2,
+     2.5
+    ],
+    "aValues": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "interest": "ciencia",
+    "setup": "Un grifo vierte {b} litros de agua en {a} minutos, siempre al mismo ritmo.",
+    "ask": "¿Cuántos litros vierte en {c} minutos?",
+    "unit": "L",
+    "perUnit": "por minuto",
+    "rates": [
+     6,
+     8,
+     12,
+     15
+    ],
+    "aValues": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "interest": "arte",
+    "setup": "Para un tono de verde se mezclan {a} partes de azul con {b} partes de amarillo.",
+    "ask": "Si usas {c} partes de azul, ¿cuántas partes de amarillo necesitas para el mismo tono?",
+    "unit": "partes",
+    "perUnit": "por cada parte de azul",
+    "rates": [
+     1.5,
+     2,
+     2.5,
+     3
+    ],
+    "aValues": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "setup": "Una impresora imprime {b} páginas en {a} minutos.",
+    "ask": "¿Cuántas páginas imprime en {c} minutos?",
+    "unit": "páginas",
+    "perUnit": "por minuto",
+    "rates": [
+     12,
+     15,
+     18,
+     20
+    ],
+    "aValues": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "inverse": [
+   {
+    "setup": "{a} pintores, trabajando al mismo ritmo, tardan {b} días en pintar una nave.",
+    "ask": "¿Cuántos días tardarían {c} pintores?",
+    "unit": "días",
+    "products": [
+     12,
+     24,
+     36,
+     48,
+     60
+    ],
+    "candidates": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     12
+    ]
+   },
+   {
+    "interest": "viajes",
+    "setup": "A {a} km/h, un trayecto dura {b} horas.",
+    "ask": "¿Cuánto duraría el mismo trayecto a {c} km/h?",
+    "unit": "h",
+    "products": [
+     240,
+     360,
+     480
+    ],
+    "candidates": [
+     40,
+     60,
+     80,
+     120
+    ]
+   },
+   {
+    "interest": "cocina",
+    "setup": "Una tarta se corta en {a} porciones iguales de {b} g cada una.",
+    "ask": "¿Cuántos gramos tendría cada porción si se corta en {c} porciones iguales?",
+    "unit": "g",
+    "products": [
+     960,
+     1200,
+     1440
+    ],
+    "candidates": [
+     4,
+     6,
+     8,
+     10,
+     12,
+     16
+    ]
+   },
+   {
+    "interest": "videojuegos",
+    "setup": "Un botín se reparte a partes iguales: con {a} jugadores, cada uno recibe {b} monedas.",
+    "ask": "¿Cuántas monedas recibe cada uno si son {c} jugadores?",
+    "unit": "monedas",
+    "products": [
+     120,
+     240,
+     360
+    ],
+    "candidates": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10
+    ]
+   },
+   {
+    "interest": "deporte",
+    "setup": "{a} voluntarios preparan la pista de una carrera en {b} horas.",
+    "ask": "¿Cuántas horas tardarían {c} voluntarios trabajando al mismo ritmo?",
+    "unit": "h",
+    "products": [
+     12,
+     24,
+     36
+    ],
+    "candidates": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     12
+    ]
+   },
+   {
+    "interest": "ciencia",
+    "setup": "Con {a} grifos iguales abiertos, un depósito se llena en {b} horas.",
+    "ask": "¿En cuántas horas se llenaría con {c} grifos?",
+    "unit": "h",
+    "products": [
+     24,
+     36,
+     48
+    ],
+    "candidates": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     12
+    ]
+   }
+  ]
+ },
+ "units": [
+  {
+   "id": "fracciones",
+   "title": "Fracciones y división",
+   "short": "Una fracción es un reparto y una parte de un todo",
+   "goal": "Hoy podrás interpretar una fracción como un reparto y obtener fracciones equivalentes multiplicando, no sumando.",
+   "prerequisites": [],
+   "explanation": [
+    "Una fracción a/b puede leerse como «a repartido entre b»: 3/4 es lo que recibe cada persona si se reparten 3 pizzas entre 4.",
+    "Dos fracciones son equivalentes si representan la misma cantidad. Se obtienen multiplicando (o dividiendo) numerador y denominador por el mismo número: 2/3 = 4/6 = 6/9.",
+    "Sumar lo mismo arriba y abajo no conserva la cantidad: 1/2 no es igual a 2/3."
+   ],
+   "deeper": "Formalmente, a/b = c/d si y solo si a·d = b·c (productos cruzados). Esta igualdad es la base de toda la proporcionalidad.",
+   "alternative": "Piensa en una tableta de chocolate partida en 3 trozos: si comes 2, comes 2/3. Si cada trozo se parte por la mitad, hay 6 trozos y has comido 4: 4/6. Has comido lo mismo; solo has cortado más fino.",
+   "diagram": {
+    "type": "fractionBars",
+    "num": 2,
+    "den": 3,
+    "factor": 2
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "¿Qué fracción con denominador 12 equivale a 3/4?",
+    "steps": [
+     "El denominador pasa de 4 a 12: se ha multiplicado por 3.",
+     "El numerador se multiplica por lo mismo: 3 × 3 = 9.",
+     "Comprobación: 9 ÷ 12 = 0,75 y 3 ÷ 4 = 0,75."
+    ],
+    "answer": "9/12"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿cómo sabes si dos fracciones son equivalentes? Escribe una forma de comprobarlo.",
+    "keyPoints": [
+     "Representan la misma cantidad.",
+     "Se multiplica o divide arriba y abajo por el mismo número.",
+     "Al dividir dan el mismo decimal (o los productos cruzados coinciden)."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "misma",
+       "label": "Representan la misma cantidad",
+       "anyOf": [
+        "misma cantidad",
+        "mismo valor",
+        "lo mismo",
+        "igual cantidad",
+        "mismo decimal",
+        "mismo resultado",
+        "misma parte",
+        "equivalen",
+        "valen",
+        "igual",
+        "mitad",
+        "no cambia el valor",
+        "misma porcion",
+        "mismo trozo"
+       ]
+      },
+      {
+       "id": "mult",
+       "label": "Se multiplica o divide numerador y denominador",
+       "anyOf": [
+        "multiplic",
+        "divid",
+        "simplific",
+        "amplific"
+       ]
+      },
+      {
+       "id": "mismo",
+       "label": "Por el mismo número arriba y abajo",
+       "anyOf": [
+        "mismo numero",
+        "por el mismo",
+        "entre el mismo",
+        "mismo factor",
+        "arriba y abajo",
+        "numerador y denominador",
+        "el de arriba y el de abajo",
+        "los dos numeros",
+        "a los dos"
+       ],
+       "patterns": [
+        "(divid|multiplic)\\w*\\s+(\\w+\\s+){0,3}\\d+ y (el )?\\d+ (entre|por) (el )?\\d+",
+        "\\bpor (\\d+) entre \\1\\b"
+       ],
+       "required": true
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Sumar arriba y abajo",
+       "allOf": [
+        "sum",
+        "arriba"
+       ],
+       "correction": "Sumar lo mismo al numerador y al denominador cambia la cantidad: 1/2 = 0,5 pero 2/3 ≈ 0,67.",
+       "unless": [
+        "no se puede sumar",
+        "no sumar",
+        "no vale sumar",
+        "no se suma",
+        "sumar no"
+       ],
+       "id": "sumar-arriba-abajo",
+       "alsoAllOf": [
+        [
+         "sum",
+         "numerador"
+        ],
+        [
+         "sum",
+         "mismo"
+        ]
+       ]
+      }
+     ],
+     "followUp": "¿Qué pasa con 1/2 si sumas 1 arriba y abajo? ¿Sigue siendo la misma cantidad?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "misma",
+       "label": "They represent the same amount",
+       "anyOf": [
+        "same amount",
+        "same value",
+        "same quantity",
+        "same part",
+        "same size",
+        "equal",
+        "equivalent",
+        "half"
+       ]
+      },
+      {
+       "id": "mult",
+       "label": "Multiply or divide the numerator and the denominator",
+       "anyOf": [
+        "multipl",
+        "divid",
+        "simplif"
+       ]
+      },
+      {
+       "id": "mismo",
+       "label": "By the same number on top and bottom",
+       "anyOf": [
+        "same number",
+        "top and bottom",
+        "numerator and denominator",
+        "by the same",
+        "both numbers",
+        "same factor"
+       ],
+       "patterns": [
+        "(divid|multipl)\\w*\\s+(\\w+\\s+){0,3}\\d+ and \\d+ by \\d+",
+        "\\bpor (\\d+) entre \\1\\b"
+       ],
+       "required": true
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "sumar-arriba-abajo",
+       "label": "Adding to top and bottom",
+       "allOf": [
+        "add",
+        "top"
+       ],
+       "correction": "Adding the same amount to the numerator and the denominator changes the amount: 1/2 = 0.5 but 2/3 ≈ 0.67.",
+       "alsoAllOf": [
+        [
+         "add",
+         "numerator"
+        ],
+        [
+         "add",
+         "same"
+        ],
+        [
+         "add",
+         "both"
+        ]
+       ]
+      }
+     ],
+     "followUp": "What happens to 1/2 if you add 1 to the top and to the bottom? Is it still the same amount?"
+    }
+   },
+   "hints": {
+    "conceptual": "Dos fracciones son equivalentes si representan la misma cantidad. ¿Qué operación conserva la cantidad: sumar o multiplicar arriba y abajo?",
+    "representation": "Imagina una barra partida en partes iguales. Si cada parte se corta en dos, hay el doble de partes y tomas el doble: la cantidad no cambia.",
+    "analogous": "Ejemplo parecido: 2/5 = ?/15. Como 5 × 3 = 15, el numerador también se multiplica por 3: 2 × 3 = 6. Resultado: 6/15.",
+    "partialStep": "Busca por cuánto se ha multiplicado el denominador y aplica lo mismo al numerador."
+   },
+   "exploration": {
+    "questions": [
+     "¿Por qué funcionan los productos cruzados para comprobar si dos fracciones son equivalentes?",
+     "¿Dónde aparecen fracciones fuera de clase: recetas, compases musicales, horarios?"
+    ],
+    "resources": [
+     {
+      "title": "Fracción",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Enciclopedia colaborativa: útil para una visión general; contrasta las definiciones con tu libro de texto.",
+      "url": "https://es.wikipedia.org/wiki/Fracción"
+     },
+     {
+      "title": "Práctica de fracciones",
+      "kind": "practice",
+      "source": "Khan Academy en español",
+      "whyTrust": "Organización educativa sin ánimo de lucro con ejercicios revisados; comprueba que el nivel coincide con el tuyo.",
+      "url": "https://es.khanacademy.org"
+     }
+    ],
+    "projects": [
+     "Toma una receta y calcula qué fracción de la masa total es harina. ¿Cambia esa fracción si duplicas la receta?"
+    ],
+    "compare": {
+     "question": "¿Qué explicación de por qué 2/4 = 1/2 es más precisa?",
+     "a": "Porque las dos tienen números pequeños y se parecen.",
+     "b": "Porque si divido numerador y denominador de 2/4 entre 2 obtengo 1/2, y las dos valen 0,5.",
+     "better": 1,
+     "why": "B da una razón comprobable (dividir por el mismo número y obtener el mismo valor); A se basa en una apariencia."
+    }
+   },
+   "activities": [
+    {
+     "id": "fr.parte",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "den",
+       "oneOf": [
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "num",
+       "intRange": [
+        "1",
+        "den - 1"
+       ]
+      },
+      {
+       "name": "total",
+       "oneOf": [
+        12,
+        15,
+        20,
+        24,
+        30,
+        40,
+        60
+       ]
+      }
+     ],
+     "constraints": [
+      "total % den == 0"
+     ],
+     "prompt": "¿Cuánto es {num}/{den} de {total}?",
+     "answer": {
+      "type": "number",
+      "expr": "total / den * num"
+     },
+     "hints": {
+      "conceptual": "«{num}/{den} de» significa: divide el total en {den} partes iguales y toma {num}.",
+      "representation": "Dibuja una barra de {total} unidades partida en {den} trozos iguales y colorea {num}.",
+      "analogous": "Ejemplo: 2/3 de 18 → 18 ÷ 3 = 6 por parte; 2 partes = 12.",
+      "partialStep": "Cada parte vale {total} ÷ {den} = {total / den}."
+     },
+     "solution": [
+      "Cada parte: {total} ÷ {den} = {total / den}.",
+      "Tomamos {num} partes: {num} × {total / den} = {total / den * num}."
+     ],
+     "success": "Dividiste el total en {den} partes iguales y tomaste {num}: ese es el significado de la fracción.",
+     "action": "Calcula primero cuánto vale una parte (total ÷ denominador).",
+     "diagnoses": [
+      {
+       "if": "num > 1 && approx(x, total / den)",
+       "message": "Has calculado una sola parte (1/{den}); faltaba tomar {num} partes."
+      },
+      {
+       "if": "approx(x, total * den / num)",
+       "message": "Multiplicaste por {den}/{num}: la fracción está invertida.",
+       "tag": "invertida"
+      }
+     ]
+    },
+    {
+     "id": "fr.equivChoice",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "intRange": [
+        "1",
+        "3"
+       ]
+      },
+      {
+       "name": "d",
+       "intRange": [
+        "1",
+        "3"
+       ]
+      },
+      {
+       "name": "b",
+       "expr": "a + d"
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "prompt": "¿Qué fracción es equivalente a {a}/{b}?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "{a*k}/{b*k}",
+        "correct": true
+       },
+       {
+        "text": "{a+k}/{b+k}",
+        "diagnosis": {
+         "message": "{a+k}/{b+k} suma {k} arriba y abajo; sumar no conserva la cantidad.",
+         "tag": "fraccionSuma"
+        }
+       },
+       {
+        "text": "{a*k}/{b}",
+        "diagnosis": {
+         "message": "En {a*k}/{b} solo se multiplicó el numerador; hay que multiplicar los dos."
+        }
+       },
+       {
+        "text": "{b}/{a}",
+        "diagnosis": {
+         "message": "{b}/{a} es la fracción invertida, no una equivalente.",
+         "tag": "invertida"
+        }
+       }
+      ]
+     },
+     "solution": [
+      "Multiplicamos numerador y denominador por {k}: {a}×{k} = {a*k} y {b}×{k} = {b*k}.",
+      "{a}/{b} = {a*k}/{b*k}."
+     ],
+     "success": "Elegiste la fracción que multiplica arriba y abajo por el mismo número ({k}), lo que conserva la cantidad.",
+     "action": "Comprueba cada opción dividiendo: la equivalente da el mismo decimal que {a}/{b}."
+    },
+    {
+     "id": "fr.completa",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "intRange": [
+        "1",
+        "4"
+       ]
+      },
+      {
+       "name": "d",
+       "intRange": [
+        "1",
+        "4"
+       ]
+      },
+      {
+       "name": "b",
+       "expr": "a + d"
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "prompt": "Completa: {a}/{b} = ? / {b*k}",
+     "answer": {
+      "type": "number",
+      "expr": "a * k"
+     },
+     "solution": [
+      "{b} × {k} = {b*k}, así que el factor es {k}.",
+      "{a} × {k} = {a*k}."
+     ],
+     "success": "Identificaste el factor ({k}) y lo aplicaste también al numerador.",
+     "action": "Divide el nuevo denominador entre el antiguo para encontrar el factor.",
+     "diagnoses": [
+      {
+       "if": "approx(x, a + b*k - b)",
+       "message": "Sumaste al numerador lo mismo que aumentó el denominador. Entre fracciones equivalentes se multiplica, no se suma.",
+       "tag": "fraccionSuma"
+      }
+     ]
+    },
+    {
+     "id": "fr.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Leo quiere simplificar 6/8. ¿En qué paso se equivoca?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 2,
+      "steps": [
+       "6 y 8 son pares, se pueden dividir entre 2.",
+       "6 ÷ 2 = 3 y 8 ÷ 2 = 4, así que 6/8 = 3/4.",
+       "Y como 3/4 = 4/5 (he sumado 1), 6/8 = 4/5."
+      ]
+     },
+     "solution": [
+      "Los pasos 1 y 2 son correctos: 6/8 = 3/4.",
+      "El paso 3 suma 1 arriba y abajo: 3/4 = 0,75 pero 4/5 = 0,8. No son equivalentes."
+     ],
+     "success": "Localizaste el paso que suma en lugar de multiplicar y que, por tanto, cambia la cantidad."
+    },
+    {
+     "id": "fr.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica a un compañero por qué 2/4 y 1/2 son la misma cantidad. Puedes usar un ejemplo.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo de explicación: 2/4 y 1/2 representan la misma cantidad porque si divido el numerador y el denominador de 2/4 entre el mismo número (2) obtengo 1/2. Además, las dos valen 0,5 al dividir."
+     ]
+    },
+    {
+     "id": "fr.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "musica"
+       ],
+       "tag": "Música",
+       "prompt": "Una canción en compás de 3/4 tiene 3 negras por compás. Si una negra dura 1/2 segundo, ¿cuántos segundos dura un compás?",
+       "answer": {
+        "type": "number",
+        "expr": "1.5",
+        "unit": "s"
+       },
+       "hints": {
+        "conceptual": "Cada compás tiene 3 negras; multiplica la duración de una por 3.",
+        "representation": "Dibuja 3 casillas de medio segundo seguidas.",
+        "analogous": "Si un paso dura 1/4 s, 4 pasos duran 1 s.",
+        "partialStep": "3 × 0,5 = ?"
+       },
+       "solution": [
+        "3 negras × 0,5 s = 1,5 s."
+       ],
+       "success": "Trasladaste la idea de «parte por número de partes» al tiempo musical.",
+       "action": "Expresa 1/2 como 0,5 y multiplica por el número de negras."
+      },
+      {
+       "tag": "Cocina",
+       "prompt": "Una receta pide 3/4 de taza de azúcar para 4 raciones. Si haces 8 raciones, ¿cuántas tazas de azúcar necesitas?",
+       "answer": {
+        "type": "number",
+        "expr": "1.5",
+        "unit": "tazas"
+       },
+       "hints": {
+        "conceptual": "Si el número de raciones se duplica, ¿qué pasa con el azúcar?",
+        "representation": "Dibuja dos veces 3/4 de taza.",
+        "analogous": "El doble de 1/2 es 2/2 = 1.",
+        "partialStep": "2 × 3/4 = 6/4."
+       },
+       "solution": [
+        "8 raciones es el doble de 4.",
+        "2 × 3/4 = 6/4 = 1,5 tazas."
+       ],
+       "success": "Reconociste que duplicar raciones duplica la cantidad, también con fracciones.",
+       "action": "Busca cuántas veces cabe 4 en 8 y multiplica la fracción por ese número."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "razon",
+   "title": "Razón: comparar dividiendo",
+   "short": "Cuántas veces o cuánto por cada uno",
+   "goal": "Hoy podrás comparar dos cantidades mediante una razón y decidir qué mezcla, precio u oferta es proporcionalmente mayor.",
+   "prerequisites": [
+    "fracciones"
+   ],
+   "explanation": [
+    "Una razón compara dos cantidades dividiéndolas. «3 limones por cada 5 vasos de agua» se escribe 3 : 5 o 3/5.",
+    "Comparar por diferencia («hay 2 más») puede engañar. Para saber qué limonada es más ácida hay que comparar cuánto limón hay por cada vaso de agua.",
+    "El orden importa: 3/5 (limón por agua) no es lo mismo que 5/3 (agua por limón)."
+   ],
+   "deeper": "Una razón puede expresarse como fracción, decimal o porcentaje. Las razones con unidades distintas (km/h, €/kg) se llaman tasas.",
+   "alternative": "Imagina dos equipos. El A gana 6 de 10 partidos y el B gana 12 de 25. El B ha ganado más partidos, pero el A gana una proporción mayor: 0,6 frente a 0,48. Las razones comparan «por cada», no totales.",
+   "diagram": {
+    "type": "ratioBars",
+    "a": 3,
+    "b": 5,
+    "labelA": "limón",
+    "labelB": "agua"
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Limonada A: 2 limones y 5 vasos de agua. Limonada B: 3 limones y 8 vasos. ¿Cuál sabe más a limón?",
+    "steps": [
+     "Calculamos limón por vaso de agua en A: 2 ÷ 5 = 0,4.",
+     "En B: 3 ÷ 8 = 0,375.",
+     "0,4 > 0,375: la A tiene más limón por cada vaso."
+    ],
+    "answer": "La limonada A"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿por qué no basta con restar para comparar dos mezclas? Escribe un ejemplo.",
+    "keyPoints": [
+     "Una razón compara dividiendo.",
+     "La diferencia no tiene en cuenta el tamaño total.",
+     "Hay que fijarse en el orden de la división."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "comparar",
+       "label": "Una razón compara dos cantidades",
+       "anyOf": [
+        "compar",
+        "relacion",
+        "por cada"
+       ]
+      },
+      {
+       "id": "cociente",
+       "label": "La comparación se hace dividiendo (cociente)",
+       "anyOf": [
+        "divid",
+        "cociente",
+        "entre",
+        "veces"
+       ],
+       "required": true
+      },
+      {
+       "id": "orden",
+       "label": "El orden importa (qué va arriba y qué abajo)",
+       "anyOf": [
+        "orden",
+        "arriba",
+        "primero",
+        "numerador",
+        "cual va"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Comparar por diferencia",
+       "allOf": [
+        "rest",
+        "diferencia"
+       ],
+       "correction": "Una razón no es una diferencia: 2 de 4 y 10 de 12 tienen la misma diferencia (2) pero proporciones muy distintas (0,5 y 0,83).",
+       "unless": [
+        "no es una diferencia",
+        "no por diferencia",
+        "no se resta",
+        "no restar"
+       ],
+       "id": "diferencia"
+      }
+     ],
+     "followUp": "Si en una clase hay 10 chicas y 15 chicos, y en otra 20 chicas y 25 chicos, ¿en cuál hay proporcionalmente más chicas?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "comparar",
+       "label": "A ratio compares two quantities",
+       "anyOf": [
+        "compar",
+        "relation",
+        "for every",
+        " per "
+       ]
+      },
+      {
+       "id": "cociente",
+       "label": "The comparison is made by dividing (quotient)",
+       "anyOf": [
+        "divid",
+        "quotient",
+        "times",
+        "entre"
+       ],
+       "required": true
+      },
+      {
+       "id": "orden",
+       "label": "Order matters (which goes on top)",
+       "anyOf": [
+        "order",
+        "on top",
+        "first",
+        "numerator",
+        "which goes"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "diferencia",
+       "label": "Comparing by difference",
+       "allOf": [
+        "subtract",
+        "difference"
+       ],
+       "correction": "A ratio is not a difference: 2 out of 4 and 10 out of 12 have the same difference (2) but very different proportions (0.5 and 0.83).",
+       "unless": [
+        "not a difference",
+        "not by difference"
+       ]
+      }
+     ],
+     "followUp": "One class has 10 girls and 15 boys; another has 20 girls and 25 boys. Which one has proportionally more girls?"
+    }
+   },
+   "hints": {
+    "conceptual": "Una razón compara cantidades por división: «¿cuántas veces?» o «¿cuánto por cada uno?», no «¿cuánto más?».",
+    "representation": "Haz barras: si hay 2 vasos de zumo por cada 3 de agua, cada «paquete» es 2 + 3. Compara los paquetes, no las diferencias.",
+    "analogous": "Ejemplo: 12 chicos y 8 chicas → 12 ÷ 8 = 1,5 chicos por cada chica.",
+    "partialStep": "Divide las dos cantidades en el orden que pide la pregunta."
+   },
+   "exploration": {
+    "questions": [
+     "¿Qué razones aparecen en las etiquetas de los alimentos (por 100 g, por ración)? ¿Por qué se usan?",
+     "¿Cómo compararías la eficacia de dos jugadores que han lanzado distinto número de tiros?"
+    ],
+    "resources": [
+     {
+      "title": "Razón (matemáticas)",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Visión general; contrasta con un libro de texto o con otra fuente educativa.",
+      "url": "https://es.wikipedia.org/wiki/Razón_(matemáticas)"
+     },
+     {
+      "title": "Etiquetas nutricionales reales",
+      "kind": "data",
+      "source": "Envases de tu despensa",
+      "whyTrust": "Datos primarios: los fabricantes están obligados a declarar valores por 100 g; comprueba que comparas la misma unidad."
+     }
+    ],
+    "projects": [
+     "Compara tres productos del mismo tipo (cereales, yogures…) por azúcar por cada 100 g y por ración. ¿Cambia el ranking?"
+    ],
+    "compare": {
+     "question": "¿Qué explicación sobre qué equipo es mejor tirador es más precisa?",
+     "a": "El equipo que ha encestado más tiros es mejor tirador.",
+     "b": "Hay que dividir tiros encestados entre tiros lanzados de cada equipo y comparar los resultados.",
+     "better": 1,
+     "why": "B compara por cociente; A ignora cuántos tiros se lanzaron."
+    }
+   },
+   "activities": [
+    {
+     "id": "ra.porCada",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "k",
+       "oneOf": [
+        1.5,
+        2,
+        2.5,
+        3,
+        0.5
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        4,
+        6,
+        8,
+        10,
+        12
+       ]
+      },
+      {
+       "name": "a",
+       "expr": "b * k"
+      }
+     ],
+     "prompt": "En un club hay {a} socios adultos y {b} socios jóvenes. ¿Cuántos adultos hay por cada joven?",
+     "answer": {
+      "type": "number",
+      "expr": "k"
+     },
+     "solution": [
+      "«Adultos por cada joven» = adultos ÷ jóvenes.",
+      "{a} ÷ {b} = {k}."
+     ],
+     "success": "Dividiste en el orden correcto (adultos ÷ jóvenes) para obtener «por cada joven».",
+     "action": "Fíjate en lo que va después de «por cada»: esa cantidad es el divisor.",
+     "diagnoses": [
+      {
+       "if": "approx(x, b / a)",
+       "message": "Dividiste jóvenes entre adultos: eso da jóvenes por cada adulto.",
+       "tag": "invertida"
+      },
+      {
+       "if": "approx(x, a - b)",
+       "message": "Restaste: la diferencia dice cuántos más hay, no cuántos por cada joven.",
+       "tag": "diferenciaRazon"
+      }
+     ]
+    },
+    {
+     "id": "ra.mezcla",
+     "taskType": "compare",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        [
+         2,
+         5,
+         3,
+         8
+        ],
+        [
+         3,
+         4,
+         5,
+         7
+        ],
+        [
+         1,
+         3,
+         2,
+         5
+        ],
+        [
+         4,
+         10,
+         3,
+         7
+        ]
+       ]
+      },
+      {
+       "name": "za",
+       "expr": "p[0]"
+      },
+      {
+       "name": "aa",
+       "expr": "p[1]"
+      },
+      {
+       "name": "zb",
+       "expr": "p[2]"
+      },
+      {
+       "name": "ab",
+       "expr": "p[3]"
+      },
+      {
+       "name": "rA",
+       "expr": "za / aa"
+      },
+      {
+       "name": "rB",
+       "expr": "zb / ab"
+      }
+     ],
+     "prompt": "Mezcla A: {za} vasos de zumo y {aa} de agua. Mezcla B: {zb} de zumo y {ab} de agua. ¿Cuál sabe más a zumo?",
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "La mezcla A",
+        "correctIf": "rA > rB",
+        "diagnosis": {
+         "message": "Parece que comparaste diferencias (cuántos vasos más). Hay que comparar razones.",
+         "tag": "diferenciaRazon",
+         "if": "aa - za < ab - zb"
+        }
+       },
+       {
+        "text": "La mezcla B",
+        "correctIf": "rB > rA",
+        "diagnosis": {
+         "message": "Parece que comparaste diferencias (cuántos vasos más). Hay que comparar razones.",
+         "tag": "diferenciaRazon",
+         "if": "aa - za >= ab - zb"
+        }
+       },
+       {
+        "text": "Las dos igual",
+        "diagnosis": {
+         "message": "Calcula el cociente de cada mezcla: no dan lo mismo."
+        }
+       },
+       {
+        "text": "No se puede saber",
+        "diagnosis": {
+         "message": "Sí se puede: compara zumo por cada vaso de agua en cada mezcla."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "A: {za} ÷ {aa} = {rA} de zumo por vaso de agua.",
+      "B: {zb} ÷ {ab} = {rB}.",
+      "Gana la de mayor cociente: {rA > rB ? 'la mezcla A' : 'la mezcla B'}."
+     ],
+     "success": "Comparaste zumo por vaso de agua en cada mezcla, no cuántos vasos de más tiene cada una.",
+     "action": "Calcula zumo ÷ agua en cada mezcla y compara los dos números."
+    },
+    {
+     "id": "ra.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Ana y Leo discuten qué jugadora tira mejor: Marta encestó 9 de 12 tiros; Sara, 14 de 20. ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "Marta: 9 ÷ 12 = 0,75.",
+        "Sara: 14 ÷ 20 = 0,70.",
+        "Marta tiene mejor porcentaje."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "Sara metió 14 y Marta 9.",
+        "14 > 9.",
+        "Sara tira mejor."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "correct": true
+       },
+       {
+        "text": "Leo",
+        "diagnosis": {
+         "message": "Leo compara totales; con distinto número de tiros hay que comparar razones.",
+         "tag": "diferenciaRazon"
+        }
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "solution": [
+      "Leo compara totales sin tener en cuenta cuántos tiros lanzó cada una.",
+      "Ana compara la razón encestados/lanzados: es la comparación justa."
+     ],
+     "success": "Reconociste que comparar «por cada tiro» es más justo que comparar totales.",
+     "action": "Pregúntate en cada razonamiento: ¿tiene en cuenta cuántos intentos hubo?"
+    },
+    {
+     "id": "ra.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica qué es una razón y por qué comparar por diferencias puede llevar a error. Usa un ejemplo.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: una razón compara dos cantidades dividiéndolas, por ejemplo 3 limones por cada 5 vasos de agua (3/5). El orden importa. Restar puede engañar: 2 de 4 y 10 de 12 tienen la misma diferencia, pero 2/4 = 0,5 y 10/12 ≈ 0,83."
+     ]
+    },
+    {
+     "id": "ra.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "videojuegos",
+        "deporte"
+       ],
+       "tag": "Videojuegos y deporte",
+       "prompt": "Dos jugadores: Nora ha ganado 18 de 30 partidas; Iker, 25 de 45. ¿Quién tiene mejor proporción de victorias?",
+       "answer": {
+        "type": "choice",
+        "shuffle": false,
+        "options": [
+         {
+          "text": "Nora",
+          "correct": true
+         },
+         {
+          "text": "Iker",
+          "diagnosis": {
+           "message": "Iker tiene más victorias en total, pero también jugó muchas más partidas.",
+           "tag": "diferenciaRazon"
+          }
+         },
+         {
+          "text": "Igual"
+         }
+        ]
+       },
+       "solution": [
+        "Nora: 18 ÷ 30 = 0,6.",
+        "Iker: 25 ÷ 45 ≈ 0,56.",
+        "Nora tiene mejor proporción."
+       ],
+       "success": "Aplicaste la razón victorias/partidas a una situación nueva.",
+       "action": "Divide victorias entre partidas en cada caso."
+      },
+      {
+       "tag": "Compras",
+       "prompt": "Pack A: 6 yogures por 2,40 €. Pack B: 8 yogures por 3,04 €. ¿Cuál es más barato por yogur?",
+       "answer": {
+        "type": "choice",
+        "shuffle": false,
+        "options": [
+         {
+          "text": "Pack A",
+          "diagnosis": {
+           "message": "El pack A cuesta menos en total, pero trae menos yogures."
+          }
+         },
+         {
+          "text": "Pack B",
+          "correct": true
+         },
+         {
+          "text": "Igual"
+         }
+        ]
+       },
+       "solution": [
+        "A: 2,40 ÷ 6 = 0,40 € por yogur.",
+        "B: 3,04 ÷ 8 = 0,38 € por yogur.",
+        "El pack B es más barato por unidad."
+       ],
+       "success": "Calculaste el precio por unidad para comparar packs de distinto tamaño.",
+       "action": "Divide precio entre número de yogures en cada pack."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equivalentes",
+   "title": "Razones equivalentes y proporción",
+   "short": "Igualdad de dos razones; se multiplica, no se suma",
+   "goal": "Hoy podrás completar proporciones y detectar cuándo alguien suma donde debería multiplicar.",
+   "prerequisites": [
+    "razon"
+   ],
+   "explanation": [
+    "Una proporción es una igualdad entre dos razones: 2/3 = 6/9. Se mantiene si las dos cantidades se multiplican o dividen por el mismo número.",
+    "El error más frecuente es el razonamiento aditivo: pensar que 2/3 = 5/6 porque «se sumó 3 a cada una». Sumar cambia la relación.",
+    "Para completar a/b = c/x, busca el factor que lleva de a a c y aplícalo a b."
+   ],
+   "deeper": "En una proporción a/b = c/d se cumple a·d = b·c. Con ella se puede despejar cualquier término: x = b·c / a.",
+   "alternative": "Una foto que mide 4 × 6 cm y se amplía a 8 × ? cm. Si sumas 4 a cada lado (8 × 10) la foto se deforma: las caras se alargan. Si multiplicas por 2 (8 × 12) la imagen conserva su forma. Proporción = misma forma.",
+   "diagram": {
+    "type": "doubleNumberLine",
+    "top": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "bottom": [
+     0,
+     3,
+     6,
+     9
+    ],
+    "topLabel": "azúcar (cdas.)",
+    "bottomLabel": "agua (vasos)"
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Completa la proporción 4/6 = 10/x.",
+    "steps": [
+     "De 4 a 10 el factor es 10 ÷ 4 = 2,5.",
+     "Aplicamos el mismo factor a 6: 6 × 2,5 = 15.",
+     "Comprobación: 4 × 15 = 60 y 6 × 10 = 60."
+    ],
+    "answer": "x = 15"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿qué se puede hacer a las dos cantidades de una razón sin cambiarla? ¿Y qué no?",
+    "keyPoints": [
+     "Multiplicar o dividir las dos por el mismo número.",
+     "Sumar o restar lo mismo cambia la razón.",
+     "Los productos cruzados de una proporción son iguales."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "igual",
+       "label": "Una proporción es una igualdad entre dos razones",
+       "anyOf": [
+        "igualdad",
+        "dos razones",
+        "razones iguales",
+        "misma razon",
+        "igual razon",
+        "tienen que ser iguales",
+        "ser iguales",
+        "valer lo mismo"
+       ]
+      },
+      {
+       "id": "mult",
+       "label": "Se multiplica o divide por el mismo factor",
+       "anyOf": [
+        "multiplic",
+        "factor",
+        "veces",
+        "divid"
+       ],
+       "patterns": [
+        "\\b\\d+([.,]\\d+)?\\s+por\\s+\\d"
+       ],
+       "required": true
+      },
+      {
+       "id": "ambas",
+       "label": "El cambio se aplica a las dos cantidades",
+       "anyOf": [
+        "las dos",
+        "ambas",
+        "arriba y abajo",
+        "a los dos",
+        "tambien",
+        "los dos",
+        "el otro",
+        "la otra",
+        "lo mismo con",
+        "a las dos"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Sumar la misma cantidad",
+       "allOf": [
+        "sum",
+        "mismo"
+       ],
+       "correction": "Para mantener la razón se multiplica; sumar lo mismo a las dos cantidades cambia la razón (razonamiento aditivo).",
+       "unless": [
+        "no se suma",
+        "no sumar",
+        "no se puede sumar",
+        "no vale sumar",
+        "cambia",
+        "no conserva"
+       ],
+       "id": "sumar-misma",
+       "alsoAllOf": [
+        [
+         "sum",
+         "a los dos"
+        ],
+        [
+         "sum",
+         "las dos"
+        ],
+        [
+         "sum",
+         "tambien"
+        ],
+        [
+         "sum",
+         "ambas"
+        ]
+       ]
+      }
+     ],
+     "followUp": "Si 4 de cada 6 entradas se venden online, ¿cuántas de cada 15? ¿Sumarías o multiplicarías?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "igual",
+       "label": "A proportion is an equality between two ratios",
+       "anyOf": [
+        "equal",
+        "same ratio",
+        "two ratios",
+        "both ratios"
+       ]
+      },
+      {
+       "id": "mult",
+       "label": "Multiply or divide by the same factor",
+       "anyOf": [
+        "multipl",
+        "factor",
+        "times",
+        "divid"
+       ],
+       "patterns": [
+        "\\b\\d+([.,]\\d+)?\\s+por\\s+\\d"
+       ],
+       "required": true
+      },
+      {
+       "id": "ambas",
+       "label": "The change applies to both quantities",
+       "anyOf": [
+        "both",
+        "also",
+        "the other",
+        "as well",
+        " too"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "sumar-misma",
+       "label": "Adding the same amount",
+       "allOf": [
+        "add",
+        "both"
+       ],
+       "correction": "To keep the ratio you multiply; adding the same amount to both quantities changes the ratio (additive reasoning).",
+       "alsoAllOf": [
+        [
+         "add",
+         "same"
+        ]
+       ],
+       "unless": [
+        "change",
+        "would"
+       ]
+      }
+     ],
+     "followUp": "If 4 out of every 6 tickets are sold online, how many out of 15? Would you add or multiply?"
+    }
+   },
+   "hints": {
+    "conceptual": "Dos razones son equivalentes si una se obtiene multiplicando (o dividiendo) las dos cantidades de la otra por el mismo número.",
+    "representation": "Usa una doble recta numérica: lo que multipliques arriba, multiplícalo abajo.",
+    "analogous": "Ejemplo: 3/4 = 9/? → 3 × 3 = 9, así que 4 × 3 = 12.",
+    "partialStep": "Encuentra el factor que transforma la cantidad conocida en la nueva."
+   },
+   "exploration": {
+    "questions": [
+     "¿Por qué se deforma una imagen si cambias solo el ancho?",
+     "¿Qué tienen en común una receta escalada y una foto ampliada?"
+    ],
+    "resources": [
+     {
+      "title": "Proporcionalidad",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Resumen general; verifica los ejemplos rehaciendo las cuentas.",
+      "url": "https://es.wikipedia.org/wiki/Proporcionalidad"
+     },
+     {
+      "title": "GeoGebra: ampliar figuras",
+      "kind": "tool",
+      "source": "GeoGebra",
+      "whyTrust": "Herramienta matemática ampliamente usada en educación; permite comprobar por ti mismo.",
+      "url": "https://www.geogebra.org"
+     }
+    ],
+    "projects": [
+     "Redimensiona una imagen sumando 100 píxeles al ancho y al alto, y otra multiplicando ambos por 1,5. Compara cuál se deforma y explica por qué."
+    ],
+    "compare": {
+     "question": "¿Qué explicación de 2/3 = 6/9 es correcta?",
+     "a": "Son iguales porque 6 es 2 + 4 y 9 es 3 + 6.",
+     "b": "Son iguales porque 6 = 2 × 3 y 9 = 3 × 3: se multiplicaron las dos cantidades por 3.",
+     "better": 1,
+     "why": "A suma cantidades distintas y no explica la equivalencia; B identifica el factor común."
+    }
+   },
+   "activities": [
+    {
+     "id": "eq.completa",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+       ]
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3,
+        4,
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "name": "c",
+       "expr": "a * k"
+      },
+      {
+       "name": "xv",
+       "expr": "b * k"
+      }
+     ],
+     "constraints": [
+      "a != b"
+     ],
+     "prompt": "Completa la proporción: {a}/{b} = {c}/x. ¿Cuánto vale x?",
+     "answer": {
+      "type": "number",
+      "expr": "xv"
+     },
+     "solution": [
+      "Factor: {c} ÷ {a} = {k}.",
+      "x = {b} × {k} = {xv}."
+     ],
+     "success": "Calculaste el factor ({k}) y lo aplicaste a la otra cantidad: así se mantiene la razón.",
+     "action": "Divide {c} entre {a} para hallar el factor y multiplica {b} por él.",
+     "diagnoses": [
+      {
+       "if": "approx(x, b + c - a)",
+       "message": "Sumaste a {b} lo mismo que pasó de {a} a {c}. En una proporción se multiplica por un factor, no se suma.",
+       "tag": "aditivo"
+      }
+     ]
+    },
+    {
+     "id": "eq.receta",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "direct",
+     "params": [
+      {
+       "name": "a",
+       "from": "s.aValues"
+      },
+      {
+       "name": "rate",
+       "from": "s.rates"
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3
+       ]
+      },
+      {
+       "name": "b",
+       "expr": "a * rate"
+      },
+      {
+       "name": "c",
+       "expr": "a * k"
+      }
+     ],
+     "prompt": "{s.setup} {s.ask}",
+     "answer": {
+      "type": "number",
+      "expr": "b * k",
+      "unit": "{s.unit}"
+     },
+     "solution": [
+      "{c} es {k} veces {a}.",
+      "Multiplicamos también {b} por {k}: {b * k} {s.unit}."
+     ],
+     "success": "Viste que la cantidad se multiplica por {k} y aplicaste el mismo factor a la otra.",
+     "action": "Pregúntate cuántas veces más grande es la nueva cantidad.",
+     "diagnoses": [
+      {
+       "if": "approx(x, b + c - a)",
+       "message": "Sumaste la diferencia ({c - a}). Si una cantidad se multiplica por {k}, la otra también.",
+       "tag": "aditivo"
+      }
+     ]
+    },
+    {
+     "id": "eq.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Para un tono de pintura se usan 2 botes de rojo por cada 5 de blanco. Leo quiere hacer más con 6 botes de rojo. ¿Dónde se equivoca?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 2,
+      "steps": [
+       "Antes tenía 2 de rojo; ahora 6.",
+       "He añadido 4 botes de rojo.",
+       "Así que añado 4 de blanco: 5 + 4 = 9 de blanco."
+      ]
+     },
+     "solution": [
+      "De 2 a 6 se multiplica por 3.",
+      "El blanco también se multiplica por 3: 5 × 3 = 15 botes.",
+      "Sumar 4 a los dos cambiaría el tono."
+     ],
+     "success": "Detectaste el razonamiento aditivo: sumar lo mismo no conserva la razón."
+    },
+    {
+     "id": "eq.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Una foto de 4 × 6 cm se amplía y el lado corto pasa a medir 10 cm. ¿Quién calcula bien el lado largo?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "De 4 a 10 he sumado 6.",
+        "6 + 6 = 12 cm."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "10 ÷ 4 = 2,5.",
+        "6 × 2,5 = 15 cm."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "Ana suma 6 a los dos lados: la razón 4/6 pasaría a 10/12, que no es igual.",
+         "tag": "aditivo"
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Las dos respuestas valen"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "solution": [
+      "La ampliación multiplica todas las medidas por el mismo factor: 2,5.",
+      "6 × 2,5 = 15 cm. Con 12 cm la foto se deformaría."
+     ],
+     "success": "Reconociste que ampliar sin deformar exige multiplicar por un factor.",
+     "action": "Comprueba si la razón ancho/alto se conserva en cada propuesta."
+    },
+    {
+     "id": "eq.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo completar una proporción como 3/5 = 12/x y por qué no vale sumar.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: una proporción es una igualdad entre dos razones. De 3 a 12 se multiplica por 4, así que el 5 también se multiplica por 4: x = 20. No vale sumar 9 a las dos, porque sumar lo mismo cambia la razón."
+     ]
+    },
+    {
+     "id": "eq.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "arte"
+       ],
+       "tag": "Arte y diseño",
+       "prompt": "Un lienzo mide 30 × 40 cm. Quieres uno más grande con la misma forma y 75 cm de lado corto. ¿Cuánto mide el lado largo?",
+       "answer": {
+        "type": "number",
+        "expr": "100",
+        "unit": "cm"
+       },
+       "solution": [
+        "75 ÷ 30 = 2,5.",
+        "40 × 2,5 = 100 cm."
+       ],
+       "success": "Trasladaste la proporción a la forma de un lienzo.",
+       "action": "Halla el factor de ampliación del lado corto.",
+       "diagnoses": [
+        {
+         "if": "approx(x, 85, 0.1)",
+         "message": "Sumaste 45 cm a los dos lados; la forma cambiaría.",
+         "tag": "aditivo"
+        }
+       ]
+      },
+      {
+       "tag": "Tecnología",
+       "prompt": "En una pantalla 16:9, el ancho es 48 cm. ¿Cuánto mide el alto?",
+       "answer": {
+        "type": "number",
+        "expr": "27",
+        "unit": "cm"
+       },
+       "solution": [
+        "48 ÷ 16 = 3.",
+        "9 × 3 = 27 cm."
+       ],
+       "success": "Interpretaste 16:9 como una razón y la escalaste.",
+       "action": "¿Por cuánto hay que multiplicar 16 para llegar a 48?",
+       "diagnoses": [
+        {
+         "if": "approx(x, 41, 0.1)",
+         "message": "Sumaste 32 al 9 en lugar de multiplicar por 3.",
+         "tag": "aditivo"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "constante",
+   "title": "Constante de proporcionalidad",
+   "short": "y ÷ x siempre igual; recta que pasa por el origen",
+   "goal": "Hoy podrás reconocer si una tabla o una gráfica es de proporcionalidad directa y calcular su constante.",
+   "prerequisites": [
+    "equivalentes"
+   ],
+   "explanation": [
+    "Dos magnitudes son directamente proporcionales si al dividir una entre otra se obtiene siempre el mismo número, la constante k. Entonces y = k · x.",
+    "Consecuencias: si x es 0, y es 0; y la gráfica es una recta que pasa por el origen.",
+    "No basta con que «las dos crezcan». Un taxi que cobra 3 € al subir más 1 € por km crece con los km, pero 4 € por 1 km y 5 € por 2 km no mantienen el cociente."
+   ],
+   "deeper": "k es la pendiente de la recta y = kx. En ciencias aparece como densidad (masa/volumen), velocidad (distancia/tiempo) o precio unitario.",
+   "alternative": "Imagina una máquina que convierte x en y multiplicando siempre por el mismo número. Si la máquina además suma algo fijo (como la bajada de bandera), ya no es proporcional: con x = 0 seguiría dando algo.",
+   "diagram": {
+    "type": "directGraph",
+    "k": 2.5,
+    "xLabel": "kg",
+    "yLabel": "€"
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Tabla: x = 2, 5, 8 · y = 7, 17,5, ?. ¿Es proporcional? Completa.",
+    "steps": [
+     "7 ÷ 2 = 3,5 y 17,5 ÷ 5 = 3,5: el cociente se mantiene, k = 3,5.",
+     "y = 3,5 × 8 = 28."
+    ],
+    "answer": "Sí; k = 3,5 y falta el 28"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿cómo compruebas con una tabla si dos magnitudes son directamente proporcionales?",
+    "keyPoints": [
+     "y ÷ x da siempre lo mismo (k).",
+     "Si x = 0, y = 0.",
+     "La gráfica es una recta que pasa por el origen."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "cociente",
+       "label": "El cociente y/x es siempre el mismo",
+       "anyOf": [
+        "mismo cociente",
+        "siempre el mismo",
+        "constante",
+        "siempre igual",
+        "misma division",
+        "mismo resultado"
+       ],
+       "required": true
+      },
+      {
+       "id": "cero",
+       "label": "Si una es 0, la otra también (pasa por el origen)",
+       "anyOf": [
+        "origen",
+        "cero",
+        " 0 "
+       ]
+      },
+      {
+       "id": "recta",
+       "label": "La gráfica es una recta",
+       "anyOf": [
+        "recta",
+        "linea recta"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Cualquier aumento es proporcional",
+       "allOf": [
+        "aumenta",
+        "proporcional"
+       ],
+       "correction": "Que las dos cantidades aumenten no basta: un taxi con bajada de bandera aumenta con los km, pero no es proporcional.",
+       "unless": [
+        "no basta",
+        "no siempre",
+        "no es suficiente",
+        "no significa"
+       ],
+       "id": "aumento"
+      }
+     ],
+     "followUp": "Un gimnasio cobra 20 € de matrícula y 30 € al mes. ¿Es proporcional el coste a los meses? ¿Por qué?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "cociente",
+       "label": "The quotient y/x is always the same",
+       "anyOf": [
+        "same quotient",
+        "always the same",
+        "constant",
+        "always equal",
+        "same division",
+        "same result"
+       ],
+       "required": true
+      },
+      {
+       "id": "cero",
+       "label": "If one is 0, so is the other (it goes through the origin)",
+       "anyOf": [
+        "origin",
+        "zero",
+        " 0 "
+       ]
+      },
+      {
+       "id": "recta",
+       "label": "The graph is a straight line",
+       "anyOf": [
+        "straight line",
+        "line"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "aumento",
+       "label": "Any increase is proportional",
+       "allOf": [
+        "increase",
+        "proportional"
+       ],
+       "correction": "Both quantities going up is not enough: a taxi with a fixed fare goes up with the km, but it is not proportional.",
+       "unless": [
+        "not enough",
+        "doesnt mean",
+        "does not mean",
+        "not always"
+       ]
+      }
+     ],
+     "followUp": "A gym charges a €20 sign-up fee and €30 a month. Is the cost proportional to the months? Why?"
+    }
+   },
+   "hints": {
+    "conceptual": "En una relación de proporcionalidad directa, y ÷ x da siempre el mismo número: la constante k.",
+    "representation": "Calcula y ÷ x en cada columna de la tabla. Si coinciden, es proporcional; ese número es k.",
+    "analogous": "Ejemplo: x: 2, 4, 6 → y: 5, 10, 15. 5 ÷ 2 = 2,5; 10 ÷ 4 = 2,5; 15 ÷ 6 = 2,5. Entonces y = 2,5 · x.",
+    "partialStep": "Usa la columna completa para calcular k = y ÷ x."
+   },
+   "exploration": {
+    "questions": [
+     "¿Es proporcional el precio de una tarifa de móvil con cuota fija a los gigas usados?",
+     "¿Por qué la densidad de una sustancia es una constante de proporcionalidad?"
+    ],
+    "resources": [
+     {
+      "title": "Simulación «Proporción en directo»",
+      "kind": "tool",
+      "source": "UMBRAL",
+      "whyTrust": "Simulación incluida en la app: experimenta cambiando k y una cuota fija."
+     },
+     {
+      "title": "Precios de tu factura (luz, móvil)",
+      "kind": "data",
+      "source": "Tus documentos",
+      "whyTrust": "Datos primarios; identifica qué parte es fija y qué parte depende del consumo."
+     }
+    ],
+    "projects": [
+     "Analiza una factura: separa la parte fija de la variable y decide si el total es proporcional al consumo."
+    ],
+    "compare": {
+     "question": "¿Qué criterio para decidir si una tabla es proporcional es correcto?",
+     "a": "Es proporcional si cuando x aumenta, y también aumenta.",
+     "b": "Es proporcional si y ÷ x da siempre el mismo número.",
+     "better": 1,
+     "why": "A también se cumple con relaciones no proporcionales (taxi, tarifas con cuota fija)."
+    }
+   },
+   "activities": [
+    {
+     "id": "co.tabla",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "k",
+       "oneOf": [
+        1.5,
+        2.5,
+        3.5,
+        4,
+        0.8,
+        1.2
+       ]
+      },
+      {
+       "name": "x1",
+       "oneOf": [
+        2,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "d1",
+       "oneOf": [
+        2,
+        3,
+        5
+       ]
+      },
+      {
+       "name": "d2",
+       "oneOf": [
+        3,
+        4,
+        6
+       ]
+      },
+      {
+       "name": "x2",
+       "expr": "x1 + d1"
+      },
+      {
+       "name": "x3",
+       "expr": "x2 + d2"
+      },
+      {
+       "name": "y1",
+       "expr": "x1 * k"
+      },
+      {
+       "name": "y2",
+       "expr": "x2 * k"
+      },
+      {
+       "name": "y3",
+       "expr": "x3 * k"
+      }
+     ],
+     "prompt": "La tabla es de proporcionalidad directa.\nx: {x1} · {x2} · {x3}\ny: {y1} · {y2} · ?\n¿Qué valor falta?",
+     "answer": {
+      "type": "number",
+      "expr": "y3"
+     },
+     "solution": [
+      "k = {y1} ÷ {x1} = {k}.",
+      "y = {k} × {x3} = {y3}."
+     ],
+     "success": "Obtuviste la constante k = {k} y la usaste para completar la tabla.",
+     "action": "Calcula k con una columna completa y multiplica por el nuevo x.",
+     "diagnoses": [
+      {
+       "if": "approx(x, y2 + y2 - y1)",
+       "message": "Continuaste la tabla sumando el mismo salto, pero los saltos de x no son iguales. Usa k.",
+       "tag": "aditivo"
+      },
+      {
+       "if": "approx(x, x3 / k)",
+       "message": "Dividiste x entre k; en proporcionalidad directa y = k · x.",
+       "tag": "invertida"
+      }
+     ]
+    },
+    {
+     "id": "co.esProp",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "m",
+       "oneOf": [
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "prompt": "¿Qué tabla representa una proporcionalidad directa?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "x: 1, 2, 5 → y: {k}, {2*k}, {5*k}",
+        "correct": true
+       },
+       {
+        "text": "x: 1, 2, 5 → y: {k+m}, {2*k+m}, {5*k+m}",
+        "diagnosis": {
+         "message": "Crece de forma regular, pero tiene una parte fija ({m}): y ÷ x no es constante y con x = 0 no daría 0.",
+         "tag": "noOrigen"
+        }
+       },
+       {
+        "text": "x: 1, 2, 5 → y: {k}, {2*k+1}, {5*k}",
+        "diagnosis": {
+         "message": "Casi, pero en la segunda columna el cociente no coincide."
+        }
+       },
+       {
+        "text": "x: 1, 2, 5 → y: {10*k}, {5*k}, {2*k}",
+        "diagnosis": {
+         "message": "Aquí y disminuye al crecer x: no es proporcionalidad directa.",
+         "tag": "directaEnInversa"
+        }
+       }
+      ]
+     },
+     "solution": [
+      "En x: 1, 2, 5 → y: {k}, {2*k}, {5*k} el cociente y ÷ x es siempre {k}.",
+      "En las demás el cociente cambia."
+     ],
+     "success": "Comprobaste el cociente y ÷ x en lugar de fijarte solo en si crece.",
+     "action": "Divide y entre x en cada columna de cada tabla."
+    },
+    {
+     "id": "co.unitario",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "direct",
+     "params": [
+      {
+       "name": "a",
+       "from": "s.aValues"
+      },
+      {
+       "name": "rate",
+       "from": "s.rates"
+      },
+      {
+       "name": "b",
+       "expr": "a * rate"
+      }
+     ],
+     "prompt": "{s.setup} ¿Cuánto corresponde a una unidad ({s.perUnit})?",
+     "answer": {
+      "type": "number",
+      "expr": "rate",
+      "unit": "{s.unit}"
+     },
+     "solution": [
+      "Valor unitario = {b} ÷ {a} = {rate} {s.unit} {s.perUnit}."
+     ],
+     "success": "Calculaste el valor unitario, que es la constante de proporcionalidad de la situación.",
+     "action": "Divide la cantidad total entre el número de unidades.",
+     "diagnoses": [
+      {
+       "if": "approx(x, a / b, 0.005)",
+       "message": "Dividiste al revés: {a} ÷ {b} da unidades por cada {s.unit}, no {s.unit} {s.perUnit}.",
+       "tag": "valorUnitario"
+      }
+     ]
+    },
+    {
+     "id": "co.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Un taxi cobra 3 € al subir y 1,20 € por km. Leo calcula el precio de 10 km a partir del de 5 km. ¿Dónde se equivoca?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 2,
+      "steps": [
+       "5 km cuestan 3 + 5 × 1,20 = 9 €.",
+       "10 km es el doble de 5 km.",
+       "Así que 10 km cuestan 2 × 9 = 18 €."
+      ]
+     },
+     "solution": [
+      "El precio no es proporcional a los km: tiene una parte fija de 3 €.",
+      "10 km cuestan 3 + 10 × 1,20 = 15 €, no el doble de 9."
+     ],
+     "success": "Viste que la bajada de bandera rompe la proporcionalidad: duplicar km no duplica el precio."
+    },
+    {
+     "id": "co.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo saber si una tabla es de proporcionalidad directa y qué aspecto tiene su gráfica.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: divido y entre x en cada columna; si da siempre el mismo número (la constante k), es proporcional. Además, si x es 0, y es 0, y la gráfica es una recta que pasa por el origen."
+     ]
+    },
+    {
+     "id": "co.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "ciencia"
+       ],
+       "tag": "Ciencia",
+       "prompt": "Un bloque de aluminio de 4 cm³ tiene una masa de 10,8 g. ¿Qué masa tendrá un bloque de 15 cm³ del mismo material?",
+       "answer": {
+        "type": "number",
+        "expr": "40.5",
+        "unit": "g"
+       },
+       "solution": [
+        "Densidad (k) = 10,8 ÷ 4 = 2,7 g/cm³.",
+        "15 × 2,7 = 40,5 g."
+       ],
+       "success": "Reconociste la densidad como constante de proporcionalidad.",
+       "action": "Calcula la masa por cada cm³."
+      },
+      {
+       "tag": "Dinero",
+       "prompt": "Tarifa A: 0,15 € por minuto. Tarifa B: 5 € al mes + 0,05 € por minuto. ¿Cuál es proporcional al tiempo hablado?",
+       "answer": {
+        "type": "choice",
+        "shuffle": false,
+        "options": [
+         {
+          "text": "Solo la A",
+          "correct": true
+         },
+         {
+          "text": "Solo la B"
+         },
+         {
+          "text": "Las dos",
+          "diagnosis": {
+           "message": "La B crece con los minutos, pero tiene una cuota fija: no es proporcional.",
+           "tag": "noOrigen"
+          }
+         },
+         {
+          "text": "Ninguna"
+         }
+        ]
+       },
+       "solution": [
+        "A: con 0 minutos pagas 0 € y el precio por minuto es fijo → proporcional.",
+        "B: con 0 minutos pagas 5 € → no proporcional."
+       ],
+       "success": "Usaste el criterio «si x = 0, y = 0» para distinguir una tarifa proporcional.",
+       "action": "Calcula cuánto pagas en cada tarifa con 0 minutos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reglaTres",
+   "title": "Proporcionalidad directa: valor unitario",
+   "short": "Reducir a la unidad y multiplicar",
+   "goal": "Hoy podrás resolver problemas de proporcionalidad directa pasando por el valor unitario y explicar por qué funciona.",
+   "prerequisites": [
+    "constante"
+   ],
+   "explanation": [
+    "Cuando dos magnitudes son directamente proporcionales, el método más claro es reducir a la unidad: calcula cuánto corresponde a 1 y multiplica por lo que te pidan.",
+    "La «regla de tres» es el mismo razonamiento escrito de forma compacta: x = (b · c) / a. Úsala solo después de comprobar que la relación es directa.",
+    "Antes de calcular, pregúntate: si una cantidad se duplica, ¿se duplica la otra? Si no, no es proporcionalidad directa."
+   ],
+   "deeper": "El valor unitario es la constante k. La regla de tres es despejar x en la proporción a/b = c/x. Comprender el valor unitario evita aplicar la regla de tres a situaciones que no son proporcionales.",
+   "alternative": "Piensa en un paquete de cromos. Si 5 sobres traen 40 cromos, abre mentalmente un solo sobre: 8 cromos. Con eso puedes calcular cualquier número de sobres. El «sobre único» es el valor unitario.",
+   "diagram": {
+    "type": "doubleNumberLine",
+    "top": [
+     0,
+     1,
+     4,
+     7
+    ],
+    "bottom": [
+     0,
+     1.5,
+     6,
+     10.5
+    ],
+    "topLabel": "cuadernos",
+    "bottomLabel": "€"
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "3 kg de naranjas cuestan 4,50 €. ¿Cuánto cuestan 7 kg?",
+    "steps": [
+     "¿Es directa? El doble de kg cuesta el doble: sí.",
+     "Valor unitario: 4,50 ÷ 3 = 1,50 € por kg.",
+     "7 kg: 7 × 1,50 = 10,50 €."
+    ],
+    "answer": "10,50 €"
+   },
+   "recall": {
+    "prompt": "Sin mirar: describe los pasos para resolver un problema de proporcionalidad directa por reducción a la unidad.",
+    "keyPoints": [
+     "Comprobar que es directa.",
+     "Dividir para hallar el valor de 1 unidad.",
+     "Multiplicar por la cantidad pedida."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "unitario",
+       "label": "Calcular cuánto corresponde a una unidad",
+       "anyOf": [
+        "unidad",
+        "por cada uno",
+        "por uno",
+        "valor unitario",
+        "para 1",
+        "por 1 ",
+        "cuesta uno",
+        "vale uno",
+        "cada",
+        "precio por",
+        "por unidad",
+        "pasar por el 1"
+       ],
+       "patterns": [
+        "\\b(un|una|1)\\s+\\w+\\s+(vale|cuesta)\\b",
+        "\\b1\\s*(→|->|=|:)\\s*\\d",
+        "(?<!por )\\b\\d+([.,]\\d+)?\\s+entre\\s+\\d+([.,]\\d+)?\\s*=",
+        "divid\\w*\\s+\\d+([.,]\\d+)?\\s+entre\\s+\\d+"
+       ],
+       "required": true
+      },
+      {
+       "id": "mult",
+       "label": "Multiplicar por la cantidad pedida",
+       "anyOf": [
+        "multiplic",
+        "por el numero",
+        "veces"
+       ],
+       "patterns": [
+        "\\b\\d+([.,]\\d+)?\\s+por\\s+\\d",
+        "\\b\\d+\\s+(\\w+\\s+)?(valen|cuestan)\\b"
+       ]
+      },
+      {
+       "id": "comprueba",
+       "label": "Comprobar que la relación es directa (más → más en la misma proporción)",
+       "anyOf": [
+        "directa",
+        "proporcional",
+        "mas",
+        "doble",
+        "misma proporcion",
+        "a la otra",
+        "directamente",
+        "proporcionalmente"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Sumar la diferencia",
+       "allOf": [
+        "sum",
+        "diferencia"
+       ],
+       "correction": "En proporcionalidad directa no se suma la diferencia: si una cantidad se multiplica por un número, la otra también.",
+       "unless": [
+        "no se suma",
+        "no sumar",
+        "no vale sumar"
+       ],
+       "id": "sumar-diferencia",
+       "alsoAllOf": [
+        [
+         "sum",
+         "mas"
+        ]
+       ],
+       "patterns": [
+        "\\b(son|hay)\\s+\\d+\\s+(\\w+\\s+)?mas\\b",
+        "\\b\\d+\\s*\\+\\s*\\d+\\s*="
+       ]
+      }
+     ],
+     "followUp": "Si 3 kg cuestan 4,50 €, ¿por qué no puedes decir que 5 kg cuestan 6,50 € «porque son 2 kg más»?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "unitario",
+       "label": "Work out the value of one unit",
+       "anyOf": [
+        "price of one",
+        "cost of one",
+        "each",
+        "per unit",
+        "unit price",
+        "for one",
+        "for 1",
+        "of one"
+       ],
+       "patterns": [
+        "\\b(one|1|each)\\s+\\w+\\s+costs?\\b",
+        "(?<!por )\\b\\d+([.,]\\d+)?\\s+entre\\s+\\d+([.,]\\d+)?\\s*=",
+        "divid\\w*\\s+\\d+([.,]\\d+)?\\s+(entre|by)\\s+\\d+"
+       ],
+       "required": true
+      },
+      {
+       "id": "mult",
+       "label": "Multiply by the quantity asked for",
+       "anyOf": [
+        "multipl",
+        "times"
+       ],
+       "patterns": [
+        "\\b\\d+([.,]\\d+)?\\s+por\\s+\\d",
+        "\\b\\d+\\s+(\\w+\\s+)?cost\\b"
+       ]
+      },
+      {
+       "id": "comprueba",
+       "label": "Check the relationship is direct (more → more in the same proportion)",
+       "anyOf": [
+        "proportional",
+        "directly",
+        "double",
+        "twice",
+        "the other"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "sumar-diferencia",
+       "label": "Adding the difference",
+       "allOf": [
+        "add",
+        "difference"
+       ],
+       "correction": "In direct proportion you don't add the difference: if one quantity is multiplied by a number, so is the other.",
+       "alsoAllOf": [
+        [
+         "add",
+         "more"
+        ]
+       ],
+       "patterns": [
+        "\\b\\d+\\s+(\\w+\\s+)?more\\b",
+        "\\b\\d+\\s*\\+\\s*\\d+\\s*="
+       ]
+      }
+     ],
+     "followUp": "If 3 kg cost €4.50, why can't you say that 5 kg cost €6.50 \"because it's 2 kg more\"?"
+    }
+   },
+   "hints": {
+    "conceptual": "Es proporcionalidad directa: busca primero cuánto corresponde a 1.",
+    "representation": "Haz una doble recta numérica con los datos y pasa por el 1.",
+    "analogous": "Si 4 cuadernos cuestan 6 €, 1 cuesta 1,50 € y 7 cuestan 10,50 €.",
+    "partialStep": "Divide para hallar el valor unitario y luego multiplica."
+   },
+   "exploration": {
+    "questions": [
+     "¿Siempre es proporcional el precio a la cantidad? Busca ofertas «3×2» o tarifas por tramos.",
+     "¿Por qué la regla de tres puede dar respuestas absurdas si la relación no es proporcional?"
+    ],
+    "resources": [
+     {
+      "title": "Regla de tres",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Visión general; fíjate en si menciona cuándo no se puede aplicar.",
+      "url": "https://es.wikipedia.org/wiki/Regla_de_tres"
+     },
+     {
+      "title": "Precios por kilo en tu supermercado",
+      "kind": "data",
+      "source": "Etiquetas de precio",
+      "whyTrust": "En España las etiquetas suelen indicar también el precio por unidad de medida: compáralo con tu cálculo."
+     }
+    ],
+    "projects": [
+     "Escala tu receta favorita para un número de personas que no sea múltiplo del original. Documenta el valor unitario de cada ingrediente."
+    ],
+    "compare": {
+     "question": "¿Qué explicación del método es más completa?",
+     "a": "Multiplicas en cruz y divides entre el que queda.",
+     "b": "Primero compruebas que es directa; luego calculas cuánto corresponde a 1 y multiplicas por lo pedido.",
+     "better": 1,
+     "why": "A describe un procedimiento sin explicar cuándo vale; B incluye la comprobación y el sentido del cálculo."
+    }
+   },
+   "activities": [
+    {
+     "id": "rt.directa",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "direct",
+     "params": [
+      {
+       "name": "a",
+       "from": "s.aValues"
+      },
+      {
+       "name": "rate",
+       "from": "s.rates"
+      },
+      {
+       "name": "c",
+       "intRange": [
+        "2",
+        "12"
+       ]
+      },
+      {
+       "name": "b",
+       "expr": "a * rate"
+      },
+      {
+       "name": "ans",
+       "expr": "c * rate"
+      }
+     ],
+     "constraints": [
+      "c != a"
+     ],
+     "prompt": "{s.setup} {s.ask}",
+     "answer": {
+      "type": "number",
+      "expr": "ans",
+      "unit": "{s.unit}"
+     },
+     "hints": {
+      "conceptual": "Es proporcionalidad directa: si una cantidad se multiplica por un número, la otra se multiplica por el mismo número. Busca primero cuánto corresponde a 1.",
+      "representation": "Doble recta: arriba 0 → {a} → {c}; abajo 0 → {b} → ?. Pasa por el 1: {a} → 1 es dividir entre {a}; haz lo mismo abajo.",
+      "analogous": "Ejemplo parecido: si 4 cuadernos cuestan 6 €, 1 cuesta 6 ÷ 4 = 1,50 €, y 7 cuestan 7 × 1,50 = 10,50 €.",
+      "partialStep": "Valor unitario: {b} ÷ {a} = {rate} {s.unit} {s.perUnit}. Ahora multiplica por {c}."
+     },
+     "solution": [
+      "Es directa: el doble de {a} daría el doble de {b}.",
+      "Valor unitario: {b} ÷ {a} = {rate} {s.unit} {s.perUnit}.",
+      "{c} × {rate} = {ans} {s.unit}."
+     ],
+     "success": "Redujiste a la unidad ({rate} {s.unit} {s.perUnit}) y multiplicaste por {c}: el razonamiento es correcto y generalizable.",
+     "action": "Calcula primero cuánto corresponde a 1 y después multiplica por {c}.",
+     "diagnoses": [
+      {
+       "if": "approx(x, b + c - a)",
+       "message": "Sumaste la diferencia ({c - a}) a {b}. Si pasas de {a} a {c}, la otra cantidad se multiplica por {c / a}, no se le suma {c - a}.",
+       "tag": "aditivo"
+      },
+      {
+       "if": "approx(x, a * c / b) || approx(x, b * a / c)",
+       "message": "Colocaste los datos al revés en la regla de tres. Comprueba: con más cantidad, ¿el resultado debería ser mayor o menor?",
+       "tag": "invertida"
+      }
+     ]
+    },
+    {
+     "id": "rt.parcial",
+     "taskType": "apply",
+     "uses": [
+      "practice"
+     ],
+     "scenario": "direct",
+     "params": [
+      {
+       "name": "a",
+       "from": "s.aValues"
+      },
+      {
+       "name": "rate",
+       "from": "s.rates"
+      },
+      {
+       "name": "c",
+       "intRange": [
+        "2",
+        "12"
+       ]
+      },
+      {
+       "name": "b",
+       "expr": "a * rate"
+      },
+      {
+       "name": "ans",
+       "expr": "c * rate"
+      }
+     ],
+     "constraints": [
+      "c != a"
+     ],
+     "prompt": "{s.setup} {s.ask}\nCompleta el último paso.",
+     "given": [
+      "Paso 1 · ¿Es directa? Sí: el doble de {a} da el doble de {b}.",
+      "Paso 2 · Valor unitario: {b} ÷ {a} = {rate} {s.unit} {s.perUnit}."
+     ],
+     "answer": {
+      "type": "number",
+      "expr": "ans",
+      "unit": "{s.unit}"
+     },
+     "hints": {
+      "conceptual": "Es proporcionalidad directa: si una cantidad se multiplica por un número, la otra se multiplica por el mismo número. Busca primero cuánto corresponde a 1.",
+      "representation": "Doble recta: arriba 0 → {a} → {c}; abajo 0 → {b} → ?. Pasa por el 1: {a} → 1 es dividir entre {a}; haz lo mismo abajo.",
+      "analogous": "Ejemplo parecido: si 4 cuadernos cuestan 6 €, 1 cuesta 6 ÷ 4 = 1,50 €, y 7 cuestan 7 × 1,50 = 10,50 €.",
+      "partialStep": "Valor unitario: {b} ÷ {a} = {rate} {s.unit} {s.perUnit}. Ahora multiplica por {c}."
+     },
+     "solution": [
+      "{c} × {rate} = {ans} {s.unit}."
+     ],
+     "success": "Completaste el método multiplicando el valor unitario por la cantidad pedida.",
+     "action": "Multiplica el valor unitario del paso 2 por {c}."
+    },
+    {
+     "id": "rt.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: 4 entradas cuestan 26 €. ¿Cuánto cuestan 6? ¿En qué paso se equivoca Ana?",
+     "answer": {
+      "type": "findError",
+      "author": "Ana",
+      "wrongStep": 2,
+      "steps": [
+       "Es directa: el doble de entradas cuesta el doble.",
+       "Una entrada cuesta 26 ÷ 4 = 6,50 €.",
+       "6 entradas: 6,50 + 6 = 12,50 €."
+      ]
+     },
+     "hints": {
+      "conceptual": "Revisa qué operación se usa en el último paso.",
+      "representation": "6 entradas son 6 veces una entrada.",
+      "analogous": "Si 1 lápiz cuesta 2 €, 5 lápices cuestan 5 × 2.",
+      "partialStep": "Debería ser 6 × 6,50."
+     },
+     "solution": [
+      "Los pasos 1 y 2 son correctos.",
+      "Paso 3: hay que multiplicar, 6 × 6,50 = 39 €."
+     ],
+     "success": "Detectaste que el último paso suma en lugar de multiplicar el valor unitario."
+    },
+    {
+     "id": "rt.esDirecta",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Una persona tarda 12 minutos en ducharse. ¿Cuánto tardan 3 personas duchándose a la vez en 3 duchas? ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "Más personas → más tiempo.",
+        "3 × 12 = 36 minutos."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "Cada una usa su propia ducha a la vez.",
+        "Siguen tardando 12 minutos."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "Ana aplica proporcionalidad donde no la hay: las duchas funcionan a la vez."
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "Antes de multiplicar, pregunta: ¿al duplicar las personas se duplica el tiempo en esta situación?",
+      "representation": "Imagina las tres duchas a la vez.",
+      "analogous": "Si un horno tarda 40 min en hacer una tarta, tres hornos a la vez también tardan 40 min.",
+      "partialStep": "Aquí el tiempo no depende del número de personas."
+     },
+     "solution": [
+      "No toda relación «más → más» es proporcional.",
+      "Con duchas simultáneas el tiempo no cambia: 12 minutos."
+     ],
+     "success": "Comprobaste si la situación era proporcional antes de aplicar un cálculo.",
+     "action": "Antes de usar la regla de tres, verifica que duplicar una magnitud duplica la otra."
+    },
+    {
+     "id": "rt.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo resolverías: «5 bolígrafos cuestan 4 €; ¿cuánto cuestan 8?». Explica también por qué el método funciona.",
+     "answer": {
+      "type": "explain"
+     },
+     "hints": {
+      "conceptual": "Piensa en el valor de un solo bolígrafo.",
+      "representation": "Doble recta 5 → 1 → 8.",
+      "analogous": "3 libretas por 6 € → 1 por 2 €.",
+      "partialStep": "4 ÷ 5 = 0,80 € por bolígrafo."
+     },
+     "solution": [
+      "Ejemplo: es proporcional directa porque el doble de bolígrafos cuesta el doble. Calculo el valor unitario: 4 ÷ 5 = 0,80 € por cada uno. Luego multiplico: 8 × 0,80 = 6,40 €."
+     ]
+    },
+    {
+     "id": "rt.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "Identifica las dos magnitudes y comprueba que son directamente proporcionales.",
+      "representation": "Haz una doble recta con los datos y pasa por el valor unitario.",
+      "analogous": "Si 2 entradas cuestan 15 €, 1 cuesta 7,50 € y 6 cuestan 45 €.",
+      "partialStep": "Calcula primero el valor unitario."
+     },
+     "success": "Transferiste el valor unitario a una situación nueva, incluso cuando la incógnita estaba en la otra magnitud.",
+     "action": "Calcula el valor unitario y piensa si ahora debes multiplicar o dividir para llegar a lo pedido.",
+     "variants": [
+      {
+       "interests": [
+        "videojuegos"
+       ],
+       "tag": "Videojuegos",
+       "prompt": "Tu personaje gana 45 puntos de experiencia cada 3 misiones. Necesitas 600 puntos para subir de nivel. ¿Cuántas misiones necesitas?",
+       "answer": {
+        "type": "number",
+        "expr": "40",
+        "unit": "misiones"
+       },
+       "solution": [
+        "45 ÷ 3 = 15 puntos por misión.",
+        "600 ÷ 15 = 40 misiones."
+       ]
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "tag": "Deporte",
+       "prompt": "En un entrenamiento quemas 270 kcal en 30 minutos a ritmo constante. ¿Cuántos minutos necesitas para 450 kcal?",
+       "answer": {
+        "type": "number",
+        "expr": "50",
+        "unit": "min"
+       },
+       "solution": [
+        "270 ÷ 30 = 9 kcal por minuto.",
+        "450 ÷ 9 = 50 minutos."
+       ]
+      },
+      {
+       "interests": [
+        "cocina"
+       ],
+       "tag": "Cocina",
+       "prompt": "Una receta para 4 personas lleva 300 g de pasta y 2 huevos. Para 10 personas, ¿cuántos gramos de pasta necesitas?",
+       "answer": {
+        "type": "number",
+        "expr": "750",
+        "unit": "g"
+       },
+       "solution": [
+        "300 ÷ 4 = 75 g por persona.",
+        "10 × 75 = 750 g."
+       ]
+      },
+      {
+       "interests": [
+        "viajes"
+       ],
+       "tag": "Viajes",
+       "prompt": "Tu coche gasta 6 litros cada 100 km. Vas a recorrer 450 km. ¿Cuántos litros necesitarás?",
+       "answer": {
+        "type": "number",
+        "expr": "27",
+        "unit": "L"
+       },
+       "solution": [
+        "6 ÷ 100 = 0,06 L por km.",
+        "450 × 0,06 = 27 L."
+       ]
+      },
+      {
+       "tag": "Viajes",
+       "prompt": "Tu coche gasta 6 litros cada 100 km. Vas a recorrer 450 km. ¿Cuántos litros necesitarás?",
+       "answer": {
+        "type": "number",
+        "expr": "27",
+        "unit": "L"
+       },
+       "solution": [
+        "6 ÷ 100 = 0,06 L por km.",
+        "450 × 0,06 = 27 L."
+       ]
+      },
+      {
+       "tag": "Cocina",
+       "prompt": "Una receta para 4 personas lleva 300 g de pasta y 2 huevos. Para 10 personas, ¿cuántos gramos de pasta necesitas?",
+       "answer": {
+        "type": "number",
+        "expr": "750",
+        "unit": "g"
+       },
+       "solution": [
+        "300 ÷ 4 = 75 g por persona.",
+        "10 × 75 = 750 g."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "porcentajes",
+   "title": "Porcentajes",
+   "short": "Razones «por cada 100» con una base de referencia",
+   "goal": "Hoy podrás calcular porcentajes, aumentos y descuentos, e identificar sobre qué cantidad se aplica cada uno.",
+   "prerequisites": [
+    "reglaTres"
+   ],
+   "explanation": [
+    "Un porcentaje es una razón con denominador 100: 30 % = 30/100 = 0,30. Calcular el 30 % de 250 es 250 × 0,30 = 75.",
+    "Un descuento del 20 % deja pagar el 80 %: precio × 0,80. Un aumento del 20 % deja pagar el 120 %: precio × 1,20.",
+    "Clave: identifica la base. Tras subir un 20 % y bajar un 20 %, no vuelves al inicio: 100 → 120 → 96, porque el segundo 20 % se calcula sobre 120."
+   ],
+   "deeper": "Los cambios porcentuales sucesivos se multiplican: (1 + p₁)(1 + p₂). Por eso dos subidas del 10 % suponen un 21 %, no un 20 %. Es el fundamento del interés compuesto.",
+   "alternative": "Piensa en el porcentaje como una «lupa» de 100 casillas sobre el total: el 25 % son 25 de cada 100 casillas, o sea, una cuarta parte, sea el total grande o pequeño.",
+   "diagram": {
+    "type": "percentGrid",
+    "percent": 30
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Unas zapatillas cuestan 80 € y tienen un 25 % de descuento. ¿Cuánto pagas?",
+    "steps": [
+     "Si descuentan el 25 %, pagas el 75 %.",
+     "80 × 0,75 = 60 €.",
+     "Comprobación: el descuento es 80 × 0,25 = 20 € y 80 − 20 = 60 €."
+    ],
+    "answer": "60 €"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿por qué subir un 20 % y luego bajar un 20 % no te devuelve al precio inicial?",
+    "keyPoints": [
+     "Un porcentaje se aplica sobre una base.",
+     "Tras la subida, la base cambia.",
+     "Los cambios sucesivos se multiplican: 1,2 × 0,8 = 0,96."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "cien",
+       "label": "Un porcentaje es una razón «por cada 100»",
+       "anyOf": [
+        "por cada 100",
+        "por cada cien",
+        "de cada 100",
+        "entre 100",
+        "centesima",
+        "/100",
+        "entre cien",
+        "por ciento",
+        "de cada cien"
+       ]
+      },
+      {
+       "id": "base",
+       "label": "Se aplica sobre una cantidad de referencia (la base)",
+       "anyOf": [
+        "base",
+        "total",
+        "referencia",
+        "precio original",
+        "cantidad inicial",
+        "del total",
+        "sobre",
+        "inicial",
+        "de partida",
+        "original"
+       ],
+       "patterns": [
+        "\\b\\d+([.,]\\d+)?\\s+por\\s+(0[.,]\\d+|\\d+\\s+entre\\s+100)",
+        "\\b\\d+\\s*[-−]\\s*\\d+",
+        "\\b(de|del|of)\\s+\\d+\\b(?!\\s*%)"
+       ],
+       "required": true
+      },
+      {
+       "id": "decimal",
+       "label": "Se puede usar como multiplicador decimal",
+       "anyOf": [
+        "0,",
+        "multiplic",
+        "decimal",
+        "por 1,",
+        "por 0"
+       ],
+       "patterns": [
+        "\\b0[.,]\\d"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Sumar porcentajes sucesivos",
+       "allOf": [
+        "se anula"
+       ],
+       "correction": "Subir un 20 % y bajar un 20 % no se anula: el segundo porcentaje se aplica sobre una base distinta (100 → 120 → 96).",
+       "unless": [
+        "no se anula",
+        "no se anulan"
+       ],
+       "id": "sucesivos",
+       "alsoAllOf": [
+        [
+         "se compensa"
+        ],
+        [
+         "vuelve al mismo"
+        ]
+       ]
+      }
+     ],
+     "followUp": "Si un precio sube un 10 % y luego baja un 10 %, ¿vuelve al precio original? ¿Por qué?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "cien",
+       "label": "A percentage is a ratio \"per 100\"",
+       "anyOf": [
+        "per hundred",
+        "per cent",
+        "percent means",
+        "out of 100",
+        "out of every 100",
+        "of every 100",
+        "per 100",
+        "out of a hundred",
+        "entre 100"
+       ]
+      },
+      {
+       "id": "base",
+       "label": "It is applied to a reference amount (the base)",
+       "anyOf": [
+        "original",
+        "base",
+        "total",
+        "starting",
+        "initial"
+       ],
+       "patterns": [
+        "\\b\\d+([.,]\\d+)?\\s+por\\s+(0[.,]\\d+|\\d+\\s+entre\\s+100)",
+        "\\b\\d+\\s*[-−]\\s*\\d+",
+        "\\b(de|del|of)\\s+\\d+\\b(?!\\s*%)"
+       ],
+       "required": true
+      },
+      {
+       "id": "decimal",
+       "label": "It can be used as a decimal multiplier",
+       "anyOf": [
+        "multipl",
+        "decimal"
+       ],
+       "patterns": [
+        "\\b0[.,]\\d"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "sucesivos",
+       "label": "Adding successive percentages",
+       "allOf": [
+        "cancel"
+       ],
+       "correction": "Going up 20% and then down 20% does not cancel out: the second percentage applies to a different base (100 → 120 → 96)."
+      }
+     ],
+     "followUp": "If a price goes up 10% and then down 10%, does it go back to the original price? Why?"
+    }
+   },
+   "hints": {
+    "conceptual": "p % significa p de cada 100. Para calcularlo, multiplica la base por p/100.",
+    "representation": "Imagina una cuadrícula de 100 casillas que representa el total: el porcentaje es cuántas casillas colorear.",
+    "analogous": "Ejemplo: 15 % de 80 → 80 × 0,15 = 12.",
+    "partialStep": "Convierte el porcentaje a decimal (divide entre 100) y multiplica por la base."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo puede un titular decir «el paro baja un 2 %» y otro «baja 2 puntos»? ¿Es lo mismo?",
+     "¿Qué porcentaje de tu tiempo semanal dedicas a estudiar, dormir y pantallas?"
+    ],
+    "resources": [
+     {
+      "title": "Instituto Nacional de Estadística",
+      "kind": "data",
+      "source": "INE (España)",
+      "whyTrust": "Organismo oficial de estadística; indica la metodología y la fecha de cada dato. Comprueba la base de cada porcentaje.",
+      "url": "https://www.ine.es"
+     },
+     {
+      "title": "Porcentaje",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Resumen general; contrasta los ejemplos.",
+      "url": "https://es.wikipedia.org/wiki/Porcentaje"
+     }
+    ],
+    "projects": [
+     "Busca dos noticias con porcentajes sobre el mismo tema. Identifica la base de cada uno y explica si dicen lo mismo."
+    ],
+    "compare": {
+     "question": "Un precio sube un 50 % y luego baja un 50 %. ¿Qué explicación es correcta?",
+     "a": "Vuelve al precio original porque +50 y −50 se anulan.",
+     "b": "Queda en el 75 % del original: 100 → 150 → 75, porque el segundo 50 % se calcula sobre 150.",
+     "better": 1,
+     "why": "A suma porcentajes con bases distintas; B aplica cada porcentaje sobre su base."
+    }
+   },
+   "activities": [
+    {
+     "id": "pc.de",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        40,
+        60,
+        75
+       ]
+      },
+      {
+       "name": "n",
+       "oneOf": [
+        40,
+        60,
+        80,
+        120,
+        200,
+        240,
+        300,
+        360
+       ]
+      }
+     ],
+     "answer": {
+      "type": "number",
+      "expr": "n * p / 100"
+     },
+     "solution": [
+      "{p} % = {p / 100}.",
+      "{n} × {p / 100} = {n * p / 100}."
+     ],
+     "success": "Convertiste el porcentaje en un multiplicador y lo aplicaste a la base.",
+     "action": "Divide el porcentaje entre 100 y multiplica por el total.",
+     "diagnoses": [
+      {
+       "if": "p != 10 && approx(x, n / p)",
+       "message": "Dividiste el total entre el porcentaje; hay que multiplicar el total por {p}/100.",
+       "tag": "porcentajeBase"
+      },
+      {
+       "if": "approx(x, n * p)",
+       "message": "Te faltó dividir entre 100: {p} % es {p}/100."
+      }
+     ],
+     "variants": [
+      {
+       "interests": [
+        "deporte"
+       ],
+       "tag": "Deporte",
+       "prompt": "Una jugadora ha lanzado {n} tiros a canasta y ha encestado el {p} %. ¿Cuántos tiros ha encestado?"
+      },
+      {
+       "interests": [
+        "musica"
+       ],
+       "tag": "Música",
+       "prompt": "Una lista tiene {n} canciones y el {p} % son de rock. ¿Cuántas canciones de rock hay?"
+      },
+      {
+       "prompt": "¿Cuánto es el {p} % de {n}?"
+      }
+     ]
+    },
+    {
+     "id": "pc.descuento",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        40
+       ]
+      },
+      {
+       "name": "n",
+       "oneOf": [
+        40,
+        60,
+        80,
+        120,
+        150,
+        200
+       ]
+      },
+      {
+       "name": "ans",
+       "expr": "n * (1 - p / 100)"
+      }
+     ],
+     "tag": "Dinero",
+     "answer": {
+      "type": "number",
+      "expr": "ans",
+      "unit": "€"
+     },
+     "prompt": "{what} cuesta {n} € y tiene un {p} % de descuento. ¿Cuánto pagas?",
+     "solution": [
+      "Con un {p} % de descuento pagas el {100 - p} %.",
+      "{n} × {(100 - p) / 100} = {ans} €."
+     ],
+     "success": "Calculaste directamente el {100 - p} % que pagas (o restaste bien el descuento).",
+     "action": "Piensa qué porcentaje del precio pagas realmente y multiplica.",
+     "diagnoses": [
+      {
+       "if": "approx(x, n * p / 100)",
+       "message": "Has calculado el descuento ({n * p / 100} €), no lo que pagas."
+      },
+      {
+       "if": "approx(x, n - p)",
+       "message": "Restaste {p} € en lugar del {p} % del precio.",
+       "tag": "porcentajeBase"
+      }
+     ],
+     "variants": [
+      {
+       "interests": [
+        "videojuegos"
+       ],
+       "params": [
+        {
+         "name": "what",
+         "text": "Un videojuego"
+        }
+       ]
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "params": [
+        {
+         "name": "what",
+         "text": "Unas zapatillas"
+        }
+       ]
+      },
+      {
+       "interests": [
+        "musica"
+       ],
+       "params": [
+        {
+         "name": "what",
+         "text": "Unos auriculares"
+        }
+       ]
+      },
+      {
+       "params": [
+        {
+         "name": "what",
+         "text": "Una chaqueta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pc.inverso",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        10,
+        20,
+        25,
+        40
+       ]
+      },
+      {
+       "name": "original",
+       "oneOf": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        200
+       ]
+      },
+      {
+       "name": "paid",
+       "expr": "original * (1 - p / 100)"
+      }
+     ],
+     "tag": "Dinero",
+     "prompt": "Tras un descuento del {p} %, pagas {paid} €. ¿Cuál era el precio original?",
+     "answer": {
+      "type": "number",
+      "expr": "original",
+      "unit": "€"
+     },
+     "solution": [
+      "{paid} € es el {100 - p} % del precio original.",
+      "Original = {paid} ÷ {(100 - p) / 100} = {original} €."
+     ],
+     "success": "Identificaste que lo pagado es el {100 - p} % del original y dividiste para recuperar la base.",
+     "action": "Escribe: precio original × {(100 - p) / 100} = {paid} y despeja.",
+     "diagnoses": [
+      {
+       "if": "approx(x, paid * (1 + p / 100))",
+       "message": "Sumaste un {p} % a lo pagado, pero el descuento se calculó sobre el precio original, no sobre {paid} €.",
+       "tag": "porcentajeBase"
+      }
+     ]
+    },
+    {
+     "id": "pc.sucesivo",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        10,
+        20,
+        50
+       ]
+      },
+      {
+       "name": "fin",
+       "expr": "100 * (1 + p / 100) * (1 - p / 100)"
+      }
+     ],
+     "prompt": "Un producto cuesta 100 €. Sube un {p} % y después baja un {p} %. ¿Qué ocurre?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "Queda en {fin} €: baja respecto al inicio",
+        "correct": true
+       },
+       {
+        "text": "Vuelve a 100 €",
+        "diagnosis": {
+         "message": "+{p} % y −{p} % no se anulan: el segundo se aplica sobre una base mayor.",
+         "tag": "porcentajeSuma"
+        }
+       },
+       {
+        "text": "Queda por encima de 100 €"
+       },
+       {
+        "text": "Depende del producto"
+       }
+      ]
+     },
+     "solution": [
+      "Tras subir: 100 × {1 + p / 100} = {100 + p} €.",
+      "Tras bajar: {100 + p} × {1 - p / 100} = {fin} €."
+     ],
+     "success": "Aplicaste cada porcentaje sobre su propia base.",
+     "action": "Haz los dos cálculos por separado, usando el resultado del primero como base del segundo."
+    },
+    {
+     "id": "pc.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Una camiseta costaba 25 € y ahora cuesta 30 €. Leo calcula el porcentaje de subida. ¿Dónde se equivoca?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 1,
+      "steps": [
+       "La subida es 30 − 25 = 5 €.",
+       "Calculo 5 ÷ 30 = 0,1666…",
+       "La subida es del 16,7 %."
+      ]
+     },
+     "solution": [
+      "La base es el precio inicial (25 €), no el final.",
+      "5 ÷ 25 = 0,20 → subida del 20 %."
+     ],
+     "success": "Detectaste que el porcentaje de cambio se calcula sobre el valor inicial."
+    },
+    {
+     "id": "pc.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica qué significa «30 %» y cómo calcularías el precio final de algo de 50 € con un 30 % de descuento.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: 30 % significa 30 de cada 100, es decir 0,30. Se aplica sobre la base, que es el precio original de 50 €. Si descuentan el 30 % pago el 70 %: multiplico 50 × 0,70 = 35 €."
+     ]
+    },
+    {
+     "id": "pc.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "ciencia"
+       ],
+       "tag": "Ciencia",
+       "prompt": "Una disolución de 250 mL contiene un 4 % de sal (en volumen, para simplificar). ¿Cuántos mL de sal contiene?",
+       "answer": {
+        "type": "number",
+        "expr": "10",
+        "unit": "mL"
+       },
+       "solution": [
+        "250 × 0,04 = 10 mL."
+       ],
+       "success": "Aplicaste el porcentaje a una concentración.",
+       "action": "Multiplica el volumen total por 0,04."
+      },
+      {
+       "tag": "Dinero",
+       "prompt": "Ahorras 40 € al mes. Si consigues aumentar tu ahorro un 15 %, ¿cuánto ahorrarás al mes?",
+       "answer": {
+        "type": "number",
+        "expr": "46",
+        "unit": "€"
+       },
+       "solution": [
+        "40 × 1,15 = 46 €."
+       ],
+       "success": "Usaste el multiplicador 1,15 para un aumento porcentual.",
+       "action": "Un aumento del 15 % equivale a multiplicar por 1,15.",
+       "diagnoses": [
+        {
+         "if": "approx(x, 6)",
+         "message": "Calculaste el aumento (6 €), no el ahorro final."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inversa",
+   "title": "Proporcionalidad inversa",
+   "short": "Más de una, menos de la otra: producto constante",
+   "goal": "Hoy podrás distinguir proporcionalidad directa de inversa y resolver problemas inversos con el producto constante.",
+   "prerequisites": [
+    "reglaTres"
+   ],
+   "explanation": [
+    "Dos magnitudes son inversamente proporcionales si, al multiplicar una por un número, la otra queda dividida entre ese número. Su producto es constante: x · y = k.",
+    "Ejemplo: 4 pintores tardan 6 días → «24 días de pintor». Con 8 pintores: 24 ÷ 8 = 3 días.",
+    "Error frecuente: aplicar la regla de tres directa. Antes de calcular, pregúntate: si duplico una, ¿la otra se duplica o se reduce a la mitad?"
+   ],
+   "deeper": "La gráfica de y = k/x es una hipérbola: nunca toca los ejes. En física aparece en la ley de Boyle (presión · volumen constante, a temperatura constante).",
+   "alternative": "Piensa en una pizza que se reparte entre amigos: la pizza (el producto) no cambia. Cuantos más amigos, más pequeña la porción. Pizza = personas × porción.",
+   "diagram": {
+    "type": "inverseGraph",
+    "product": 24,
+    "xLabel": "pintores",
+    "yLabel": "días"
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "A 60 km/h un trayecto dura 4 h. ¿Cuánto dura a 80 km/h?",
+    "steps": [
+     "Más velocidad → menos tiempo: inversa.",
+     "Producto constante: 60 × 4 = 240 km (la distancia).",
+     "240 ÷ 80 = 3 h."
+    ],
+    "answer": "3 horas"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿cómo distingues si un problema es de proporcionalidad directa o inversa? Da un ejemplo de cada.",
+    "keyPoints": [
+     "Directa: el cociente es constante; inversa: el producto es constante.",
+     "Inversa: al duplicar una, la otra se divide entre 2.",
+     "Comprobar el sentido en el contexto."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "producto",
+       "label": "El producto de las dos magnitudes es constante",
+       "anyOf": [
+        "producto",
+        "multiplicar las dos",
+        "x por y",
+        "siempre da lo mismo al multiplicar",
+        "total"
+       ],
+       "required": true
+      },
+      {
+       "id": "doble",
+       "label": "Si una se multiplica por n, la otra se divide entre n",
+       "anyOf": [
+        "divide",
+        "mitad",
+        "entre"
+       ]
+      },
+      {
+       "id": "contexto",
+       "label": "Comprobar el sentido en el contexto (más trabajadores → menos tiempo)",
+       "anyOf": [
+        "menos tiempo",
+        "mas personas",
+        "mas trabajadores",
+        "mas rapido",
+        "menos"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Tratarla como directa",
+       "allOf": [
+        "mas",
+        "mas tiempo"
+       ],
+       "correction": "En una proporcionalidad inversa, al aumentar una magnitud la otra disminuye: más trabajadores, menos tiempo.",
+       "unless": [
+        "no mas tiempo",
+        "menos tiempo"
+       ],
+       "id": "directa"
+      }
+     ],
+     "followUp": "Si 4 personas tardan 6 horas, ¿cuánto tardaría 1 persona? ¿Y 8?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "producto",
+       "label": "The product of the two quantities is constant",
+       "anyOf": [
+        "product",
+        "multiply the two",
+        "x times y",
+        "total"
+       ],
+       "required": true
+      },
+      {
+       "id": "doble",
+       "label": "If one is multiplied by n, the other is divided by n",
+       "anyOf": [
+        "divide",
+        "half",
+        "entre"
+       ]
+      },
+      {
+       "id": "contexto",
+       "label": "Check that it makes sense (more workers → less time)",
+       "anyOf": [
+        "less time",
+        "more people",
+        "more workers",
+        "faster",
+        "less",
+        "fewer"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "directa",
+       "label": "Treating it as direct",
+       "allOf": [
+        "more",
+        "more time"
+       ],
+       "correction": "In inverse proportion, when one quantity goes up the other goes down: more workers, less time.",
+       "unless": [
+        "less time",
+        "not more time"
+       ]
+      }
+     ],
+     "followUp": "If 4 people take 6 hours, how long would 1 person take? And 8?"
+    }
+   },
+   "hints": {
+    "conceptual": "Con más de una magnitud, ¿hay más o menos de la otra?",
+    "representation": "Calcula el total (el producto) y repártelo.",
+    "analogous": "3 grifos, 8 h → 24; con 6 grifos, 4 h.",
+    "partialStep": "Multiplica los dos datos iniciales."
+   },
+   "exploration": {
+    "questions": [
+     "¿Siempre es inversa la relación entre trabajadores y tiempo? ¿Qué pasa si son 100 personas pintando una habitación?",
+     "¿Dónde ves magnitudes inversas en el deporte o en los viajes?"
+    ],
+    "resources": [
+     {
+      "title": "Proporcionalidad inversa (sección de «Proporcionalidad»)",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Visión general; compara su definición con la de esta unidad.",
+      "url": "https://es.wikipedia.org/wiki/Proporcionalidad"
+     },
+     {
+      "title": "GeoGebra: dibuja y = 24/x",
+      "kind": "tool",
+      "source": "GeoGebra",
+      "whyTrust": "Herramienta de uso educativo extendido; comprueba tú mismo la forma de la gráfica.",
+      "url": "https://www.geogebra.org"
+     }
+    ],
+    "projects": [
+     "Mide cuánto tardas en recorrer el mismo trayecto andando, en bici y en otro medio. ¿Se cumple que velocidad × tiempo es constante? ¿Por qué no exactamente?"
+    ],
+    "compare": {
+     "question": "Si 2 personas tardan 6 h en montar un escenario, ¿cuánto tardarán 4?",
+     "a": "12 h, porque si hay el doble de personas hay el doble de tiempo.",
+     "b": "3 h, porque el trabajo total (2 × 6 = 12 horas-persona) se reparte entre 4.",
+     "better": 1,
+     "why": "A trata como directa una relación inversa; B usa el producto constante y tiene sentido en el contexto."
+    }
+   },
+   "activities": [
+    {
+     "id": "in.calc",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "inverse",
+     "params": [
+      {
+       "name": "k",
+       "from": "s.products"
+      },
+      {
+       "name": "a",
+       "from": "s.candidates"
+      },
+      {
+       "name": "c",
+       "from": "s.candidates"
+      },
+      {
+       "name": "b",
+       "expr": "k / a"
+      },
+      {
+       "name": "ans",
+       "expr": "k / c"
+      }
+     ],
+     "constraints": [
+      "k % a == 0",
+      "k % c == 0",
+      "a != c"
+     ],
+     "prompt": "{s.setup} {s.ask}",
+     "answer": {
+      "type": "number",
+      "expr": "ans",
+      "unit": "{s.unit}"
+     },
+     "hints": {
+      "conceptual": "Aquí, al aumentar una magnitud la otra disminuye en la misma proporción: es inversa. El producto de las dos se mantiene.",
+      "representation": "Calcula el «total de trabajo»: {a} × {b} = {k}. Ese total se reparte ahora entre {c}.",
+      "analogous": "Ejemplo: 3 grifos llenan un depósito en 8 h → total 24 «grifo-horas». Con 6 grifos: 24 ÷ 6 = 4 h.",
+      "partialStep": "Producto constante: {a} × {b} = {k}. Ahora divide entre {c}."
+     },
+     "solution": [
+      "Es inversa: al aumentar una magnitud, la otra disminuye.",
+      "Producto constante: {a} × {b} = {k}.",
+      "{k} ÷ {c} = {ans} {s.unit}."
+     ],
+     "success": "Reconociste la relación inversa y usaste el producto constante ({k}).",
+     "action": "Multiplica los dos datos iniciales y divide entre el nuevo valor.",
+     "diagnoses": [
+      {
+       "if": "approx(x, b * c / a)",
+       "message": "Aplicaste una regla de tres directa. Aquí, si {a} pasa a {c}, {b} debe hacer lo contrario.",
+       "tag": "directaEnInversa"
+      }
+     ]
+    },
+    {
+     "id": "in.tipo",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "cs",
+       "oneOf": [
+        {
+         "text": "Número de grifos iguales abiertos y tiempo en llenar un depósito",
+         "kind": 1
+        },
+        {
+         "text": "Kilos de fruta y precio total",
+         "kind": 0
+        },
+        {
+         "text": "Velocidad de un coche y tiempo en recorrer 300 km",
+         "kind": 1
+        },
+        {
+         "text": "Número de entradas y precio total",
+         "kind": 0
+        },
+        {
+         "text": "Número de personas que comparten un premio y dinero que recibe cada una",
+         "kind": 1
+        },
+        {
+         "text": "Edad de una persona y su altura",
+         "kind": 2
+        }
+       ]
+      }
+     ],
+     "prompt": "¿Qué relación hay entre estas magnitudes?\n«{cs.text}»",
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Directamente proporcionales",
+        "correctIf": "cs.kind == 0",
+        "diagnosis": {
+         "message": "{cs.kind == 1 ? 'Al aumentar una magnitud, la otra disminuye: es inversa.' : 'La altura aumenta con la edad, pero no en la misma proporción ni para siempre.'}"
+        }
+       },
+       {
+        "text": "Inversamente proporcionales",
+        "correctIf": "cs.kind == 1"
+       },
+       {
+        "text": "Ni directa ni inversa",
+        "correctIf": "cs.kind == 2"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "Imagina que duplicas la primera. ¿Qué le pasa a la segunda: se duplica, se reduce a la mitad o ninguna de las dos?",
+      "representation": "Inventa dos valores concretos y compruébalo.",
+      "analogous": "Duplicar los obreros reduce a la mitad el tiempo (inversa); duplicar los kilos duplica el precio (directa).",
+      "partialStep": "Prueba con números: ¿se mantiene el cociente o el producto?"
+     },
+     "solution": [
+      "Respuesta: {cs.kind == 0 ? 'directamente proporcionales' : (cs.kind == 1 ? 'inversamente proporcionales' : 'ni directa ni inversa')}.",
+      "{cs.kind == 2 ? 'No hay un cociente ni un producto constante.' : (cs.kind == 1 ? 'Al duplicar una, la otra se reduce a la mitad: el producto es constante.' : 'Al duplicar una, la otra se duplica: el cociente es constante.')}"
+     ],
+     "success": "Clasificaste la relación pensando qué ocurre al duplicar una magnitud.",
+     "action": "Usa la prueba del doble antes de elegir un método."
+    },
+    {
+     "id": "in.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "6 personas tardan 10 días en hacer una obra. ¿Cuánto tardarían 15? ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "6 personas → 10 días.",
+        "15 personas → x.",
+        "x = 15 × 10 ÷ 6 = 25 días."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "Trabajo total: 6 × 10 = 60 días-persona.",
+        "60 ÷ 15 = 4 días."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "Ana obtiene más días con más personas: ha usado una relación directa.",
+         "tag": "directaEnInversa"
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Las dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "Con más personas, ¿debería tardarse más o menos?",
+      "representation": "Calcula el trabajo total en días-persona.",
+      "analogous": "2 personas, 8 h → 16 h-persona; con 4 personas, 4 h.",
+      "partialStep": "6 × 10 = 60."
+     },
+     "solution": [
+      "Ana aplica una regla de tres directa: con más personas saldría más tiempo, lo que no tiene sentido.",
+      "Leo usa el producto constante: 4 días."
+     ],
+     "success": "Comprobaste el sentido del resultado en el contexto.",
+     "action": "Antes de aceptar un resultado, pregúntate si tiene sentido."
+    },
+    {
+     "id": "in.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica la diferencia entre proporcionalidad directa e inversa y cómo resolverías «3 grifos llenan un depósito en 8 h; ¿y 4 grifos?».",
+     "answer": {
+      "type": "explain"
+     },
+     "hints": {
+      "conceptual": "Piensa qué se mantiene constante en cada tipo.",
+      "representation": "Directa: y ÷ x constante. Inversa: x · y constante.",
+      "analogous": "Pizza repartida entre amigos.",
+      "partialStep": "3 × 8 = 24."
+     },
+     "solution": [
+      "Ejemplo: en la directa, si una magnitud se duplica la otra también; en la inversa, si una se duplica la otra se divide entre 2, y el producto es constante. Con más grifos se tarda menos: 3 × 8 = 24, y 24 ÷ 4 = 6 horas."
+     ]
+    },
+    {
+     "id": "in.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "viajes",
+        "deporte"
+       ],
+       "tag": "Viajes y deporte",
+       "prompt": "Una ruta en bici dura 2,5 h a 18 km/h. ¿A qué velocidad debes ir para hacerla en 2 h?",
+       "answer": {
+        "type": "number",
+        "expr": "22.5",
+        "unit": "km/h"
+       },
+       "hints": {
+        "conceptual": "Velocidad y tiempo son inversos para una distancia fija.",
+        "representation": "Distancia = 18 × 2,5.",
+        "analogous": "Si a 10 km/h tardas 3 h, a 15 km/h tardas 2 h.",
+        "partialStep": "18 × 2,5 = 45 km."
+       },
+       "solution": [
+        "Distancia = 18 × 2,5 = 45 km.",
+        "45 ÷ 2 = 22,5 km/h."
+       ],
+       "success": "Identificaste la distancia como el producto constante.",
+       "action": "Calcula la distancia y divídela entre el nuevo tiempo."
+      },
+      {
+       "tag": "Organización",
+       "prompt": "Con las raciones del almacén, 30 personas tienen comida para 12 días. Si llegan 10 personas más, ¿para cuántos días habrá comida?",
+       "answer": {
+        "type": "number",
+        "expr": "9",
+        "unit": "días"
+       },
+       "hints": {
+        "conceptual": "Más personas → la comida dura menos.",
+        "representation": "Raciones totales = 30 × 12.",
+        "analogous": "8 personas, 5 días → 40 raciones; con 10 personas, 4 días.",
+        "partialStep": "30 × 12 = 360 raciones."
+       },
+       "solution": [
+        "360 raciones ÷ 40 personas = 9 días."
+       ],
+       "success": "Trasladaste el producto constante a un reparto de recursos.",
+       "action": "Calcula el total de raciones y repártelo entre el nuevo número de personas.",
+       "diagnoses": [
+        {
+         "if": "approx(x, 16)",
+         "message": "Con más personas la comida debería durar menos, no más.",
+         "tag": "directaEnInversa"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "escalas",
+   "title": "Escalas y semejanza",
+   "short": "Mapas, planos y maquetas como proporciones",
+   "goal": "Hoy podrás pasar de medidas en un mapa o plano a medidas reales y al revés, cuidando las unidades.",
+   "prerequisites": [
+    "equivalentes",
+    "reglaTres"
+   ],
+   "explanation": [
+    "Una escala 1 : N indica que 1 unidad en el mapa o plano equivale a N unidades reales. Es una proporción: real = mapa × N.",
+    "Lo más difícil suele ser convertir unidades: 1 m = 100 cm y 1 km = 100 000 cm.",
+    "Para pasar de la realidad al mapa, se divide entre N."
+   ],
+   "deeper": "Dos figuras semejantes tienen los ángulos iguales y los lados proporcionales. Si las longitudes se multiplican por r, las áreas se multiplican por r² y los volúmenes por r³.",
+   "alternative": "Imagina que encoges el mundo con una máquina: a 1 : 100 000, cada kilómetro se convierte en un centímetro. El mapa es el mundo encogido siempre con el mismo factor.",
+   "diagram": {
+    "type": "scaleBar",
+    "scale": 50000
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "En un mapa a escala 1 : 50 000, dos pueblos están a 6 cm. ¿Qué distancia real hay?",
+    "steps": [
+     "Real = 6 × 50 000 = 300 000 cm.",
+     "300 000 cm ÷ 100 000 = 3 km."
+    ],
+    "answer": "3 km"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿qué significa una escala 1 : 200 000 y cómo pasas una medida del mapa a kilómetros?",
+    "keyPoints": [
+     "1 cm del mapa = 200 000 cm reales.",
+     "Multiplicar por N.",
+     "Convertir: 100 000 cm = 1 km."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "significado",
+       "label": "1 : N significa que 1 unidad en el mapa son N unidades reales",
+       "anyOf": [
+        "1 cm",
+        "una unidad",
+        "equivale",
+        "representa",
+        "en la realidad",
+        "real"
+       ]
+      },
+      {
+       "id": "mult",
+       "label": "Se multiplica por N para pasar a la realidad (y se divide para pasar al mapa)",
+       "anyOf": [
+        "multiplic",
+        "por n",
+        "divid"
+       ],
+       "required": true
+      },
+      {
+       "id": "unidades",
+       "label": "Hay que convertir unidades (cm → m → km)",
+       "anyOf": [
+        "unidad",
+        "convert",
+        "km",
+        "metros",
+        "100 000",
+        "100.000",
+        "cien mil"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "label": "Sumar la escala",
+       "allOf": [
+        "sum",
+        "escala"
+       ],
+       "correction": "La escala es un factor multiplicativo: se multiplica la medida del mapa por N.",
+       "unless": [
+        "no se suma"
+       ],
+       "id": "sumar-escala"
+      }
+     ],
+     "followUp": "En un mapa 1 : 50 000, ¿cuántos metros reales son 1 cm? ¿Y cuántos km son 8 cm?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "significado",
+       "label": "1 : N means 1 unit on the map is N real units",
+       "anyOf": [
+        "1 cm",
+        "one unit",
+        "equals",
+        "represents",
+        "in reality",
+        "real"
+       ]
+      },
+      {
+       "id": "mult",
+       "label": "Multiply by N to get the real size (divide to go to the map)",
+       "anyOf": [
+        "multipl",
+        "times n",
+        "divid"
+       ],
+       "required": true
+      },
+      {
+       "id": "unidades",
+       "label": "Units must be converted (cm → m → km)",
+       "anyOf": [
+        "unit",
+        "convert",
+        "km",
+        "metres",
+        "meters",
+        "100 000",
+        "100,000",
+        "hundred thousand"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "sumar-escala",
+       "label": "Adding the scale",
+       "allOf": [
+        "add",
+        "scale"
+       ],
+       "correction": "The scale is a multiplying factor: multiply the map measurement by N.",
+       "unless": [
+        "not add",
+        "don't add"
+       ]
+      }
+     ],
+     "followUp": "On a 1 : 50,000 map, how many real metres is 1 cm? And how many km are 8 cm?"
+    }
+   },
+   "hints": {
+    "conceptual": "Escala 1 : N significa que cada cm del mapa son N cm en la realidad. Es proporcionalidad directa con constante N.",
+    "representation": "Escribe la escala como «1 cm → N cm» y luego convierte: 100 000 cm = 1 km.",
+    "analogous": "Ejemplo: 1 : 25 000 y 4 cm → 4 × 25 000 = 100 000 cm = 1 km.",
+    "partialStep": "Multiplica la medida del mapa por N y obtendrás centímetros reales; después divide entre 100 000 para pasar a km."
+   },
+   "exploration": {
+    "questions": [
+     "¿Por qué los mapas de carreteras y los de senderismo usan escalas distintas?",
+     "Si duplicas la escala de una maqueta, ¿cuánta más pintura necesitas?"
+    ],
+    "resources": [
+     {
+      "title": "Iberpix (visor de mapas)",
+      "kind": "tool",
+      "source": "Instituto Geográfico Nacional",
+      "whyTrust": "Cartografía oficial de España; los mapas indican su escala y fuente.",
+      "url": "https://www.ign.es/iberpix"
+     },
+     {
+      "title": "Escala (cartografía)",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Visión general; contrasta con la información del IGN.",
+      "url": "https://es.wikipedia.org/wiki/Escala_(cartografía)"
+     }
+    ],
+    "projects": [
+     "Dibuja un plano de tu habitación a escala 1 : 50. Mide los muebles reales y comprueba que caben en el plano."
+    ],
+    "compare": {
+     "question": "Mapa 1 : 100 000, distancia 5 cm. ¿Qué explicación es correcta?",
+     "a": "5 × 100 000 = 500 000 km, porque multiplico por la escala.",
+     "b": "5 × 100 000 = 500 000 cm, que son 5 km.",
+     "better": 1,
+     "why": "A olvida que el resultado está en centímetros; B convierte las unidades."
+    }
+   },
+   "activities": [
+    {
+     "id": "es.mapa",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "n",
+       "oneOf": [
+        25000,
+        50000,
+        100000,
+        200000
+       ]
+      },
+      {
+       "name": "cm",
+       "oneOf": [
+        2,
+        3,
+        4.5,
+        6,
+        7.5,
+        8
+       ]
+      },
+      {
+       "name": "km",
+       "expr": "cm * n / 100000"
+      }
+     ],
+     "prompt": "En un mapa a escala 1 : {n}, {place} están a {cm} cm. ¿Qué distancia real hay, en km?",
+     "answer": {
+      "type": "number",
+      "expr": "km",
+      "tolerance": 0.02,
+      "unit": "km"
+     },
+     "solution": [
+      "{cm} × {n} = {cm * n} cm.",
+      "{cm * n} ÷ 100 000 = {km} km."
+     ],
+     "success": "Aplicaste la escala como factor y convertiste correctamente de cm a km.",
+     "action": "Multiplica por la escala y después divide entre 100 000 para pasar de cm a km.",
+     "diagnoses": [
+      {
+       "if": "approx(x, cm * n, 0.5)",
+       "message": "El cálculo es correcto pero está en centímetros: falta pasar a km.",
+       "tag": "unidades"
+      },
+      {
+       "if": "approx(x, cm * n / 1000) || approx(x, cm * n / 100)",
+       "message": "Revisa la conversión: 1 km = 100 000 cm.",
+       "tag": "unidades"
+      }
+     ],
+     "variants": [
+      {
+       "interests": [
+        "deporte"
+       ],
+       "params": [
+        {
+         "name": "place",
+         "text": "el inicio y el final de una ruta de senderismo"
+        }
+       ]
+      },
+      {
+       "interests": [
+        "viajes"
+       ],
+       "tag": "Viajes",
+       "params": [
+        {
+         "name": "place",
+         "text": "dos pueblos que quieres visitar"
+        }
+       ]
+      },
+      {
+       "params": [
+        {
+         "name": "place",
+         "text": "dos puntos"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "es.plano",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "n",
+       "oneOf": [
+        50,
+        100
+       ]
+      },
+      {
+       "name": "m",
+       "oneOf": [
+        3,
+        4,
+        4.5,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "cmv",
+       "expr": "m * 100 / n"
+      }
+     ],
+     "tag": "Arte y diseño",
+     "prompt": "Quieres dibujar una pared de {m} m en un plano a escala 1 : {n}. ¿Cuántos cm mide en el plano?",
+     "answer": {
+      "type": "number",
+      "expr": "cmv",
+      "unit": "cm"
+     },
+     "solution": [
+      "{m} m = {m * 100} cm.",
+      "En el plano: {m * 100} ÷ {n} = {cmv} cm."
+     ],
+     "success": "Convertiste a cm y dividiste entre la escala para pasar de la realidad al plano.",
+     "action": "Pasa los metros a cm y divide entre {n}.",
+     "diagnoses": [
+      {
+       "if": "approx(x, m * n)",
+       "message": "Multiplicaste por la escala: para pasar de la realidad al plano hay que dividir.",
+       "tag": "invertida"
+      },
+      {
+       "if": "approx(x, m / n, 0.001)",
+       "message": "Dividiste bien, pero olvidaste convertir los metros a centímetros.",
+       "tag": "unidades"
+      }
+     ]
+    },
+    {
+     "id": "es.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Mapa 1 : 200 000. Dos ciudades están a 7 cm. ¿Dónde se equivoca Ana?",
+     "answer": {
+      "type": "findError",
+      "author": "Ana",
+      "wrongStep": 2,
+      "steps": [
+       "1 cm del mapa son 200 000 cm reales.",
+       "7 × 200 000 = 1 400 000 cm.",
+       "1 400 000 cm son 1 400 km."
+      ]
+     },
+     "solution": [
+      "Los pasos 1 y 2 son correctos.",
+      "1 400 000 cm ÷ 100 000 = 14 km, no 1 400 km."
+     ],
+     "success": "Detectaste el error de conversión de unidades."
+    },
+    {
+     "id": "es.area",
+     "taskType": "recall",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Haces una maqueta con todas las longitudes multiplicadas por 2. ¿Por cuánto se multiplica la superficie que hay que pintar?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "Por 4",
+        "correct": true
+       },
+       {
+        "text": "Por 2",
+        "diagnosis": {
+         "message": "Solo una dimensión se multiplicaría por 2; el área tiene dos."
+        }
+       },
+       {
+        "text": "Por 8",
+        "diagnosis": {
+         "message": "×8 es lo que le pasa al volumen (tres dimensiones)."
+        }
+       },
+       {
+        "text": "No cambia"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "Una superficie tiene dos dimensiones: largo y ancho.",
+      "representation": "Dibuja un cuadrado de 1 × 1 y otro de 2 × 2. Cuenta los cuadraditos.",
+      "analogous": "Un cuadrado de lado 3 tiene área 9; de lado 6, área 36.",
+      "partialStep": "Largo × 2 y ancho × 2 → área × 2 × 2."
+     },
+     "solution": [
+      "Cada dimensión se multiplica por 2.",
+      "El área: 2 × 2 = 4."
+     ],
+     "success": "Reconociste que las áreas escalan con el cuadrado del factor.",
+     "action": "Prueba con un cuadrado concreto y cuenta."
+    },
+    {
+     "id": "es.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica qué significa una escala 1 : 50 000 y cómo calcularías la distancia real de 4 cm en ese mapa.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: significa que 1 cm del mapa representa 50 000 cm en la realidad. Multiplico 4 × 50 000 = 200 000 cm y convierto a km dividiendo entre 100 000: 2 km."
+     ]
+    },
+    {
+     "id": "es.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "variants": [
+      {
+       "interests": [
+        "videojuegos"
+       ],
+       "tag": "Videojuegos",
+       "prompt": "En el minimapa de un juego, 1 cuadrícula equivale a 250 m. Tu objetivo está a 7 cuadrículas. A 5 m/s, ¿cuántos segundos tardas en llegar?",
+       "answer": {
+        "type": "number",
+        "expr": "350",
+        "unit": "s"
+       },
+       "hints": {
+        "conceptual": "Primero la distancia real; después el tiempo.",
+        "representation": "7 cuadrículas × 250 m.",
+        "analogous": "Si 1 cuadrícula = 100 m y son 3, son 300 m; a 10 m/s, 30 s.",
+        "partialStep": "7 × 250 = 1 750 m."
+       },
+       "solution": [
+        "7 × 250 = 1 750 m.",
+        "1 750 ÷ 5 = 350 s."
+       ],
+       "success": "Combinaste una escala con otra relación proporcional.",
+       "action": "Calcula la distancia real y divídela entre la velocidad."
+      },
+      {
+       "tag": "Arquitectura",
+       "prompt": "Una maqueta de un edificio está a escala 1 : 200 y mide 45 cm de alto. ¿Cuántos metros mide el edificio real?",
+       "answer": {
+        "type": "number",
+        "expr": "90",
+        "unit": "m"
+       },
+       "solution": [
+        "45 × 200 = 9 000 cm.",
+        "9 000 cm = 90 m."
+       ],
+       "success": "Aplicaste la escala a un objeto tridimensional y convertiste a metros.",
+       "action": "Multiplica por 200 y pasa de cm a m.",
+       "diagnoses": [
+        {
+         "if": "approx(x, 9000, 1)",
+         "message": "Está en centímetros: falta pasar a metros.",
+         "tag": "unidades"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

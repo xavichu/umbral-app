@@ -68,6 +68,10 @@
 - [Integración por partes: cómo elegir u sin dar vueltas](https://xavichu.github.io/umbral-app/errores/integracion-por-partes.html)
 - [Raíz doble en la ecuación característica: falta multiplicar por x](https://xavichu.github.io/umbral-app/errores/raiz-doble-ecuacion-caracteristica.html)
 
+## Contenido abierto
+
+Las cuatro materias de ESO (proporcionalidad, matemáticas, física y química) están publicadas como recurso educativo abierto en la carpeta [`contenido/`](contenido/), con licencia [CC BY-NC-SA 4.0](contenido/LICENSE.md). El resto de materias, el código y el diseño de la app no tienen licencia libre.
+
 ## Sobre este repositorio
 
 Contiene la web estática publicada con GitHub Pages. Se genera con `web/build.py` desde el repositorio (privado) de la app; no edites los HTML a mano.

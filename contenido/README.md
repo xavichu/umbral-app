@@ -1,0 +1,24 @@
+# Contenido abierto de ESO de UMBRAL
+
+Estas son las cuatro materias de ESO de [UMBRAL – Tutor](https://xavichu.github.io/umbral-app/), publicadas como recurso educativo abierto con licencia [CC BY-NC-SA 4.0](LICENSE.md):
+
+| Archivo | Materia | Cursos |
+|---|---|---|
+| `proporciones.json` | Razonamiento proporcional: proporcionalidad, porcentajes y escalas | 1.º y 2.º de ESO |
+| `matematicas.json` | Matemáticas de ESO: ecuaciones, funciones, geometría y probabilidad | ESO |
+| `fisica.json` | Física: cinemática, fuerzas, energía y electricidad | 3.º y 4.º de ESO |
+| `quimica.json` | Química: formulación, mol, disoluciones y estequiometría | 3.º y 4.º de ESO |
+
+## Qué contiene cada paquete
+
+- **Unidades** con objetivo, prerrequisitos entre ellas, explicación, explicación alternativa, ampliación y ejemplo resuelto.
+- **Pistas graduadas** por unidad, de una orientación general a un paso resuelto.
+- **Generadores de ejercicios** con datos que cambian en cada intento, su solución y las respuestas erróneas que delatan cada error típico (`diagnoses`).
+- **Errores típicos clasificados** (`misconceptions`), cada uno con su explicación para repasarlo.
+- **Recursos de exploración** enlazados (lecturas, simulaciones, datos reales) y la razón para fiarse de cada uno.
+
+El formato es JSON y lo interpreta la app UMBRAL para iPhone y iPad, donde estas materias son gratuitas y completas: https://apps.apple.com/app/id6837676410
+
+## Uso en clase
+
+Puedes reutilizar los enunciados, las pistas y las explicaciones de errores en tus materiales, citando la autoría como indica la licencia. Si encuentras un error o quieres proponer una mejora, escríbelo en el [foro](https://github.com/xavichu/umbral-app/discussions) (categoría «Errores en ejercicios») o en appsupportxav@gmail.com.

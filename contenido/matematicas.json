@@ -1,0 +1,5740 @@
+{
+ "format": "umbral.package/1",
+ "id": "matematicas",
+ "version": "1.0.0",
+ "defaultLanguage": "es",
+ "languages": [
+  "es"
+ ],
+ "title": {
+  "es": "Matemáticas de ESO: álgebra, funciones, geometría y azar",
+  "en": "Secondary maths: algebra, functions, geometry and chance"
+ },
+ "objective": "Resolver sin ayuda ecuaciones, sistemas, problemas de funciones, geometría y probabilidad de 2.º a 4.º de ESO, y explicar por qué funcionan los procedimientos.",
+ "summary": {
+  "es": "Expresiones, ecuaciones de 1.er y 2.º grado, productos notables, sistemas, funciones, Pitágoras y semejanza, estadística y probabilidad (2.º–4.º ESO).",
+  "en": "Expressions, linear and quadratic equations, identities, systems, functions, Pythagoras and similarity, statistics and probability (ages 13–16)."
+ },
+ "symbol": "function",
+ "level": "eso",
+ "grades": {
+  "es": "2.º–4.º ESO",
+  "en": "Ages 13–16"
+ },
+ "diagnostic": [
+  "ex.junta",
+  "e1.basica",
+  "id.formula",
+  "e2.cuadrado",
+  "fl.significa",
+  "ge.hipo",
+  "pr.moneda",
+  "e1.explica"
+ ],
+ "priorKnowledge": [
+  {
+   "es": "Operar con números enteros (también negativos), fracciones y potencias.",
+   "en": "Work with integers (including negatives), fractions and powers."
+  },
+  {
+   "es": "Usar la jerarquía de operaciones y los paréntesis.",
+   "en": "Use the order of operations and brackets."
+  }
+ ],
+ "misconceptions": {
+  "sumaNoSemejantes": {
+   "label": "Sumar términos que no son semejantes (2x + 3 = 5x)",
+   "review": "expresiones"
+  },
+  "potenciaNegativo": {
+   "label": "Calcular mal la potencia de un número negativo ((−3)² y −3²)",
+   "review": "expresiones"
+  },
+  "traduccion": {
+   "label": "Traducir mal un enunciado al lenguaje algebraico",
+   "review": "expresiones"
+  },
+  "signoTransponer": {
+   "label": "Pasar un término al otro miembro sin cambiarle el signo",
+   "review": "ecuaciones1"
+  },
+  "dividirTransponer": {
+   "label": "Pasar un coeficiente restando en lugar de dividiendo (o al revés)",
+   "review": "ecuaciones1"
+  },
+  "parentesis": {
+   "label": "No multiplicar todos los términos de un paréntesis",
+   "review": "ecuaciones1"
+  },
+  "cuadradoSuma": {
+   "label": "Escribir (a + b)² = a² + b² (olvidar el doble producto)",
+   "review": "identidades"
+  },
+  "olvidarSolucion": {
+   "label": "Dar una sola solución cuando hay dos (x² = 9)",
+   "review": "ecuaciones2"
+  },
+  "dividirPorX": {
+   "label": "Dividir entre x y perder la solución x = 0",
+   "review": "ecuaciones2"
+  },
+  "formulaGeneral": {
+   "label": "Aplicar mal la fórmula de la ecuación de segundo grado",
+   "review": "ecuaciones2"
+  },
+  "sistemaUna": {
+   "label": "Comprobar o resolver solo una de las ecuaciones de un sistema",
+   "review": "sistemas"
+  },
+  "pendienteOrdenada": {
+   "label": "Confundir pendiente y ordenada en el origen",
+   "review": "funcionesLineales"
+  },
+  "pendienteInvertida": {
+   "label": "Calcular la pendiente al revés (cambio de x entre cambio de y)",
+   "review": "funcionesLineales"
+  },
+  "verticeFormula": {
+   "label": "Aplicar mal la fórmula del vértice (signo o división entre 2a)",
+   "review": "cuadraticas"
+  },
+  "verticeX": {
+   "label": "Dar la x del vértice cuando se pide el máximo o el mínimo",
+   "review": "cuadraticas"
+  },
+  "pitagorasSuma": {
+   "label": "Sumar o restar los lados en lugar de sus cuadrados",
+   "review": "geometria"
+  },
+  "raizOlvidada": {
+   "label": "Olvidar la raíz cuadrada al final de Pitágoras",
+   "review": "geometria"
+  },
+  "catetoSuma": {
+   "label": "Sumar los cuadrados cuando se busca un cateto",
+   "review": "geometria"
+  },
+  "semejanzaAreas": {
+   "label": "Creer que el área se multiplica por k al ampliar k veces",
+   "review": "geometria"
+  },
+  "semejanzaSuma": {
+   "label": "Sumar en lugar de multiplicar en figuras semejantes",
+   "review": "geometria"
+  },
+  "medianaSinOrdenar": {
+   "label": "Buscar la mediana sin ordenar los datos",
+   "review": "probabilidad"
+  },
+  "mediaMediana": {
+   "label": "Confundir media y mediana",
+   "review": "probabilidad"
+  },
+  "laplaceCasos": {
+   "label": "Dividir casos favorables entre desfavorables",
+   "review": "probabilidad"
+  },
+  "noEquiprobable": {
+   "label": "Suponer que todos los resultados son igual de probables",
+   "review": "probabilidad"
+  },
+  "falaciaJugador": {
+   "label": "Creer que el azar «compensa» las rachas (falacia del jugador)",
+   "review": "probabilidad"
+  }
+ },
+ "scenarios": {
+  "triangulos": [
+   {
+    "a": 3,
+    "b": 4,
+    "c": 5
+   },
+   {
+    "a": 6,
+    "b": 8,
+    "c": 10
+   },
+   {
+    "a": 5,
+    "b": 12,
+    "c": 13
+   },
+   {
+    "a": 8,
+    "b": 15,
+    "c": 17
+   },
+   {
+    "a": 9,
+    "b": 12,
+    "c": 15
+   },
+   {
+    "a": 7,
+    "b": 24,
+    "c": 25
+   },
+   {
+    "a": 12,
+    "b": 16,
+    "c": 20
+   }
+  ],
+  "datos": [
+   {
+    "lista": "7, 3, 9, 4, 5",
+    "mediana": 5,
+    "media": 5.6,
+    "centro": 9
+   },
+   {
+    "lista": "12, 8, 15, 10, 20",
+    "mediana": 12,
+    "media": 13,
+    "centro": 15
+   },
+   {
+    "lista": "6, 2, 1, 9, 7",
+    "mediana": 6,
+    "media": 5,
+    "centro": 1
+   },
+   {
+    "lista": "4, 10, 3, 8, 5",
+    "mediana": 5,
+    "media": 6,
+    "centro": 3
+   },
+   {
+    "lista": "21, 18, 30, 25, 16",
+    "mediana": 21,
+    "media": 22,
+    "centro": 30
+   },
+   {
+    "lista": "3, 9, 2, 6, 10",
+    "mediana": 6,
+    "media": 6,
+    "centro": 2
+   }
+  ]
+ },
+ "units": [
+  {
+   "id": "expresiones",
+   "title": "Expresiones algebraicas",
+   "short": "Letras, términos y valor numérico",
+   "goal": "Hoy podrás calcular el valor de una expresión, simplificarla juntando términos semejantes y traducir frases al lenguaje algebraico.",
+   "prerequisites": [],
+   "explanation": [
+    "En álgebra, una letra representa un número que no conocemos o que puede cambiar. 3x significa 3 · x, y x² significa x · x.",
+    "Solo se pueden sumar o restar términos semejantes, los que tienen la misma parte literal: 3x + 4x = 7x, pero 2x + 3 no se puede simplificar más (no es 5x).",
+    "Para calcular el valor numérico, sustituye la letra por el número, usando paréntesis si es negativo: si x = −3, x² = (−3)² = 9. Ojo: −3² = −9, porque el cuadrado se aplica solo al 3."
+   ],
+   "deeper": "El lenguaje algebraico permite escribir reglas generales: «el triple de un número más 4» es 3x + 4, sea cual sea el número. Esa es la base de las ecuaciones y las funciones.",
+   "alternative": "Piensa en los términos semejantes como frutas en una cesta: 3 manzanas + 4 manzanas son 7 manzanas, pero 2 manzanas + 3 peras no son 5 «manzaperas». En 2x + 3, la x y el número son frutas distintas.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Simplifica 3x + 5 + 2x − 1 y calcula su valor para x = −2.",
+    "steps": [
+     "Términos con x: 3x + 2x = 5x. Números: 5 − 1 = 4.",
+     "Resultado: 5x + 4.",
+     "Para x = −2: 5 · (−2) + 4 = −10 + 4 = −6."
+    ],
+    "answer": "5x + 4; −6"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿qué son términos semejantes? ¿Por qué 2x + 3 no es 5x? ¿Cuánto vale (−3)²?",
+    "keyPoints": [
+     "Los que tienen la misma parte literal.",
+     "La x y el número son de distinto tipo.",
+     "(−3)² = 9; en cambio, −3² = −9."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "semejantes",
+       "label": "Solo se juntan términos semejantes (misma letra y exponente)",
+       "anyOf": [
+        "semejantes",
+        "misma letra",
+        "misma parte literal",
+        "con x",
+        "x con x",
+        "no se pueden juntar",
+        "no se pueden sumar"
+       ],
+       "required": true
+      },
+      {
+       "id": "ejemplo",
+       "label": "Lo muestra con un ejemplo (3x + 4x = 7x)",
+       "anyOf": [
+        "7x",
+        "5x",
+        "por ejemplo",
+        "ejemplo"
+       ],
+       "patterns": [
+        "\\b\\d+x\\s*\\+\\s*\\d+x\\b"
+       ]
+      },
+      {
+       "id": "sustituir",
+       "label": "Para el valor numérico se sustituye la letra (con paréntesis si es negativo)",
+       "anyOf": [
+        "sustitu",
+        "cambio la x",
+        "pongo el numero",
+        "parentesis",
+        "valor numerico"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "suma-no-semejantes",
+       "label": "Juntar términos no semejantes",
+       "allOf": [
+        "2x + 3 = 5x"
+       ],
+       "correction": "2x + 3 no se puede simplificar: la x y el número no son semejantes. No es 5x.",
+       "alsoAllOf": [
+        [
+         "x",
+         "numero",
+         "se suman"
+        ]
+       ],
+       "unless": [
+        "no es",
+        "no se puede"
+       ]
+      }
+     ],
+     "followUp": "¿Por qué 2x + 3 no es 5x? Compruébalo dando a x el valor 10."
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "semejantes",
+       "label": "Only like terms can be combined (same letter and power)",
+       "anyOf": [
+        "like terms",
+        "same letter",
+        "same variable",
+        "x with x",
+        "can't be combined",
+        "cannot be combined",
+        "can't add"
+       ],
+       "required": true
+      },
+      {
+       "id": "ejemplo",
+       "label": "Shows it with an example (3x + 4x = 7x)",
+       "anyOf": [
+        "7x",
+        "5x",
+        "for example",
+        "example"
+       ],
+       "patterns": [
+        "\\b\\d+x\\s*\\+\\s*\\d+x\\b"
+       ]
+      },
+      {
+       "id": "sustituir",
+       "label": "To evaluate, substitute the letter (brackets if negative)",
+       "anyOf": [
+        "substitut",
+        "replace x",
+        "plug in",
+        "brackets",
+        "parenthes"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "suma-no-semejantes",
+       "label": "Combining unlike terms",
+       "allOf": [
+        "2x + 3 = 5x"
+       ],
+       "correction": "2x + 3 can't be simplified: x and a number are not like terms. It isn't 5x.",
+       "unless": [
+        "isn't",
+        "is not",
+        "can't",
+        "cannot"
+       ]
+      }
+     ],
+     "followUp": "Why isn't 2x + 3 equal to 5x? Check it with x = 10."
+    }
+   },
+   "hints": {
+    "conceptual": "Solo se pueden sumar términos semejantes: los que tienen la misma parte literal (x con x, x² con x², números con números).",
+    "representation": "Agrupa con colores: un color para los términos con x, otro para los números.",
+    "analogous": "3x + 2 + 4x = 7x + 2: 3 manzanas + 4 manzanas = 7 manzanas, pero manzanas + euros no se juntan.",
+    "partialStep": "Junta primero los términos con x, después los números, y no los mezcles."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo usan las hojas de cálculo las fórmulas con letras (celdas) para calcular presupuestos?",
+     "¿Quién empezó a usar letras para representar números y por qué fue un avance tan grande?"
+    ],
+    "resources": [
+     {
+      "title": "Expresión algebraica",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Definiciones y ejemplos; contrasta con tu libro.",
+      "url": "https://es.wikipedia.org/wiki/Expresi%C3%B3n_algebraica"
+     },
+     {
+      "title": "Khan Academy en español: expresiones algebraicas",
+      "kind": "video",
+      "source": "Khan Academy",
+      "whyTrust": "Organización educativa sin ánimo de lucro con vídeos y ejercicios gratuitos.",
+      "url": "https://es.khanacademy.org/math/algebra"
+     }
+    ],
+    "projects": [
+     "Escribe en lenguaje algebraico el precio de una compra: x cuadernos a 2 € y un estuche de 5 €. Calcula el total para 3, 5 y 10 cuadernos."
+    ],
+    "compare": {
+     "question": "¿Qué simplificación de 3x + 2 + 4x es correcta?",
+     "a": "3x + 2 + 4x = 9x, porque se suman todos los números.",
+     "b": "3x + 2 + 4x = 7x + 2: se juntan los términos con x y el 2 queda aparte.",
+     "better": 1,
+     "why": "A mezcla términos no semejantes; B solo junta los que tienen x."
+    }
+   },
+   "activities": [
+    {
+     "id": "ex.valor",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "oneOf": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "c",
+       "oneOf": [
+        1,
+        2,
+        5,
+        7
+       ]
+      },
+      {
+       "name": "v",
+       "oneOf": [
+        -3,
+        -2,
+        2,
+        3
+       ]
+      }
+     ],
+     "prompt": "Calcula el valor de {a}x² + {b}x + {c} para x = {v}.",
+     "answer": {
+      "type": "number",
+      "expr": "a * v * v + b * v + c",
+      "unit": ""
+     },
+     "solution": [
+      "Sustituye con paréntesis: {a} · ({v})² + {b} · ({v}) + {c}.",
+      "({v})² = {v * v}.",
+      "{a * v * v} + {b * v} + {c} = {a * v * v + b * v + c}."
+     ],
+     "success": "Sustituiste con paréntesis y respetaste el orden de las operaciones.",
+     "action": "Sustituye la x por el número entre paréntesis y calcula primero la potencia.",
+     "diagnoses": [
+      {
+       "if": "v < 0 && approx(x, -a * v * v + b * v + c)",
+       "message": "Calculaste ({v})² como si fuera negativo. Un número negativo al cuadrado es positivo: ({v})² = {v * v}.",
+       "tag": "potenciaNegativo"
+      }
+     ]
+    },
+    {
+     "id": "ex.semejantes",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "q",
+       "oneOf": [
+        3,
+        4,
+        6,
+        7
+       ]
+      },
+      {
+       "name": "r",
+       "oneOf": [
+        2,
+        3,
+        5
+       ]
+      }
+     ],
+     "prompt": "Simplifica {p}x + {q} + {r}x. ¿Cuál es el coeficiente de x en el resultado?",
+     "answer": {
+      "type": "number",
+      "expr": "p + r",
+      "unit": ""
+     },
+     "solution": [
+      "Términos con x: {p}x + {r}x = {p + r}x.",
+      "El {q} no tiene x: queda aparte. Resultado: {p + r}x + {q}."
+     ],
+     "success": "Juntaste solo los términos semejantes.",
+     "action": "Suma solo los coeficientes de los términos con x.",
+     "diagnoses": [
+      {
+       "if": "approx(x, p + q + r)",
+       "message": "Sumaste también el {q}, que no tiene x. Solo se juntan términos semejantes: {p + r}x + {q}.",
+       "tag": "sumaNoSemejantes"
+      }
+     ]
+    },
+    {
+     "id": "ex.traduce",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "v",
+       "oneOf": [
+        8,
+        10,
+        12,
+        13,
+        15
+       ]
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3
+       ]
+      },
+      {
+       "name": "m",
+       "oneOf": [
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "prompt": "Si x es la edad de Ana, su madre tiene «{k} veces la edad de Ana más {m} años», es decir, {k}x + {m}. ¿Cuántos años tiene la madre si Ana tiene {v}?",
+     "answer": {
+      "type": "number",
+      "expr": "k * v + m",
+      "unit": "años"
+     },
+     "solution": [
+      "Sustituye x = {v}: {k} · {v} + {m}.",
+      "{k * v} + {m} = {k * v + m} años."
+     ],
+     "success": "Tradujiste la frase y sustituiste bien.",
+     "action": "Primero multiplica, después suma.",
+     "diagnoses": [
+      {
+       "if": "approx(x, k * (v + m))",
+       "message": "Sumaste antes de multiplicar. «{k} veces la edad más {m}» es {k}x + {m}, no {k}(x + {m}).",
+       "tag": "traduccion"
+      }
+     ]
+    },
+    {
+     "id": "ex.junta",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "¿A qué es igual 2x + 3?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "No se puede simplificar más",
+        "correct": true
+       },
+       {
+        "text": "5x",
+        "diagnosis": {
+         "message": "La x y el 3 no son términos semejantes: no se pueden sumar. Compruébalo con x = 10: 2 · 10 + 3 = 23, pero 5 · 10 = 50.",
+         "tag": "sumaNoSemejantes"
+        }
+       },
+       {
+        "text": "6x",
+        "diagnosis": {
+         "message": "Multiplicar 2 · 3 tampoco vale: 2x + 3 es una suma, y la x y el 3 no se juntan.",
+         "tag": "sumaNoSemejantes"
+        }
+       },
+       {
+        "text": "5",
+        "diagnosis": {
+         "message": "La x no desaparece: 2x + 3 depende del valor de x."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "2x y 3 no son semejantes.",
+      "2x + 3 ya está simplificada."
+     ],
+     "success": "Reconociste que términos no semejantes no se juntan."
+    },
+    {
+     "id": "ex.potencia",
+     "taskType": "recall",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "¿Cuánto vale −3²?",
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "−9",
+        "correct": true
+       },
+       {
+        "text": "9",
+        "diagnosis": {
+         "message": "Sin paréntesis, el cuadrado se aplica solo al 3: −3² = −(3²) = −9. Sería 9 si fuera (−3)².",
+         "tag": "potenciaNegativo"
+        }
+       },
+       {
+        "text": "−6",
+        "diagnosis": {
+         "message": "Elevar al cuadrado es multiplicar por sí mismo, no por 2."
+        }
+       },
+       {
+        "text": "6",
+        "diagnosis": {
+         "message": "Elevar al cuadrado es multiplicar por sí mismo, no por 2."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "−3² = −(3 · 3) = −9.",
+      "(−3)² = (−3) · (−3) = 9."
+     ],
+     "success": "Distinguiste −3² de (−3)²."
+    },
+    {
+     "id": "ex.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: simplifica 3x + 2 + 4x. ¿En qué paso se equivoca Leo?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 1,
+      "steps": [
+       "Junto los términos con x: 3x + 4x = 7x.",
+       "Sumo el número: 7x + 2 = 9x.",
+       "Resultado: 9x."
+      ]
+     },
+     "hints": {
+      "conceptual": "Solo se pueden sumar términos semejantes: los que tienen la misma parte literal (x con x, x² con x², números con números).",
+      "representation": "Agrupa con colores: un color para los términos con x, otro para los números.",
+      "analogous": "3x + 2 + 4x = 7x + 2: 3 manzanas + 4 manzanas = 7 manzanas, pero manzanas + euros no se juntan.",
+      "partialStep": "Junta primero los términos con x, después los números, y no los mezcles."
+     },
+     "solution": [
+      "El primer paso está bien.",
+      "7x y 2 no son semejantes: el resultado es 7x + 2."
+     ],
+     "success": "Detectaste que juntó términos no semejantes."
+    },
+    {
+     "id": "ex.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Dos alumnos simplifican x + x. ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "x por x es x².",
+        "Así que x + x = x²."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "Una x más otra x son dos x.",
+        "Así que x + x = 2x."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "x² es x por x, no x más x. Pruébalo con x = 5: 5 + 5 = 10, pero 5² = 25.",
+         "tag": "sumaNoSemejantes"
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "Solo se pueden sumar términos semejantes: los que tienen la misma parte literal (x con x, x² con x², números con números).",
+      "representation": "Agrupa con colores: un color para los términos con x, otro para los números.",
+      "analogous": "3x + 2 + 4x = 7x + 2: 3 manzanas + 4 manzanas = 7 manzanas, pero manzanas + euros no se juntan.",
+      "partialStep": "Junta primero los términos con x, después los números, y no los mezcles."
+     },
+     "solution": [
+      "x + x = 2x (suma).",
+      "x · x = x² (producto)."
+     ],
+     "success": "Distinguiste sumar y multiplicar letras.",
+     "action": "Si dudas, comprueba con un número."
+    },
+    {
+     "id": "ex.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica por qué 3x + 4x = 7x pero 2x + 3 no se puede simplificar, y cómo calcularías el valor de x² + 2x para x = −3.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: solo se pueden juntar términos semejantes, los que tienen la misma parte literal: 3x + 4x = 7x. En 2x + 3 la x y el número no son semejantes, así que no se pueden juntar. Para el valor numérico sustituyo con paréntesis: (−3)² + 2 · (−3) = 9 − 6 = 3."
+     ]
+    },
+    {
+     "id": "ex.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "Solo se pueden sumar términos semejantes: los que tienen la misma parte literal (x con x, x² con x², números con números).",
+      "representation": "Agrupa con colores: un color para los términos con x, otro para los números.",
+      "analogous": "3x + 2 + 4x = 7x + 2: 3 manzanas + 4 manzanas = 7 manzanas, pero manzanas + euros no se juntan.",
+      "partialStep": "Junta primero los términos con x, después los números, y no los mezcles."
+     },
+     "success": "Usaste expresiones algebraicas en una situación nueva.",
+     "action": "Escribe la expresión, sustituye y calcula.",
+     "variants": [
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "En baloncesto, un equipo mete x canastas de 2 puntos y 5 triples: 2x + 15 puntos. ¿Cuántos puntos tiene si mete 23 canastas de 2?",
+       "answer": {
+        "type": "number",
+        "expr": "61",
+        "unit": "puntos"
+       },
+       "solution": [
+        "2 · 23 + 15 = 46 + 15 = 61."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "dinero"
+       ],
+       "prompt": "Un móvil cuesta 15 € al mes más 40 € de alta: 15x + 40. ¿Cuánto has pagado al cabo de 12 meses?",
+       "answer": {
+        "type": "number",
+        "expr": "220",
+        "unit": "€"
+       },
+       "solution": [
+        "15 · 12 + 40 = 180 + 40 = 220 €."
+       ],
+       "tag": "Dinero"
+      },
+      {
+       "interests": [
+        "videojuegos"
+       ],
+       "prompt": "Tu personaje gana 3x² + 10 puntos de experiencia en el nivel x. ¿Cuántos gana en el nivel 4?",
+       "answer": {
+        "type": "number",
+        "expr": "58",
+        "unit": "puntos"
+       },
+       "solution": [
+        "3 · 4² + 10 = 3 · 16 + 10 = 58."
+       ],
+       "tag": "Videojuegos"
+      },
+      {
+       "interests": [],
+       "prompt": "El perímetro de un rectángulo de lados x y x + 3 es 2x + 2(x + 3) = 4x + 6. ¿Cuál es el perímetro si x = 7 cm?",
+       "answer": {
+        "type": "number",
+        "expr": "34",
+        "unit": "cm"
+       },
+       "solution": [
+        "4 · 7 + 6 = 34 cm."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecuaciones1",
+   "title": "Ecuaciones de primer grado",
+   "short": "Despejar x",
+   "goal": "Hoy podrás resolver ecuaciones de primer grado, también con paréntesis y fracciones, y plantear problemas con ellas.",
+   "prerequisites": [
+    "expresiones"
+   ],
+   "explanation": [
+    "Una ecuación es una igualdad con una incógnita. Resolverla es encontrar el valor de x que la hace cierta. Siempre puedes comprobarlo sustituyendo.",
+    "Funciona como una balanza: si haces lo mismo a los dos lados, sigue equilibrada. Por eso «lo que está sumando pasa restando» y «lo que está multiplicando pasa dividiendo»: es hacer la operación contraria en los dos miembros.",
+    "Orden habitual: quitar paréntesis, quitar denominadores, pasar las x a un lado y los números al otro, juntar términos y, al final, dividir entre el coeficiente de x."
+   ],
+   "deeper": "Las ecuaciones permiten resolver problemas de la vida real: plantea la incógnita (x = lo que no sabes), traduce el enunciado a una igualdad, resuelve y comprueba que la solución tiene sentido en el problema.",
+   "alternative": "Imagina una balanza con 3 bolsas iguales y 5 kg en un platillo, y 20 kg en el otro. Si quitas 5 kg de cada lado, 3 bolsas pesan 15 kg, así que cada bolsa pesa 5 kg.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Resuelve 5x − 3 = 2x + 9.",
+    "steps": [
+     "Pasa las x a la izquierda y los números a la derecha: 5x − 2x = 9 + 3.",
+     "3x = 12.",
+     "x = 12 ÷ 3 = 4. Comprobación: 5 · 4 − 3 = 17 y 2 · 4 + 9 = 17."
+    ],
+    "answer": "x = 4"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿qué significa resolver una ecuación? ¿Qué le pasa a un término cuando cambia de miembro?",
+    "keyPoints": [
+     "Encontrar el valor de x que la hace cierta.",
+     "Si suma, pasa restando (y al revés).",
+     "Si multiplica, pasa dividiendo (y al revés)."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "balanza",
+       "label": "Se hace lo mismo en los dos miembros (como una balanza)",
+       "anyOf": [
+        "los dos lados",
+        "los dos miembros",
+        "ambos lados",
+        "balanza",
+        "a los dos",
+        "operacion contraria",
+        "lo mismo"
+       ],
+       "required": true
+      },
+      {
+       "id": "pasos",
+       "label": "Pasos: términos con x a un lado, números al otro, y dividir por el coeficiente",
+       "anyOf": [
+        "pasa restando",
+        "pasa dividiendo",
+        "divido entre",
+        "resto",
+        "dividir entre",
+        "despej"
+       ],
+       "patterns": [
+        "\\b\\d+x\\s*=\\s*\\d+"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Comprueba la solución sustituyendo",
+       "anyOf": [
+        "compruebo",
+        "comprobar",
+        "sustitu",
+        "comprobacion",
+        "se cumple"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "signo-transponer",
+       "label": "Pasar un término sin cambiarle el signo",
+       "allOf": [
+        "pasa",
+        "mismo signo"
+       ],
+       "correction": "Al pasar un término al otro lado cambia la operación: lo que suma pasa restando.",
+       "alsoAllOf": [
+        [
+         "pasa",
+         "sumando",
+         "sigue sumando"
+        ]
+       ],
+       "unless": [
+        "no",
+        "cambia"
+       ]
+      },
+      {
+       "id": "dividir-transponer",
+       "label": "Pasar un coeficiente restando en vez de dividiendo",
+       "allOf": [
+        "3x",
+        "resto 3"
+       ],
+       "correction": "Si el 3 multiplica a la x, pasa dividiendo, no restando.",
+       "alsoAllOf": [
+        [
+         "multiplica",
+         "pasa restando"
+        ]
+       ],
+       "unless": [
+        "no"
+       ]
+      }
+     ],
+     "followUp": "En 3x = 12, ¿por qué no se puede restar 3 para despejar x?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "balanza",
+       "label": "Do the same to both sides (like a balance)",
+       "anyOf": [
+        "both sides",
+        "each side",
+        "balance",
+        "same thing",
+        "opposite operation",
+        "inverse operation"
+       ],
+       "required": true
+      },
+      {
+       "id": "pasos",
+       "label": "Steps: x terms on one side, numbers on the other, divide by the coefficient",
+       "anyOf": [
+        "subtract",
+        "divide by",
+        "move",
+        "isolate",
+        "solve for"
+       ],
+       "patterns": [
+        "\\b\\d+x\\s*=\\s*\\d+"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Checks the solution by substituting",
+       "anyOf": [
+        "check",
+        "substitut",
+        "plug",
+        "works"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "signo-transponer",
+       "label": "Moving a term without changing its sign",
+       "allOf": [
+        "move",
+        "same sign"
+       ],
+       "correction": "When a term moves to the other side its operation changes: adding becomes subtracting.",
+       "unless": [
+        "not",
+        "changes"
+       ]
+      },
+      {
+       "id": "dividir-transponer",
+       "label": "Subtracting a coefficient instead of dividing",
+       "allOf": [
+        "3x",
+        "subtract 3"
+       ],
+       "correction": "If 3 multiplies x, you divide by 3, not subtract it.",
+       "unless": [
+        "not"
+       ]
+      }
+     ],
+     "followUp": "In 3x = 12, why can't you subtract 3 to find x?"
+    }
+   },
+   "hints": {
+    "conceptual": "Una ecuación es una balanza: lo que hagas a un lado, hazlo al otro. Para despejar x, deshaz las operaciones en orden inverso.",
+    "representation": "Dibuja una balanza con las x en un platillo y los números en el otro.",
+    "analogous": "3x + 5 = 20 → resta 5 a los dos lados: 3x = 15 → divide los dos lados entre 3: x = 5.",
+    "partialStep": "Lo que suma pasa restando; lo que multiplica pasa dividiendo."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo se usaban las ecuaciones en los problemas de herencias y comercio del matemático al-Juarismi, de cuyo nombre viene la palabra «algoritmo»?",
+     "¿Qué problema de tu vida diaria podrías resolver con una ecuación?"
+    ],
+    "resources": [
+     {
+      "title": "Ecuaciones con balanzas",
+      "kind": "simulation",
+      "source": "PhET, Universidad de Colorado",
+      "whyTrust": "Simulación gratuita para resolver ecuaciones con una balanza.",
+      "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+     },
+     {
+      "title": "Ecuación de primer grado",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Método de resolución e historia; contrasta con tu libro.",
+      "url": "https://es.wikipedia.org/wiki/Ecuaci%C3%B3n_de_primer_grado"
+     }
+    ],
+    "projects": [
+     "Inventa tres problemas de tu día a día (dinero, tiempo, deporte) que se resuelvan con una ecuación y resuélvelos."
+    ],
+    "compare": {
+     "question": "¿Qué explicación de por qué en 3x + 5 = 20 el 5 «pasa restando» es correcta?",
+     "a": "Porque es una regla: los números cambian de signo al cambiar de lado.",
+     "b": "Porque restamos 5 a los dos lados de la igualdad, y así sigue siendo cierta: 3x = 15.",
+     "better": 1,
+     "why": "A recita la regla; B explica de dónde sale y permite no equivocarse con productos y divisiones."
+    }
+   },
+   "activities": [
+    {
+     "id": "e1.basica",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        1,
+        3,
+        5,
+        7
+       ]
+      },
+      {
+       "name": "c",
+       "expr": "a * x0 + b"
+      }
+     ],
+     "constraints": [
+      "a != 2 || x0 != 2"
+     ],
+     "prompt": "Resuelve {a}x + {b} = {c}.",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "Resta {b} a los dos lados: {a}x = {c - b}.",
+      "Divide los dos lados entre {a}: x = {x0}.",
+      "Comprobación: {a} · {x0} + {b} = {c}."
+     ],
+     "success": "Deshiciste las operaciones en orden: primero la suma, luego el producto.",
+     "action": "Primero quita lo que suma, después divide por el coeficiente.",
+     "diagnoses": [
+      {
+       "if": "approx(x, (c + b) / a)",
+       "message": "Pasaste el {b} sumando. Como está sumando, pasa restando: {a}x = {c} − {b}.",
+       "tag": "signoTransponer"
+      },
+      {
+       "if": "approx(x, c - b - a)",
+       "message": "Pasaste el {a} restando, pero está multiplicando a la x: pasa dividiendo.",
+       "tag": "dividirTransponer"
+      }
+     ]
+    },
+    {
+     "id": "e1.ambos",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "name": "d",
+       "oneOf": [
+        2,
+        3
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        1,
+        2,
+        4
+       ]
+      },
+      {
+       "name": "e",
+       "expr": "(a - d) * x0 + b"
+      }
+     ],
+     "prompt": "Resuelve {a}x + {b} = {d}x + {e}.",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "x a la izquierda, números a la derecha: {a}x − {d}x = {e} − {b}.",
+      "{a - d}x = {e - b}.",
+      "x = {x0}."
+     ],
+     "success": "Agrupaste las x en un lado y los números en el otro, cambiando los signos.",
+     "action": "Al pasar {d}x a la izquierda, resta; al pasar {b} a la derecha, resta.",
+     "diagnoses": [
+      {
+       "if": "approx(x, (e - b) / (a + d))",
+       "message": "Pasaste el {d}x sumando. Está sumando en la derecha, así que pasa restando: {a}x − {d}x.",
+       "tag": "signoTransponer"
+      },
+      {
+       "if": "approx(x, (e + b) / (a - d))",
+       "message": "Pasaste el {b} sumando. Está sumando, así que pasa restando: {e} − {b}.",
+       "tag": "signoTransponer"
+      }
+     ]
+    },
+    {
+     "id": "e1.parentesis",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        1,
+        2,
+        5
+       ]
+      },
+      {
+       "name": "c",
+       "expr": "a * (x0 + b)"
+      }
+     ],
+     "prompt": "Resuelve {a}(x + {b}) = {c}.",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "Quita el paréntesis multiplicando todo: {a}x + {a * b} = {c}.",
+      "{a}x = {c - a * b}.",
+      "x = {x0}."
+     ],
+     "success": "Multiplicaste el {a} por todos los términos del paréntesis.",
+     "action": "El número de fuera multiplica a todo lo de dentro.",
+     "diagnoses": [
+      {
+       "if": "approx(x, (c - b) / a)",
+       "message": "Multiplicaste el {a} solo por la x. Multiplica todo el paréntesis: {a}x + {a * b}.",
+       "tag": "parentesis"
+      }
+     ]
+    },
+    {
+     "id": "e1.fraccion",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "x0",
+       "expr": "a * k"
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "c",
+       "expr": "k + b"
+      }
+     ],
+     "prompt": "Resuelve x/{a} + {b} = {c}.",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "Resta {b}: x/{a} = {c - b}.",
+      "Como la x está dividida entre {a}, pasa multiplicando: x = {c - b} · {a} = {x0}."
+     ],
+     "success": "Deshiciste la división multiplicando.",
+     "action": "Lo que divide pasa multiplicando.",
+     "diagnoses": [
+      {
+       "if": "approx(x, (c - b) / a)",
+       "message": "Dividiste entre {a}, pero la x ya está dividida entre {a}: pasa multiplicando.",
+       "tag": "dividirTransponer"
+      }
+     ]
+    },
+    {
+     "id": "e1.despeja",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "En la ecuación 3x = 12, ¿cómo se despeja la x?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "Dividiendo los dos miembros entre 3: x = 4",
+        "correct": true
+       },
+       {
+        "text": "Restando 3: x = 9",
+        "diagnosis": {
+         "message": "El 3 multiplica a la x, no la suma: se deshace dividiendo. Comprueba: 3 · 9 = 27, no 12.",
+         "tag": "dividirTransponer"
+        }
+       },
+       {
+        "text": "Multiplicando por 3: x = 36",
+        "diagnosis": {
+         "message": "Multiplicar no deshace un producto. Hay que dividir: 12 ÷ 3."
+        }
+       },
+       {
+        "text": "Sumando 3: x = 15",
+        "diagnosis": {
+         "message": "El 3 multiplica: se deshace dividiendo.",
+         "tag": "dividirTransponer"
+        }
+       }
+      ]
+     },
+     "solution": [
+      "3x significa 3 · x.",
+      "Dividimos los dos lados entre 3: x = 4. Comprobación: 3 · 4 = 12."
+     ],
+     "success": "Deshiciste el producto con una división."
+    },
+    {
+     "id": "e1.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: resuelve 5x − 3 = 2x + 9. ¿En qué paso se equivoca Ana?",
+     "answer": {
+      "type": "findError",
+      "author": "Ana",
+      "wrongStep": 0,
+      "steps": [
+       "5x − 2x = 9 − 3.",
+       "3x = 6.",
+       "x = 2."
+      ]
+     },
+     "hints": {
+      "conceptual": "Una ecuación es una balanza: lo que hagas a un lado, hazlo al otro. Para despejar x, deshaz las operaciones en orden inverso.",
+      "representation": "Dibuja una balanza con las x en un platillo y los números en el otro.",
+      "analogous": "3x + 5 = 20 → resta 5 a los dos lados: 3x = 15 → divide los dos lados entre 3: x = 5.",
+      "partialStep": "Lo que suma pasa restando; lo que multiplica pasa dividiendo."
+     },
+     "solution": [
+      "El −3 está restando: pasa sumando. 5x − 2x = 9 + 3.",
+      "3x = 12, así que x = 4. Comprobación: 17 = 17."
+     ],
+     "success": "Detectaste el signo al cambiar de miembro."
+    },
+    {
+     "id": "e1.problema",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        12
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        6,
+        10,
+        15
+       ]
+      },
+      {
+       "name": "c",
+       "expr": "a * x0 + b"
+      }
+     ],
+     "prompt": "Piensa un número. Si lo multiplicas por {a} y le sumas {b}, obtienes {c}. ¿Qué número es?",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "Ecuación: {a}x + {b} = {c}.",
+      "{a}x = {c - b} → x = {x0}."
+     ],
+     "success": "Tradujiste el problema a una ecuación y la resolviste.",
+     "action": "Escribe la ecuación con x y resuélvela.",
+     "diagnoses": [
+      {
+       "if": "approx(x, (c + b) / a)",
+       "message": "Sumaste {b} en lugar de restarlo al despejar.",
+       "tag": "signoTransponer"
+      }
+     ]
+    },
+    {
+     "id": "e1.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo resolverías 3x + 5 = 20 y por qué los términos «cambian de operación» al pasar al otro lado.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: una ecuación es como una balanza, y si hago lo mismo a los dos lados sigue igual. Resto 5 a los dos lados: 3x = 15. Divido entre 3 los dos lados: x = 5. Por eso lo que suma pasa restando y lo que multiplica pasa dividiendo. Compruebo: 3 · 5 + 5 = 20."
+     ]
+    },
+    {
+     "id": "e1.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "Una ecuación es una balanza: lo que hagas a un lado, hazlo al otro. Para despejar x, deshaz las operaciones en orden inverso.",
+      "representation": "Dibuja una balanza con las x en un platillo y los números en el otro.",
+      "analogous": "3x + 5 = 20 → resta 5 a los dos lados: 3x = 15 → divide los dos lados entre 3: x = 5.",
+      "partialStep": "Lo que suma pasa restando; lo que multiplica pasa dividiendo."
+     },
+     "success": "Planteaste y resolviste una ecuación en una situación nueva.",
+     "action": "Llama x a lo que no sabes y escribe la igualdad.",
+     "variants": [
+      {
+       "interests": [
+        "dinero"
+       ],
+       "prompt": "Tienes 50 € y ahorras 15 € a la semana. ¿Cuántas semanas tardas en tener 200 €?",
+       "answer": {
+        "type": "number",
+        "expr": "10",
+        "unit": "semanas"
+       },
+       "solution": [
+        "50 + 15x = 200.",
+        "15x = 150 → x = 10."
+       ],
+       "tag": "Dinero"
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un equipo ha ganado 3 partidos más que el doble de los que ha perdido, y ha ganado 21. ¿Cuántos ha perdido?",
+       "answer": {
+        "type": "number",
+        "expr": "9",
+        "unit": "partidos"
+       },
+       "solution": [
+        "2x + 3 = 21.",
+        "2x = 18 → x = 9."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "cocina"
+       ],
+       "prompt": "Una receta para x personas lleva 50x + 100 g de harina. Tienes 600 g. ¿Para cuántas personas llega?",
+       "answer": {
+        "type": "number",
+        "expr": "10",
+        "unit": "personas"
+       },
+       "solution": [
+        "50x + 100 = 600 → 50x = 500 → x = 10."
+       ],
+       "tag": "Cocina"
+      },
+      {
+       "interests": [],
+       "prompt": "El perímetro de un rectángulo es 46 cm y un lado mide 5 cm más que el otro. ¿Cuánto mide el lado corto?",
+       "answer": {
+        "type": "number",
+        "expr": "9",
+        "unit": "cm"
+       },
+       "solution": [
+        "2x + 2(x + 5) = 46.",
+        "4x + 10 = 46 → x = 9 cm."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "identidades",
+   "title": "Productos notables y factor común",
+   "short": "(a + b)² = a² + 2ab + b²",
+   "goal": "Hoy podrás desarrollar productos notables, sacar factor común y evitar el error más frecuente del álgebra: (a + b)² = a² + b².",
+   "prerequisites": [
+    "expresiones"
+   ],
+   "explanation": [
+    "Los productos notables son multiplicaciones que aparecen tanto que conviene saberlas: (a + b)² = a² + 2ab + b²; (a − b)² = a² − 2ab + b²; (a + b)(a − b) = a² − b².",
+    "Salen de multiplicar término a término: (a + b)² = (a + b)(a + b) = a² + ab + ba + b². El término 2ab, el doble producto, es el que más se olvida.",
+    "Sacar factor común es el proceso inverso de quitar paréntesis: 6x² + 9x = 3x(2x + 3). Se busca lo que se repite en todos los términos (el mayor número y la menor potencia de x)."
+   ],
+   "deeper": "Los productos notables tienen una imagen geométrica: un cuadrado de lado a + b se divide en un cuadrado a², otro b² y dos rectángulos de área ab. Por eso (a + b)² tiene que ser mayor que a² + b².",
+   "alternative": "Si cambias las baldosas de un suelo cuadrado de 3 m de lado por uno de 3 + 2 = 5 m, no añades 2² = 4 m²: pasas de 9 a 25 m². Las dos franjas de 3 × 2 también hay que cubrirlas.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Desarrolla (x + 5)² y comprueba el resultado con x = 2.",
+    "steps": [
+     "(x + 5)² = x² + 2 · x · 5 + 5².",
+     "= x² + 10x + 25.",
+     "Con x = 2: (2 + 5)² = 49 y 4 + 20 + 25 = 49."
+    ],
+    "answer": "x² + 10x + 25"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿a qué es igual (a + b)²? ¿Y (a + b)(a − b)? ¿Por qué (a + b)² no es a² + b²?",
+    "keyPoints": [
+     "a² + 2ab + b².",
+     "a² − b².",
+     "Falta el doble producto 2ab."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "doble",
+       "label": "Incluye el doble producto 2ab",
+       "anyOf": [
+        "doble producto",
+        "2ab",
+        "2 por a por b",
+        "dos veces"
+       ],
+       "patterns": [
+        "\\b2\\s*(por\\s*)?\\d*\\s*x\\b",
+        "\\b\\d+x\\b"
+       ],
+       "required": true
+      },
+      {
+       "id": "multiplicar",
+       "label": "Lo justifica multiplicando término a término",
+       "anyOf": [
+        "multiplic",
+        "cada termino",
+        "por cada",
+        "(a + b)(a + b)",
+        "termino a termino"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Lo comprueba con números o con el dibujo del cuadrado",
+       "anyOf": [
+        "compruebo",
+        "con numeros",
+        "por ejemplo",
+        "cuadrado",
+        "rectangulos"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "cuadrado-suma",
+       "label": "Escribir (a + b)² = a² + b²",
+       "allOf": [
+        "a2 + b2"
+       ],
+       "correction": "(a + b)² = a² + 2ab + b²: no olvides el doble producto.",
+       "alsoAllOf": [
+        [
+         "cuadrado de cada"
+        ],
+        [
+         "eleva cada",
+         "cuadrado"
+        ]
+       ],
+       "unless": [
+        "no es",
+        "falta",
+        "doble"
+       ]
+      }
+     ],
+     "followUp": "¿Por qué (3 + 4)² no es 3² + 4²? Calcula las dos cosas."
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "doble",
+       "label": "Includes the double product 2ab",
+       "anyOf": [
+        "double product",
+        "2ab",
+        "twice"
+       ],
+       "patterns": [
+        "\\b2\\s*\\d*\\s*x\\b",
+        "\\b\\d+x\\b"
+       ],
+       "required": true
+      },
+      {
+       "id": "multiplicar",
+       "label": "Justifies it by multiplying term by term",
+       "anyOf": [
+        "multipl",
+        "each term",
+        "term by term"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Checks it with numbers or the square picture",
+       "anyOf": [
+        "check",
+        "with numbers",
+        "for example",
+        "square",
+        "rectangles"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "cuadrado-suma",
+       "label": "Writing (a + b)² = a² + b²",
+       "allOf": [
+        "a2 + b2"
+       ],
+       "correction": "(a + b)² = a² + 2ab + b²: don't forget the double product.",
+       "alsoAllOf": [
+        [
+         "square each"
+        ]
+       ],
+       "unless": [
+        "isn't",
+        "is not",
+        "missing",
+        "double"
+       ]
+      }
+     ],
+     "followUp": "Why isn't (3 + 4)² equal to 3² + 4²? Work out both."
+    }
+   },
+   "hints": {
+    "conceptual": "(a + b)² no es a² + b²: falta el doble producto. (a + b)² = a² + 2ab + b².",
+    "representation": "Dibuja un cuadrado de lado a + b: tiene un cuadrado a², otro b² y dos rectángulos a · b.",
+    "analogous": "(x + 3)² = x² + 6x + 9. Comprueba con x = 1: (1 + 3)² = 16 y 1 + 6 + 9 = 16.",
+    "partialStep": "Escribe el producto (a + b)(a + b) y multiplica cada término por cada término."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo se demostraba (a + b)² con figuras en la Grecia antigua, sin letras?",
+     "¿Para qué sirve sacar factor común al resolver ecuaciones de segundo grado?"
+    ],
+    "resources": [
+     {
+      "title": "Productos notables",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Lista de identidades con demostraciones geométricas.",
+      "url": "https://es.wikipedia.org/wiki/Producto_notable"
+     },
+     {
+      "title": "Khan Academy en español: álgebra",
+      "kind": "video",
+      "source": "Khan Academy",
+      "whyTrust": "Vídeos y ejercicios gratuitos de una organización sin ánimo de lucro.",
+      "url": "https://es.khanacademy.org/math/algebra"
+     }
+    ],
+    "projects": [
+     "Recorta en papel un cuadrado de lado a + b dividido en sus cuatro piezas (a², b² y dos rectángulos ab) y úsalo para explicar la fórmula."
+    ],
+    "compare": {
+     "question": "¿Qué desarrollo de (x + 3)² es correcto?",
+     "a": "x² + 9, porque se eleva al cuadrado cada término.",
+     "b": "x² + 6x + 9, porque (x + 3)(x + 3) tiene también los productos x · 3 y 3 · x.",
+     "better": 1,
+     "why": "A olvida el doble producto; B multiplica término a término."
+    }
+   },
+   "activities": [
+    {
+     "id": "id.valor",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "v",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "prompt": "Calcula (x + {a})² para x = {v}.",
+     "answer": {
+      "type": "number",
+      "expr": "(v + a) * (v + a)",
+      "unit": ""
+     },
+     "solution": [
+      "Primero el paréntesis: {v} + {a} = {v + a}.",
+      "Después el cuadrado: {v + a}² = {(v + a) * (v + a)}."
+     ],
+     "success": "Calculaste el paréntesis antes de elevar al cuadrado.",
+     "action": "Haz primero la suma del paréntesis y después el cuadrado.",
+     "diagnoses": [
+      {
+       "if": "approx(x, v * v + a * a)",
+       "message": "Elevaste cada término al cuadrado por separado ({v}² + {a}²). Falta el doble producto: (x + {a})² = x² + {2 * a}x + {a * a}.",
+       "tag": "cuadradoSuma"
+      }
+     ]
+    },
+    {
+     "id": "id.coef",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "prompt": "Desarrolla (x + {a})². ¿Cuál es el coeficiente del término en x?",
+     "answer": {
+      "type": "number",
+      "expr": "2 * a",
+      "unit": ""
+     },
+     "solution": [
+      "(x + {a})² = x² + 2 · {a} · x + {a}².",
+      "= x² + {2 * a}x + {a * a}: el coeficiente es {2 * a}."
+     ],
+     "success": "No olvidaste el doble producto.",
+     "action": "El término en x es el doble producto: 2 · x · {a}.",
+     "diagnoses": [
+      {
+       "if": "approx(x, 0)",
+       "message": "Si no hay término en x, has hecho x² + {a * a}. Falta el doble producto: 2 · {a} · x.",
+       "tag": "cuadradoSuma"
+      },
+      {
+       "if": "approx(x, a)",
+       "message": "Pusiste {a}x, pero son dos productos (x · {a} y {a} · x): {2 * a}x.",
+       "tag": "cuadradoSuma"
+      }
+     ]
+    },
+    {
+     "id": "id.difer",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "a",
+       "oneOf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ],
+     "prompt": "Desarrolla (x + {a})(x − {a}). El resultado es x² − ¿qué número?",
+     "answer": {
+      "type": "number",
+      "expr": "a * a",
+      "unit": ""
+     },
+     "solution": [
+      "Suma por diferencia: (x + {a})(x − {a}) = x² − {a}².",
+      "= x² − {a * a}. Los términos en x se anulan."
+     ],
+     "success": "Usaste la suma por diferencia.",
+     "action": "(a + b)(a − b) = a² − b².",
+     "diagnoses": [
+      {
+       "if": "approx(x, 2 * a)",
+       "message": "No es 2 · {a}: los términos se multiplican, {a} · {a} = {a * a}.",
+       "tag": "cuadradoSuma"
+      }
+     ]
+    },
+    {
+     "id": "id.factor",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "m",
+       "oneOf": [
+        2,
+        3
+       ]
+      },
+      {
+       "name": "n",
+       "oneOf": [
+        5,
+        7
+       ]
+      }
+     ],
+     "prompt": "Saca factor común en {k * m}x² + {k * n}x = ☐x({m}x + {n}). ¿Qué número va en el recuadro?",
+     "answer": {
+      "type": "number",
+      "expr": "k",
+      "unit": ""
+     },
+     "solution": [
+      "{k} divide a {k * m} y a {k * n}; x está en los dos términos.",
+      "{k * m}x² + {k * n}x = {k}x({m}x + {n})."
+     ],
+     "success": "Encontraste el factor común.",
+     "action": "Busca el mayor número que divide a los dos coeficientes."
+    },
+    {
+     "id": "id.formula",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "¿A qué es igual (a + b)²?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "a² + 2ab + b²",
+        "correct": true
+       },
+       {
+        "text": "a² + b²",
+        "diagnosis": {
+         "message": "Falta el doble producto. Compruébalo: (1 + 1)² = 4, pero 1² + 1² = 2.",
+         "tag": "cuadradoSuma"
+        }
+       },
+       {
+        "text": "2a + 2b",
+        "diagnosis": {
+         "message": "Elevar al cuadrado no es multiplicar por 2."
+        }
+       },
+       {
+        "text": "a² + ab + b²",
+        "diagnosis": {
+         "message": "Son dos productos ab (a · b y b · a): 2ab.",
+         "tag": "cuadradoSuma"
+        }
+       }
+      ]
+     },
+     "solution": [
+      "(a + b)(a + b) = a² + ab + ba + b² = a² + 2ab + b²."
+     ],
+     "success": "Recordaste el doble producto."
+    },
+    {
+     "id": "id.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: desarrolla (x + 5)². ¿En qué paso se equivoca Leo?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 0,
+      "steps": [
+       "(x + 5)² = x² + 5².",
+       "= x² + 25.",
+       "Resultado: x² + 25."
+      ]
+     },
+     "hints": {
+      "conceptual": "(a + b)² no es a² + b²: falta el doble producto. (a + b)² = a² + 2ab + b².",
+      "representation": "Dibuja un cuadrado de lado a + b: tiene un cuadrado a², otro b² y dos rectángulos a · b.",
+      "analogous": "(x + 3)² = x² + 6x + 9. Comprueba con x = 1: (1 + 3)² = 16 y 1 + 6 + 9 = 16.",
+      "partialStep": "Escribe el producto (a + b)(a + b) y multiplica cada término por cada término."
+     },
+     "solution": [
+      "Falta el doble producto: (x + 5)² = x² + 10x + 25.",
+      "Con x = 1: (1 + 5)² = 36, pero 1 + 25 = 26."
+     ],
+     "success": "Detectaste el error más frecuente del álgebra."
+    },
+    {
+     "id": "id.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Dos alumnos calculan (3 + 4)². ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "(3 + 4)² = 3² + 4².",
+        "= 9 + 16 = 25."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "(3 + 4)² = 7².",
+        "= 49."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "El cuadrado de una suma no es la suma de los cuadrados: falta 2 · 3 · 4 = 24.",
+         "tag": "cuadradoSuma"
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "(a + b)² no es a² + b²: falta el doble producto. (a + b)² = a² + 2ab + b².",
+      "representation": "Dibuja un cuadrado de lado a + b: tiene un cuadrado a², otro b² y dos rectángulos a · b.",
+      "analogous": "(x + 3)² = x² + 6x + 9. Comprueba con x = 1: (1 + 3)² = 16 y 1 + 6 + 9 = 16.",
+      "partialStep": "Escribe el producto (a + b)(a + b) y multiplica cada término por cada término."
+     },
+     "solution": [
+      "(3 + 4)² = 49.",
+      "3² + 2 · 3 · 4 + 4² = 9 + 24 + 16 = 49."
+     ],
+     "success": "Comprobaste con números.",
+     "action": "Ante una duda de álgebra, prueba con números pequeños."
+    },
+    {
+     "id": "id.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica por qué (a + b)² no es a² + b², con un ejemplo numérico o con un dibujo.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: (a + b)² es (a + b) por (a + b); al multiplicar cada término por cada término salen a², b² y dos veces ab, el doble producto. Con números: (3 + 4)² = 49, pero 9 + 16 = 25; faltan 2 · 3 · 4 = 24. En el dibujo, un cuadrado de lado a + b tiene dos rectángulos además de los dos cuadrados."
+     ]
+    },
+    {
+     "id": "id.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "(a + b)² no es a² + b²: falta el doble producto. (a + b)² = a² + 2ab + b².",
+      "representation": "Dibuja un cuadrado de lado a + b: tiene un cuadrado a², otro b² y dos rectángulos a · b.",
+      "analogous": "(x + 3)² = x² + 6x + 9. Comprueba con x = 1: (1 + 3)² = 16 y 1 + 6 + 9 = 16.",
+      "partialStep": "Escribe el producto (a + b)(a + b) y multiplica cada término por cada término."
+     },
+     "success": "Aplicaste los productos notables a una situación nueva.",
+     "action": "Escribe el producto y desarrolla término a término.",
+     "variants": [
+      {
+       "interests": [
+        "arte"
+       ],
+       "prompt": "Un cuadro cuadrado de 40 cm de lado lleva un marco de 5 cm alrededor. ¿Qué área ocupa con el marco? (lado 40 + 2 · 5)",
+       "answer": {
+        "type": "number",
+        "expr": "2500",
+        "unit": "cm²"
+       },
+       "solution": [
+        "Lado total: 50 cm.",
+        "Área: 50² = 2500 cm² (no 40² + 10² = 1700)."
+       ],
+       "tag": "Arte"
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Una pista cuadrada de 20 m de lado se amplía 3 m por cada lado (lado 26 m). ¿Cuántos m² de superficie nueva hay que pavimentar?",
+       "answer": {
+        "type": "number",
+        "expr": "276",
+        "unit": "m²"
+       },
+       "solution": [
+        "26² − 20² = 676 − 400 = 276 m².",
+        "O bien (26 + 20)(26 − 20) = 46 · 6 = 276."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "ciencia"
+       ],
+       "prompt": "Calcula 102 · 98 de cabeza usando (100 + 2)(100 − 2).",
+       "answer": {
+        "type": "number",
+        "expr": "9996",
+        "unit": ""
+       },
+       "solution": [
+        "100² − 2² = 10 000 − 4 = 9996."
+       ],
+       "tag": "Ciencia"
+      },
+      {
+       "interests": [],
+       "prompt": "Calcula 31² de cabeza usando (30 + 1)².",
+       "answer": {
+        "type": "number",
+        "expr": "961",
+        "unit": ""
+       },
+       "solution": [
+        "30² + 2 · 30 · 1 + 1² = 900 + 60 + 1 = 961."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecuaciones2",
+   "title": "Ecuaciones de segundo grado",
+   "short": "x = (−b ± √Δ) / 2a",
+   "goal": "Hoy podrás resolver ecuaciones de segundo grado completas e incompletas, saber cuántas soluciones tienen y usarlas en problemas.",
+   "prerequisites": [
+    "ecuaciones1",
+    "identidades"
+   ],
+   "explanation": [
+    "Una ecuación de segundo grado tiene la forma ax² + bx + c = 0. Puede tener dos soluciones, una o ninguna real. Por ejemplo, x² = 9 tiene dos: x = 3 y x = −3, porque los dos al cuadrado dan 9.",
+    "Fórmula general: x = (−b ± √(b² − 4ac)) / 2a. El número b² − 4ac se llama discriminante (Δ) y dice cuántas soluciones hay.",
+    "Las incompletas se resuelven más rápido. Si falta c (por ejemplo, x² − 5x = 0), se saca factor común: x(x − 5) = 0, así que x = 0 o x = 5. ¡No dividas entre x, porque perderías la solución x = 0!"
+   ],
+   "deeper": "En los problemas, después de resolver hay que mirar si las dos soluciones tienen sentido: una longitud o un número de personas no puede ser negativo. La gráfica de y = ax² + bx + c es una parábola, y las soluciones son los puntos donde corta al eje X.",
+   "alternative": "Piensa en x² = 9 como «¿qué número al cuadrado da 9?». Hay dos candidatos, 3 y −3, igual que hay dos caminos para llegar a la misma plaza.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Resuelve x² − 5x + 6 = 0.",
+    "steps": [
+     "a = 1, b = −5, c = 6.",
+     "Δ = (−5)² − 4 · 1 · 6 = 25 − 24 = 1.",
+     "x = (5 ± 1) / 2: x = 3 y x = 2."
+    ],
+    "answer": "x = 3 y x = 2"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿cuántas soluciones puede tener una ecuación de segundo grado? ¿Qué indica el discriminante? ¿Por qué no se divide entre x en x² = 5x?",
+    "keyPoints": [
+     "Dos, una o ninguna real.",
+     "Δ > 0: dos; Δ = 0: una; Δ < 0: ninguna.",
+     "Se perdería la solución x = 0: hay que sacar factor común."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "dos",
+       "label": "Puede tener dos soluciones (también la negativa o x = 0)",
+       "anyOf": [
+        "dos soluciones",
+        "dos valores",
+        "y -",
+        "y menos",
+        "x = 0",
+        "tambien",
+        "mas o menos"
+       ],
+       "required": true
+      },
+      {
+       "id": "metodo",
+       "label": "Usa la fórmula o el factor común según el caso",
+       "anyOf": [
+        "formula",
+        "discriminante",
+        "factor comun",
+        "b2 - 4ac",
+        "raiz"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Comprueba las soluciones o su sentido",
+       "anyOf": [
+        "compruebo",
+        "sustitu",
+        "tiene sentido",
+        "no puede ser negativ",
+        "comprobar"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "olvidar-solucion",
+       "label": "Dar una sola solución cuando hay dos",
+       "allOf": [
+        "solo",
+        "una solucion"
+       ],
+       "correction": "x² = 9 tiene dos soluciones: 3 y −3. Y en x² = 5x no se divide entre x: x = 0 también es solución.",
+       "alsoAllOf": [
+        [
+         "divido entre x"
+        ]
+       ],
+       "unless": [
+        "no",
+        "dos"
+       ]
+      }
+     ],
+     "followUp": "¿Cuántas soluciones tiene x² = 16? ¿Y x² = 5x? Compruébalo."
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "dos",
+       "label": "There can be two solutions (including the negative one or x = 0)",
+       "anyOf": [
+        "two solutions",
+        "two values",
+        "and minus",
+        "x = 0",
+        "plus or minus",
+        "also"
+       ],
+       "required": true
+      },
+      {
+       "id": "metodo",
+       "label": "Uses the formula or factorising as appropriate",
+       "anyOf": [
+        "formula",
+        "discriminant",
+        "factor",
+        "b2 - 4ac",
+        "square root"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Checks the solutions or whether they make sense",
+       "anyOf": [
+        "check",
+        "substitut",
+        "makes sense",
+        "can't be negative"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "olvidar-solucion",
+       "label": "Giving one solution when there are two",
+       "allOf": [
+        "only",
+        "one solution"
+       ],
+       "correction": "x² = 9 has two solutions: 3 and −3. And in x² = 5x don't divide by x: x = 0 is a solution too.",
+       "alsoAllOf": [
+        [
+         "divide by x"
+        ]
+       ],
+       "unless": [
+        "not",
+        "two"
+       ]
+      }
+     ],
+     "followUp": "How many solutions does x² = 16 have? And x² = 5x? Check them."
+    }
+   },
+   "hints": {
+    "conceptual": "Una ecuación de segundo grado puede tener dos, una o ninguna solución real. Fórmula: x = (−b ± √(b² − 4ac)) / 2a.",
+    "representation": "Calcula primero el discriminante b² − 4ac: si es positivo hay dos soluciones; si es 0, una; si es negativo, ninguna real.",
+    "analogous": "x² − 5x + 6 = 0: a = 1, b = −5, c = 6. Discriminante 25 − 24 = 1. x = (5 ± 1) / 2: x = 3 y x = 2.",
+    "partialStep": "Identifica a, b y c con su signo y sustituye en la fórmula."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo resolvían los babilonios ecuaciones de segundo grado hace casi 4000 años, sin fórmula?",
+     "¿Por qué la trayectoria de un balón es una parábola?"
+    ],
+    "resources": [
+     {
+      "title": "Ecuación de segundo grado",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Fórmula, discriminante e historia; contrasta con tu libro.",
+      "url": "https://es.wikipedia.org/wiki/Ecuaci%C3%B3n_de_segundo_grado"
+     },
+     {
+      "title": "GeoGebra: gráficas",
+      "kind": "simulation",
+      "source": "GeoGebra",
+      "whyTrust": "Calculadora gráfica gratuita usada en muchos institutos.",
+      "url": "https://www.geogebra.org/graphing"
+     }
+    ],
+    "projects": [
+     "Con GeoGebra, dibuja y = x² − 5x + 6, y = x² − 4x + 4 e y = x² + 1. Relaciona cuántas veces cortan al eje X con el discriminante de cada una."
+    ],
+    "compare": {
+     "question": "¿Qué resolución de x² = 5x es correcta?",
+     "a": "Divido entre x: x = 5.",
+     "b": "x² − 5x = 0 → x(x − 5) = 0 → x = 0 o x = 5.",
+     "better": 1,
+     "why": "A pierde la solución x = 0 al dividir; B saca factor común y encuentra las dos."
+    }
+   },
+   "activities": [
+    {
+     "id": "e2.cuadrado",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "k",
+       "oneOf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     ],
+     "prompt": "¿Cuáles son las soluciones de x² = {k * k}?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "x = {k} y x = −{k}",
+        "correct": true
+       },
+       {
+        "text": "Solo x = {k}",
+        "diagnosis": {
+         "message": "(−{k})² también da {k * k}: hay dos soluciones.",
+         "tag": "olvidarSolucion"
+        }
+       },
+       {
+        "text": "x = {k * k / 2}",
+        "diagnosis": {
+         "message": "La operación inversa del cuadrado es la raíz cuadrada, no dividir entre 2."
+        }
+       },
+       {
+        "text": "No tiene solución",
+        "diagnosis": {
+         "message": "Sí tiene: {k} · {k} = {k * k}."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "Busca números cuyo cuadrado sea {k * k}.",
+      "{k}² = {k * k} y (−{k})² = {k * k}."
+     ],
+     "success": "No olvidaste la solución negativa."
+    },
+    {
+     "id": "e2.general",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "r1",
+       "oneOf": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "r2",
+       "oneOf": [
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "name": "s",
+       "expr": "r1 + r2"
+      },
+      {
+       "name": "p",
+       "expr": "r1 * r2"
+      }
+     ],
+     "prompt": "Resuelve x² − {s}x + {p} = 0. Escribe la mayor de las dos soluciones.",
+     "answer": {
+      "type": "number",
+      "expr": "r2",
+      "unit": ""
+     },
+     "solution": [
+      "a = 1, b = −{s}, c = {p}.",
+      "Δ = {s * s} − {4 * p} = {s * s - 4 * p}.",
+      "x = ({s} ± {r2 - r1}) / 2: x = {r2} y x = {r1}."
+     ],
+     "success": "Aplicaste la fórmula con el signo de b correcto.",
+     "action": "Ojo con el signo: −b = {s}.",
+     "diagnoses": [
+      {
+       "if": "approx(x, 2 * r2)",
+       "message": "Olvidaste dividir entre 2a = 2.",
+       "tag": "formulaGeneral"
+      },
+      {
+       "if": "approx(x, r1)",
+       "message": "Esa es la menor de las dos soluciones; la mayor es {r2}."
+      }
+     ]
+    },
+    {
+     "id": "e2.discr",
+     "taskType": "recall",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "b",
+       "oneOf": [
+        2,
+        4,
+        6
+       ]
+      },
+      {
+       "name": "c",
+       "oneOf": [
+        1,
+        4,
+        5,
+        9,
+        10
+       ]
+      }
+     ],
+     "prompt": "¿Cuántas soluciones reales tiene x² + {b}x + {c} = 0?",
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Dos",
+        "correctIf": "b * b - 4 * c > 0"
+       },
+       {
+        "text": "Una",
+        "correctIf": "b * b - 4 * c == 0"
+       },
+       {
+        "text": "Ninguna",
+        "correctIf": "b * b - 4 * c < 0"
+       }
+      ]
+     },
+     "solution": [
+      "Δ = {b}² − 4 · {c} = {b * b - 4 * c}.",
+      "Δ > 0: dos; Δ = 0: una; Δ < 0: ninguna real."
+     ],
+     "success": "Usaste el discriminante."
+    },
+    {
+     "id": "e2.factor",
+     "taskType": "recall",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "k",
+       "oneOf": [
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "prompt": "¿Cuáles son las soluciones de x² = {k}x?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "x = 0 y x = {k}",
+        "correct": true
+       },
+       {
+        "text": "Solo x = {k}",
+        "diagnosis": {
+         "message": "Si divides entre x pierdes x = 0. Mejor: x² − {k}x = 0 → x(x − {k}) = 0.",
+         "tag": "dividirPorX"
+        }
+       },
+       {
+        "text": "x = {k} y x = −{k}",
+        "diagnosis": {
+         "message": "Compruébalo: (−{k})² = {k * k}, pero {k} · (−{k}) = −{k * k}. No vale."
+        }
+       },
+       {
+        "text": "x = √{k}",
+        "diagnosis": {
+         "message": "No es x² = {k}, es x² = {k}x."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "x² − {k}x = 0.",
+      "x(x − {k}) = 0: x = 0 o x = {k}."
+     ],
+     "success": "Sacaste factor común en vez de dividir entre x."
+    },
+    {
+     "id": "e2.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: resuelve x² = 5x. ¿En qué paso se equivoca Ana?",
+     "answer": {
+      "type": "findError",
+      "author": "Ana",
+      "wrongStep": 0,
+      "steps": [
+       "Divido los dos lados entre x: x = 5.",
+       "Compruebo: 5² = 25 y 5 · 5 = 25.",
+       "Solución: x = 5."
+      ]
+     },
+     "hints": {
+      "conceptual": "Una ecuación de segundo grado puede tener dos, una o ninguna solución real. Fórmula: x = (−b ± √(b² − 4ac)) / 2a.",
+      "representation": "Calcula primero el discriminante b² − 4ac: si es positivo hay dos soluciones; si es 0, una; si es negativo, ninguna real.",
+      "analogous": "x² − 5x + 6 = 0: a = 1, b = −5, c = 6. Discriminante 25 − 24 = 1. x = (5 ± 1) / 2: x = 3 y x = 2.",
+      "partialStep": "Identifica a, b y c con su signo y sustituye en la fórmula."
+     },
+     "solution": [
+      "Dividir entre x supone que x no es 0, y se pierde esa solución.",
+      "x² − 5x = 0 → x(x − 5) = 0: x = 0 y x = 5."
+     ],
+     "success": "Detectaste la solución perdida al dividir entre x."
+    },
+    {
+     "id": "e2.problema",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "name": "d",
+       "oneOf": [
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "A",
+       "expr": "x0 * (x0 + d)"
+      }
+     ],
+     "prompt": "Un rectángulo tiene un lado {d} m más largo que el otro y su área es {A} m². ¿Cuánto mide el lado corto?",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": "m"
+     },
+     "solution": [
+      "x(x + {d}) = {A} → x² + {d}x − {A} = 0.",
+      "Soluciones: x = {x0} y x = −{x0 + d}.",
+      "Una longitud no puede ser negativa: el lado corto mide {x0} m."
+     ],
+     "success": "Resolviste y descartaste la solución sin sentido.",
+     "action": "Plantea x(x + {d}) = {A}, resuelve y descarta la negativa."
+    },
+    {
+     "id": "e2.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cuántas soluciones tiene x² = 5x y por qué no se puede dividir entre x para resolverla.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: tiene dos soluciones. Si divido entre x pierdo la solución x = 0, porque no se puede dividir entre 0. Lo correcto es sacar factor común: x² − 5x = 0, x(x − 5) = 0, así que x = 0 o x = 5. Compruebo: 0 = 0 y 25 = 25."
+     ]
+    },
+    {
+     "id": "e2.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "Una ecuación de segundo grado puede tener dos, una o ninguna solución real. Fórmula: x = (−b ± √(b² − 4ac)) / 2a.",
+      "representation": "Calcula primero el discriminante b² − 4ac: si es positivo hay dos soluciones; si es 0, una; si es negativo, ninguna real.",
+      "analogous": "x² − 5x + 6 = 0: a = 1, b = −5, c = 6. Discriminante 25 − 24 = 1. x = (5 ± 1) / 2: x = 3 y x = 2.",
+      "partialStep": "Identifica a, b y c con su signo y sustituye en la fórmula."
+     },
+     "success": "Usaste una ecuación de segundo grado en una situación nueva.",
+     "action": "Plantea, resuelve y comprueba qué soluciones tienen sentido.",
+     "variants": [
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un balón lanzado hacia arriba está a una altura h = 20t − 5t² metros. ¿A los cuántos segundos vuelve al suelo (t distinto de 0)?",
+       "answer": {
+        "type": "number",
+        "expr": "4",
+        "unit": "s"
+       },
+       "solution": [
+        "20t − 5t² = 0 → 5t(4 − t) = 0.",
+        "t = 0 (lanzamiento) o t = 4 s."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "arte"
+       ],
+       "prompt": "Un mural cuadrado ocupa 49 m². ¿Cuánto mide su lado?",
+       "answer": {
+        "type": "number",
+        "expr": "7",
+        "unit": "m"
+       },
+       "solution": [
+        "x² = 49 → x = 7 o x = −7.",
+        "Una longitud es positiva: 7 m."
+       ],
+       "tag": "Arte"
+      },
+      {
+       "interests": [
+        "dinero"
+       ],
+       "prompt": "En un grupo, cada persona regala a cada una de las demás una postal: x(x − 1) = 30 postales. ¿Cuántas personas hay?",
+       "answer": {
+        "type": "number",
+        "expr": "6",
+        "unit": "personas"
+       },
+       "solution": [
+        "x² − x − 30 = 0 → x = 6 o x = −5.",
+        "Hay 6 personas."
+       ],
+       "tag": "Dinero"
+      },
+      {
+       "interests": [],
+       "prompt": "El producto de dos números consecutivos positivos es 56. ¿Cuál es el menor?",
+       "answer": {
+        "type": "number",
+        "expr": "7",
+        "unit": ""
+       },
+       "solution": [
+        "x(x + 1) = 56 → x² + x − 56 = 0.",
+        "x = 7 o x = −8: el positivo es 7."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sistemas",
+   "title": "Sistemas de ecuaciones lineales",
+   "short": "Dos ecuaciones, dos incógnitas",
+   "goal": "Hoy podrás resolver sistemas de dos ecuaciones por sustitución y por reducción, e interpretar su solución.",
+   "prerequisites": [
+    "ecuaciones1"
+   ],
+   "explanation": [
+    "Un sistema de ecuaciones son dos ecuaciones con dos incógnitas que tienen que cumplirse a la vez. La solución es una pareja (x, y).",
+    "Sustitución: despeja una incógnita en una ecuación (por ejemplo, y = 2x + 1) y sustitúyela en la otra; queda una ecuación con una sola incógnita. Reducción: suma o resta las ecuaciones (multiplicadas si hace falta) para que desaparezca una incógnita.",
+    "Al final, comprueba la pareja en las dos ecuaciones. Gráficamente, cada ecuación es una recta y la solución es el punto donde se cortan."
+   ],
+   "deeper": "Si las rectas son paralelas, el sistema no tiene solución; si son la misma recta, tiene infinitas. Muchos problemas de mezclas, precios y edades se resuelven con sistemas.",
+   "alternative": "Es como dos pistas en un acertijo: «entre los dos tenemos 10 € y yo tengo 2 € más que tú». Cada pista sola no basta; juntas dan una única respuesta: 6 € y 4 €.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Resuelve: y = 2x + 1 y 3x + y = 16.",
+    "steps": [
+     "Sustituye y en la segunda: 3x + (2x + 1) = 16.",
+     "5x + 1 = 16 → x = 3.",
+     "y = 2 · 3 + 1 = 7. Comprobación: 9 + 7 = 16."
+    ],
+    "answer": "x = 3, y = 7"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿qué es la solución de un sistema? ¿En qué consiste el método de sustitución?",
+    "keyPoints": [
+     "La pareja (x, y) que cumple las dos ecuaciones a la vez.",
+     "Despejar una incógnita y sustituirla en la otra ecuación.",
+     "Gráficamente, el punto de corte de dos rectas."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "ambas",
+       "label": "La solución cumple las dos ecuaciones a la vez",
+       "anyOf": [
+        "las dos ecuaciones",
+        "a la vez",
+        "las dos a la vez",
+        "ambas",
+        "punto de corte",
+        "se cortan"
+       ],
+       "required": true
+      },
+      {
+       "id": "metodo",
+       "label": "Describe un método (sustitución o reducción)",
+       "anyOf": [
+        "sustitu",
+        "despej",
+        "reduccion",
+        "sumo las ecuaciones",
+        "elimin"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Comprueba la solución en las dos ecuaciones",
+       "anyOf": [
+        "compruebo",
+        "comprobar",
+        "en las dos",
+        "se cumple"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "una-ecuacion",
+       "label": "Comprobar o resolver solo una de las ecuaciones",
+       "allOf": [
+        "solo",
+        "una ecuacion"
+       ],
+       "correction": "La solución tiene que cumplir las dos ecuaciones, no solo una.",
+       "unless": [
+        "no",
+        "las dos"
+       ]
+      }
+     ],
+     "followUp": "¿Es x = 4, y = 6 solución del sistema x + y = 10, x − y = 2? ¿Por qué?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "ambas",
+       "label": "The solution satisfies both equations at once",
+       "anyOf": [
+        "both equations",
+        "at the same time",
+        "both",
+        "intersection",
+        "cross"
+       ],
+       "required": true
+      },
+      {
+       "id": "metodo",
+       "label": "Describes a method (substitution or elimination)",
+       "anyOf": [
+        "substitut",
+        "isolate",
+        "elimination",
+        "add the equations",
+        "eliminat"
+       ]
+      },
+      {
+       "id": "comprobar",
+       "label": "Checks the solution in both equations",
+       "anyOf": [
+        "check",
+        "in both",
+        "works"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "una-ecuacion",
+       "label": "Checking or solving only one equation",
+       "allOf": [
+        "only",
+        "one equation"
+       ],
+       "correction": "The solution must satisfy both equations, not just one.",
+       "unless": [
+        "not",
+        "both"
+       ]
+      }
+     ],
+     "followUp": "Is x = 4, y = 6 a solution of x + y = 10, x − y = 2? Why?"
+    }
+   },
+   "hints": {
+    "conceptual": "Un sistema son dos ecuaciones que se cumplen a la vez. Se reduce a una ecuación con una sola incógnita (sustitución o reducción).",
+    "representation": "Cada ecuación es una recta; la solución es el punto donde se cortan.",
+    "analogous": "x + y = 10 y x − y = 2: sumando, 2x = 12 → x = 6, y = 4.",
+    "partialStep": "Despeja una incógnita en una ecuación y sustitúyela en la otra, o suma las ecuaciones para eliminar una."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo usan los sistemas de ecuaciones las empresas para decidir cuánto fabricar de cada producto?",
+     "¿Qué pasa cuando las dos rectas de un sistema son paralelas?"
+    ],
+    "resources": [
+     {
+      "title": "Sistema de ecuaciones lineales",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Métodos de resolución e interpretación gráfica.",
+      "url": "https://es.wikipedia.org/wiki/Sistema_de_ecuaciones_lineales"
+     },
+     {
+      "title": "GeoGebra: gráficas",
+      "kind": "simulation",
+      "source": "GeoGebra",
+      "whyTrust": "Calculadora gráfica gratuita: dibuja las dos rectas y mira dónde se cortan.",
+      "url": "https://www.geogebra.org/graphing"
+     }
+    ],
+    "projects": [
+     "Plantea un sistema con los precios de dos productos que compres a menudo (por ejemplo, dos compras distintas con su total) y resuélvelo."
+    ],
+    "compare": {
+     "question": "¿Qué afirmación sobre la solución de un sistema es correcta?",
+     "a": "Es un valor de x que hace cierta la primera ecuación.",
+     "b": "Es la pareja (x, y) que cumple las dos ecuaciones a la vez: el punto de corte de las dos rectas.",
+     "better": 1,
+     "why": "A olvida que hay dos incógnitas y dos condiciones; B las tiene en cuenta."
+    }
+   },
+   "activities": [
+    {
+     "id": "si.suma",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "name": "y0",
+       "oneOf": [
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "prompt": "Resuelve el sistema x + y = {x0 + y0}, x − y = {x0 - y0}. ¿Cuánto vale x?",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "Suma las dos ecuaciones: 2x = {2 * x0}.",
+      "x = {x0}; y = {x0 + y0} − {x0} = {y0}."
+     ],
+     "success": "Eliminaste la y sumando las ecuaciones.",
+     "action": "Suma las dos ecuaciones: la y desaparece.",
+     "diagnoses": [
+      {
+       "if": "approx(x, 2 * x0)",
+       "message": "Llegaste a 2x = {2 * x0}; falta dividir entre 2.",
+       "tag": "dividirTransponer"
+      },
+      {
+       "if": "approx(x, y0)",
+       "message": "Ese es el valor de y. Te pedían x."
+      }
+     ]
+    },
+    {
+     "id": "si.sust",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "x0",
+       "oneOf": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        2,
+        3
+       ]
+      },
+      {
+       "name": "b",
+       "oneOf": [
+        1,
+        2,
+        4
+       ]
+      },
+      {
+       "name": "c",
+       "oneOf": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "y0",
+       "expr": "a * x0 + b"
+      },
+      {
+       "name": "e",
+       "expr": "c * x0 + y0"
+      }
+     ],
+     "prompt": "Resuelve por sustitución: y = {a}x + {b}, {c}x + y = {e}. ¿Cuánto vale x?",
+     "answer": {
+      "type": "number",
+      "expr": "x0",
+      "unit": ""
+     },
+     "solution": [
+      "Sustituye y: {c}x + {a}x + {b} = {e}.",
+      "{a + c}x = {e - b} → x = {x0}.",
+      "y = {a} · {x0} + {b} = {y0}."
+     ],
+     "success": "Sustituiste la expresión completa de y.",
+     "action": "Cambia la y de la segunda ecuación por {a}x + {b}.",
+     "diagnoses": [
+      {
+       "if": "approx(x, (e + b) / (a + c))",
+       "message": "Al pasar el {b} al otro lado no le cambiaste el signo: {a + c}x = {e} − {b}.",
+       "tag": "signoTransponer"
+      }
+     ]
+    },
+    {
+     "id": "si.granja",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "c",
+       "oneOf": [
+        3,
+        5,
+        6,
+        8,
+        10
+       ]
+      },
+      {
+       "name": "g",
+       "oneOf": [
+        4,
+        7,
+        9,
+        12
+       ]
+      }
+     ],
+     "prompt": "En una granja hay gallinas y conejos: {c + g} cabezas y {2 * g + 4 * c} patas. ¿Cuántos conejos hay?",
+     "answer": {
+      "type": "number",
+      "expr": "c",
+      "unit": "conejos"
+     },
+     "solution": [
+      "g + c = {c + g}; 2g + 4c = {2 * g + 4 * c}.",
+      "Multiplica la primera por 2 y réstala: 2c = {2 * c} → c = {c}.",
+      "Gallinas: {g}."
+     ],
+     "success": "Planteaste y resolviste el sistema.",
+     "action": "Una ecuación para las cabezas y otra para las patas.",
+     "diagnoses": [
+      {
+       "if": "approx(x, g)",
+       "message": "Ese es el número de gallinas. Te preguntaban por los conejos."
+      }
+     ]
+    },
+    {
+     "id": "si.significa",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "¿Qué es la solución de un sistema de dos ecuaciones lineales con dos incógnitas?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "La pareja (x, y) que cumple las dos ecuaciones a la vez",
+        "correct": true
+       },
+       {
+        "text": "Un valor de x para cada ecuación",
+        "diagnosis": {
+         "message": "La misma x y la misma y tienen que valer para las dos ecuaciones.",
+         "tag": "sistemaUna"
+        }
+       },
+       {
+        "text": "La solución de la primera ecuación",
+        "diagnosis": {
+         "message": "Tiene que cumplir las dos, no solo una.",
+         "tag": "sistemaUna"
+        }
+       },
+       {
+        "text": "La suma de las dos ecuaciones",
+        "diagnosis": {
+         "message": "Sumar es un método para resolver; la solución es una pareja de números."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "Dos incógnitas, dos condiciones a la vez.",
+      "Gráficamente: el punto donde se cortan las dos rectas."
+     ],
+     "success": "Entendiste qué significa resolver un sistema."
+    },
+    {
+     "id": "si.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: resuelve y = 2x + 1, 3x + y = 16. ¿En qué paso se equivoca Leo?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 0,
+      "steps": [
+       "Sustituyo y: 3x + 2x = 16.",
+       "5x = 16 → x = 3,2.",
+       "y = 2 · 3,2 + 1 = 7,4."
+      ]
+     },
+     "hints": {
+      "conceptual": "Un sistema son dos ecuaciones que se cumplen a la vez. Se reduce a una ecuación con una sola incógnita (sustitución o reducción).",
+      "representation": "Cada ecuación es una recta; la solución es el punto donde se cortan.",
+      "analogous": "x + y = 10 y x − y = 2: sumando, 2x = 12 → x = 6, y = 4.",
+      "partialStep": "Despeja una incógnita en una ecuación y sustitúyela en la otra, o suma las ecuaciones para eliminar una."
+     },
+     "solution": [
+      "Al sustituir se olvidó el + 1: 3x + 2x + 1 = 16.",
+      "5x = 15 → x = 3; y = 7."
+     ],
+     "success": "Detectaste que no sustituyó la expresión completa."
+    },
+    {
+     "id": "si.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Para el sistema x + y = 10, x − y = 2, dos alumnos proponen soluciones. ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "x = 7, y = 3 cumple x + y = 10.",
+        "Así que es la solución."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "x = 6, y = 4 cumple x + y = 10 y también x − y = 2.",
+        "Así que es la solución."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "7 − 3 = 4, no 2: no cumple la segunda ecuación.",
+         "tag": "sistemaUna"
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "Un sistema son dos ecuaciones que se cumplen a la vez. Se reduce a una ecuación con una sola incógnita (sustitución o reducción).",
+      "representation": "Cada ecuación es una recta; la solución es el punto donde se cortan.",
+      "analogous": "x + y = 10 y x − y = 2: sumando, 2x = 12 → x = 6, y = 4.",
+      "partialStep": "Despeja una incógnita en una ecuación y sustitúyela en la otra, o suma las ecuaciones para eliminar una."
+     },
+     "solution": [
+      "Hay que comprobar las dos ecuaciones.",
+      "(6, 4): 6 + 4 = 10 y 6 − 4 = 2."
+     ],
+     "success": "Comprobaste en las dos ecuaciones.",
+     "action": "Comprueba siempre la solución en todas las ecuaciones."
+    },
+    {
+     "id": "si.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo resolverías el sistema x + y = 10, x − y = 2 y cómo comprobarías la solución.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: la solución tiene que cumplir las dos ecuaciones a la vez. Sumo las dos ecuaciones y la y se elimina: 2x = 12, x = 6. Sustituyo: y = 4. Compruebo en las dos: 6 + 4 = 10 y 6 − 4 = 2."
+     ]
+    },
+    {
+     "id": "si.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "Un sistema son dos ecuaciones que se cumplen a la vez. Se reduce a una ecuación con una sola incógnita (sustitución o reducción).",
+      "representation": "Cada ecuación es una recta; la solución es el punto donde se cortan.",
+      "analogous": "x + y = 10 y x − y = 2: sumando, 2x = 12 → x = 6, y = 4.",
+      "partialStep": "Despeja una incógnita en una ecuación y sustitúyela en la otra, o suma las ecuaciones para eliminar una."
+     },
+     "success": "Usaste un sistema en una situación nueva.",
+     "action": "Dos incógnitas, dos datos: dos ecuaciones.",
+     "variants": [
+      {
+       "interests": [
+        "dinero"
+       ],
+       "prompt": "Dos cafés y un bocadillo cuestan 7 €; un café y un bocadillo, 5,50 €. ¿Cuánto cuesta un café?",
+       "answer": {
+        "type": "number",
+        "expr": "1.5",
+        "unit": "€"
+       },
+       "solution": [
+        "2c + b = 7 y c + b = 5,5.",
+        "Restando: c = 1,5 €."
+       ],
+       "tag": "Dinero"
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un jugador anotó 14 canastas, unas de 2 y otras de 3 puntos, y sumó 33 puntos. ¿Cuántos triples metió?",
+       "answer": {
+        "type": "number",
+        "expr": "5",
+        "unit": "triples"
+       },
+       "solution": [
+        "d + t = 14; 2d + 3t = 33.",
+        "t = 33 − 28 = 5."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "cocina"
+       ],
+       "prompt": "Mezclas café de 8 €/kg y de 12 €/kg para obtener 10 kg a 9 €/kg. ¿Cuántos kg del barato usas?",
+       "answer": {
+        "type": "number",
+        "expr": "7.5",
+        "unit": "kg"
+       },
+       "solution": [
+        "a + c = 10; 8a + 12c = 90.",
+        "8a + 12(10 − a) = 90 → a = 7,5 kg."
+       ],
+       "tag": "Cocina"
+      },
+      {
+       "interests": [],
+       "prompt": "La suma de las edades de dos hermanos es 25 y uno tiene 7 años más que el otro. ¿Cuántos años tiene el mayor?",
+       "answer": {
+        "type": "number",
+        "expr": "16",
+        "unit": "años"
+       },
+       "solution": [
+        "x + y = 25; x − y = 7.",
+        "2x = 32 → x = 16."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "funcionesLineales",
+   "title": "Funciones lineales y afines",
+   "short": "y = mx + n",
+   "goal": "Hoy podrás interpretar la pendiente y la ordenada en el origen, calcularlas a partir de dos puntos y modelizar situaciones reales.",
+   "prerequisites": [
+    "ecuaciones1"
+   ],
+   "explanation": [
+    "Una función afín tiene la forma y = mx + n y su gráfica es una recta. Si n = 0, se llama lineal y pasa por el origen: es la proporcionalidad directa.",
+    "La pendiente m dice cuánto cambia y cuando x aumenta 1: si m = 3, sube 3; si m es negativa, baja. Se calcula con dos puntos: m = (y₂ − y₁) / (x₂ − x₁).",
+    "La ordenada en el origen n es el valor de y cuando x = 0: el punto donde la recta corta al eje vertical. En un problema suele ser la cantidad fija (por ejemplo, la bajada de bandera de un taxi)."
+   ],
+   "deeper": "Muchas tarifas son funciones afines: precio = (precio por unidad) · cantidad + cuota fija. La pendiente es el precio por unidad y la ordenada, la cuota fija. Comparar dos tarifas es comparar dos rectas y ver dónde se cortan.",
+   "alternative": "Piensa en un taxi: nada más subir ya pagas la bajada de bandera (n) y después cada kilómetro suma lo mismo (m). La gráfica empieza a la altura n y sube m por cada kilómetro.",
+   "diagram": {
+    "type": "directGraph",
+    "k": 2,
+    "xLabel": "x",
+    "yLabel": "y = 2x"
+   },
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Una recta pasa por (0, 3) y (4, 11). ¿Cuál es su ecuación?",
+    "steps": [
+     "n = 3, porque corta al eje Y en 3.",
+     "m = (11 − 3) / (4 − 0) = 8 / 4 = 2.",
+     "y = 2x + 3."
+    ],
+    "answer": "y = 2x + 3"
+   },
+   "recall": {
+    "prompt": "Sin mirar: en y = mx + n, ¿qué indica m y qué indica n? ¿Cómo se calcula la pendiente con dos puntos?",
+    "keyPoints": [
+     "m: cuánto cambia y por cada unidad de x.",
+     "n: valor de y cuando x = 0.",
+     "m = (y₂ − y₁) / (x₂ − x₁)."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "pendiente",
+       "label": "La pendiente es lo que cambia y por cada unidad de x",
+       "anyOf": [
+        "pendiente",
+        "lo que sube",
+        "cuanto aumenta",
+        "cada vez que x",
+        "por cada"
+       ],
+       "required": true
+      },
+      {
+       "id": "ordenada",
+       "label": "La ordenada es el valor de y cuando x = 0 (corte con el eje Y)",
+       "anyOf": [
+        "ordenada",
+        "x = 0",
+        "x vale 0",
+        "eje y",
+        "corta",
+        "cuota fija",
+        "fijo"
+       ]
+      },
+      {
+       "id": "calculo",
+       "label": "Calcula la pendiente con dos puntos (cambio de y entre cambio de x)",
+       "anyOf": [
+        "cambio de y",
+        "diferencia",
+        "entre el cambio",
+        "resta"
+       ],
+       "patterns": [
+        "\\(\\s*\\d+\\s*[-−]\\s*\\d+\\s*\\)",
+        "\\b\\d+\\s*[-−]\\s*\\d+\\b"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "pendiente-ordenada",
+       "label": "Confundir pendiente y ordenada en el origen",
+       "allOf": [
+        "pendiente",
+        "donde corta"
+       ],
+       "correction": "La pendiente dice cuánto sube; dónde corta al eje Y lo dice la ordenada en el origen.",
+       "unless": [
+        "no",
+        "ordenada"
+       ]
+      },
+      {
+       "id": "pendiente-invertida",
+       "label": "Calcular la pendiente al revés (x entre y)",
+       "allOf": [
+        "cambio de x entre"
+       ],
+       "correction": "La pendiente es cambio de y entre cambio de x.",
+       "unless": [
+        "no"
+       ]
+      }
+     ],
+     "followUp": "En y = 3x + 2, ¿qué significan el 3 y el 2 si y es el precio de un taxi y x los kilómetros?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "pendiente",
+       "label": "The slope is how much y changes per unit of x",
+       "anyOf": [
+        "slope",
+        "gradient",
+        "goes up by",
+        "each time x",
+        "for every"
+       ],
+       "required": true
+      },
+      {
+       "id": "ordenada",
+       "label": "The intercept is y when x = 0 (where it crosses the y-axis)",
+       "anyOf": [
+        "intercept",
+        "x = 0",
+        "y-axis",
+        "crosses",
+        "fixed fee",
+        "fixed"
+       ]
+      },
+      {
+       "id": "calculo",
+       "label": "Computes the slope from two points (change in y over change in x)",
+       "anyOf": [
+        "change in y",
+        "difference",
+        "rise over run",
+        "subtract"
+       ],
+       "patterns": [
+        "\\b\\d+\\s*[-−]\\s*\\d+\\b"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "pendiente-ordenada",
+       "label": "Confusing slope and intercept",
+       "allOf": [
+        "slope",
+        "where it crosses"
+       ],
+       "correction": "The slope tells how steep it is; where it crosses the y-axis is the intercept.",
+       "unless": [
+        "not",
+        "intercept"
+       ]
+      },
+      {
+       "id": "pendiente-invertida",
+       "label": "Computing the slope upside down (x over y)",
+       "allOf": [
+        "change in x over"
+       ],
+       "correction": "Slope is change in y over change in x.",
+       "unless": [
+        "not"
+       ]
+      }
+     ],
+     "followUp": "In y = 3x + 2, what do 3 and 2 mean if y is a taxi fare and x the kilometres?"
+    }
+   },
+   "hints": {
+    "conceptual": "En y = mx + n, m es la pendiente (cuánto sube y por cada unidad de x) y n la ordenada en el origen (dónde corta al eje Y).",
+    "representation": "Haz una tabla de valores: cada vez que x aumenta 1, y aumenta m.",
+    "analogous": "y = 2x + 3: para x = 0, y = 3; para x = 1, y = 5; para x = 2, y = 7. Sube 2 cada vez: m = 2.",
+    "partialStep": "Pendiente = (cambio de y) ÷ (cambio de x)."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo elegirías entre dos tarifas de móvil con cuota fija y precio por GB distintos? ¿Dónde se cortan sus rectas?",
+     "¿Por qué la proporcionalidad directa es una recta que pasa por el origen?"
+    ],
+    "resources": [
+     {
+      "title": "GeoGebra: gráficas",
+      "kind": "simulation",
+      "source": "GeoGebra",
+      "whyTrust": "Calculadora gráfica gratuita: cambia m y n con deslizadores.",
+      "url": "https://www.geogebra.org/graphing"
+     },
+     {
+      "title": "Función lineal",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Pendiente, ordenada e interpretación; contrasta con tu libro.",
+      "url": "https://es.wikipedia.org/wiki/Funci%C3%B3n_lineal"
+     }
+    ],
+    "projects": [
+     "Busca dos tarifas reales (móvil, gimnasio, taxi), escribe su función y calcula a partir de cuánto uso conviene cada una."
+    ],
+    "compare": {
+     "question": "¿Qué interpretación de y = 1,5x + 4 (precio de un taxi en euros, x en km) es correcta?",
+     "a": "El viaje cuesta 1,5 € y 4 € por kilómetro.",
+     "b": "Pagas 4 € al subir y 1,5 € por cada kilómetro.",
+     "better": 1,
+     "why": "A confunde la pendiente (precio por km) con la ordenada (cuota fija)."
+    }
+   },
+   "activities": [
+    {
+     "id": "fl.pendiente",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "m",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "n",
+       "oneOf": [
+        1,
+        2,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "x1",
+       "oneOf": [
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "y1",
+       "expr": "n + m * x1"
+      }
+     ],
+     "prompt": "Una recta pasa por los puntos (0, {n}) y ({x1}, {y1}). ¿Cuál es su pendiente?",
+     "answer": {
+      "type": "number",
+      "expr": "m",
+      "unit": ""
+     },
+     "solution": [
+      "m = (y₂ − y₁) / (x₂ − x₁).",
+      "m = ({y1} − {n}) / ({x1} − 0) = {y1 - n} / {x1} = {m}."
+     ],
+     "success": "Dividiste el cambio de y entre el cambio de x.",
+     "action": "Resta las y, resta las x y divide (y entre x).",
+     "diagnoses": [
+      {
+       "if": "approx(x, x1 / (y1 - n))",
+       "message": "Dividiste al revés. La pendiente es cambio de y entre cambio de x.",
+       "tag": "pendienteInvertida"
+      },
+      {
+       "if": "approx(x, y1 / x1)",
+       "message": "Dividiste y entre x sin restar la ordenada. Usa el cambio de y: {y1} − {n}.",
+       "tag": "pendienteOrdenada"
+      }
+     ]
+    },
+    {
+     "id": "fl.valor",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "m",
+       "oneOf": [
+        2,
+        3,
+        4,
+        -2
+       ]
+      },
+      {
+       "name": "n",
+       "oneOf": [
+        1,
+        3,
+        5,
+        10
+       ]
+      },
+      {
+       "name": "v",
+       "oneOf": [
+        2,
+        4,
+        5,
+        7
+       ]
+      }
+     ],
+     "constraints": [
+      "m != n"
+     ],
+     "prompt": "Dada la función y = {m}x + {n}, ¿cuánto vale y cuando x = {v}?",
+     "answer": {
+      "type": "number",
+      "expr": "m * v + n",
+      "unit": ""
+     },
+     "solution": [
+      "Sustituye: y = {m} · {v} + {n}.",
+      "y = {m * v} + {n} = {m * v + n}."
+     ],
+     "success": "Sustituiste en la función.",
+     "action": "Multiplica la pendiente por x y suma la ordenada.",
+     "diagnoses": [
+      {
+       "if": "approx(x, n * v + m)",
+       "message": "Intercambiaste la pendiente y la ordenada: la x multiplica a {m}, no a {n}.",
+       "tag": "pendienteOrdenada"
+      }
+     ]
+    },
+    {
+     "id": "fl.taxi",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "n",
+       "oneOf": [
+        2.5,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "m",
+       "oneOf": [
+        1.2,
+        1.5,
+        2
+       ]
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        5,
+        8,
+        10,
+        12
+       ]
+      }
+     ],
+     "prompt": "Un taxi cobra {n} € por la bajada de bandera y {m} € por kilómetro. ¿Cuánto cuesta un viaje de {k} km?",
+     "answer": {
+      "type": "number",
+      "expr": "n + m * k",
+      "unit": "€"
+     },
+     "solution": [
+      "Precio: y = {m}x + {n}.",
+      "y = {m} · {k} + {n} = {m * k} + {n} = {n + m * k} €."
+     ],
+     "success": "Modelizaste la tarifa con una función afín.",
+     "action": "Precio = cuota fija + precio por km · kilómetros.",
+     "diagnoses": [
+      {
+       "if": "approx(x, n * k + m)",
+       "message": "Multiplicaste la bajada de bandera por los kilómetros. Lo que se multiplica es el precio por km.",
+       "tag": "pendienteOrdenada"
+      },
+      {
+       "if": "approx(x, m * k)",
+       "message": "Olvidaste la bajada de bandera ({n} €), que se paga una vez.",
+       "tag": "pendienteOrdenada"
+      }
+     ]
+    },
+    {
+     "id": "fl.significa",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "En la función y = 3x + 2, ¿qué indica el 3?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "Que y aumenta 3 cada vez que x aumenta 1 (la pendiente)",
+        "correct": true
+       },
+       {
+        "text": "Que la recta corta al eje Y en 3",
+        "diagnosis": {
+         "message": "Donde corta al eje Y lo indica el término independiente, el 2. El 3 es la pendiente.",
+         "tag": "pendienteOrdenada"
+        }
+       },
+       {
+        "text": "Que la recta pasa por el punto (3, 0)",
+        "diagnosis": {
+         "message": "Para x = 3, y = 11, no 0. El 3 es la pendiente."
+        }
+       },
+       {
+        "text": "Que x vale 3",
+        "diagnosis": {
+         "message": "x puede tomar cualquier valor; el 3 dice cuánto cambia y."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "y = 3x + 2: pendiente 3, ordenada 2.",
+      "x = 0 → y = 2; x = 1 → y = 5: sube 3."
+     ],
+     "success": "Distinguiste pendiente y ordenada."
+    },
+    {
+     "id": "fl.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: calcula la pendiente de la recta que pasa por (1, 4) y (3, 10). ¿En qué paso se equivoca Ana?",
+     "answer": {
+      "type": "findError",
+      "author": "Ana",
+      "wrongStep": 2,
+      "steps": [
+       "Cambio de y: 10 − 4 = 6.",
+       "Cambio de x: 3 − 1 = 2.",
+       "Pendiente: 2 ÷ 6 ≈ 0,33."
+      ]
+     },
+     "hints": {
+      "conceptual": "En y = mx + n, m es la pendiente (cuánto sube y por cada unidad de x) y n la ordenada en el origen (dónde corta al eje Y).",
+      "representation": "Haz una tabla de valores: cada vez que x aumenta 1, y aumenta m.",
+      "analogous": "y = 2x + 3: para x = 0, y = 3; para x = 1, y = 5; para x = 2, y = 7. Sube 2 cada vez: m = 2.",
+      "partialStep": "Pendiente = (cambio de y) ÷ (cambio de x)."
+     },
+     "solution": [
+      "Los cambios están bien.",
+      "La pendiente es cambio de y entre cambio de x: 6 ÷ 2 = 3."
+     ],
+     "success": "Detectaste la división al revés."
+    },
+    {
+     "id": "fl.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "La tarifa A cuesta y = 10 + 2x y la tarifa B, y = 4x (x = horas). ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "B tiene la pendiente mayor.",
+        "Así que B es siempre más cara."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "B empieza en 0 y A en 10.",
+        "Se igualan cuando 10 + 2x = 4x, en x = 5: antes de 5 horas es más barata B y después A."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "diagnosis": {
+         "message": "La pendiente dice cuál sube más deprisa, pero B empieza más abajo: hasta x = 5 es más barata.",
+         "tag": "pendienteOrdenada"
+        }
+       },
+       {
+        "text": "Leo",
+        "correct": true
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "En y = mx + n, m es la pendiente (cuánto sube y por cada unidad de x) y n la ordenada en el origen (dónde corta al eje Y).",
+      "representation": "Haz una tabla de valores: cada vez que x aumenta 1, y aumenta m.",
+      "analogous": "y = 2x + 3: para x = 0, y = 3; para x = 1, y = 5; para x = 2, y = 7. Sube 2 cada vez: m = 2.",
+      "partialStep": "Pendiente = (cambio de y) ÷ (cambio de x)."
+     },
+     "solution": [
+      "10 + 2x = 4x → x = 5.",
+      "Para x < 5 B es más barata; para x > 5, A."
+     ],
+     "success": "Tuviste en cuenta pendiente y ordenada a la vez.",
+     "action": "Para comparar tarifas, busca dónde se cortan las rectas."
+    },
+    {
+     "id": "fl.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica qué significan m y n en y = mx + n con el ejemplo de un taxi, y cómo calcularías la pendiente de una recta que pasa por (0, 3) y (4, 11).",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: la pendiente m es lo que sube y por cada unidad de x, el precio por kilómetro. La ordenada n es el valor cuando x = 0, la bajada de bandera, donde la recta corta al eje Y. Pendiente: cambio de y entre cambio de x, (11 − 3) ÷ (4 − 0) = 2."
+     ]
+    },
+    {
+     "id": "fl.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "En y = mx + n, m es la pendiente (cuánto sube y por cada unidad de x) y n la ordenada en el origen (dónde corta al eje Y).",
+      "representation": "Haz una tabla de valores: cada vez que x aumenta 1, y aumenta m.",
+      "analogous": "y = 2x + 3: para x = 0, y = 3; para x = 1, y = 5; para x = 2, y = 7. Sube 2 cada vez: m = 2.",
+      "partialStep": "Pendiente = (cambio de y) ÷ (cambio de x)."
+     },
+     "success": "Modelizaste con una función lineal en una situación nueva.",
+     "action": "Identifica la cuota fija y lo que se suma por unidad.",
+     "variants": [
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un gimnasio cobra 30 € de matrícula y 25 € al mes. ¿Cuánto has pagado en total al cabo de 10 meses?",
+       "answer": {
+        "type": "number",
+        "expr": "280",
+        "unit": "€"
+       },
+       "solution": [
+        "y = 25x + 30.",
+        "25 · 10 + 30 = 280 €."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "ciencia"
+       ],
+       "prompt": "Una vela mide 20 cm y se consume 1,5 cm cada hora: h = 20 − 1,5t. ¿Cuánto mide a las 6 horas?",
+       "answer": {
+        "type": "number",
+        "expr": "11",
+        "unit": "cm"
+       },
+       "solution": [
+        "20 − 1,5 · 6 = 20 − 9 = 11 cm."
+       ],
+       "tag": "Ciencia"
+      },
+      {
+       "interests": [
+        "viajes"
+       ],
+       "prompt": "Un coche de alquiler cuesta 40 € más 0,20 € por km. ¿Cuánto pagas por 350 km?",
+       "answer": {
+        "type": "number",
+        "expr": "110",
+        "unit": "€"
+       },
+       "solution": [
+        "y = 0,2x + 40.",
+        "0,2 · 350 + 40 = 70 + 40 = 110 €."
+       ],
+       "tag": "Viajes"
+      },
+      {
+       "interests": [],
+       "prompt": "Un depósito tiene 500 L y se vacía a 25 L por minuto. ¿Cuántos litros quedan a los 12 minutos?",
+       "answer": {
+        "type": "number",
+        "expr": "200",
+        "unit": "L"
+       },
+       "solution": [
+        "y = 500 − 25x.",
+        "500 − 25 · 12 = 200 L."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuadraticas",
+   "title": "Funciones cuadráticas (parábolas)",
+   "short": "Vértice, cortes y forma",
+   "goal": "Hoy podrás encontrar el vértice y los cortes de una parábola, saber si tiene máximo o mínimo y usarla en problemas de lanzamientos y áreas.",
+   "prerequisites": [
+    "funcionesLineales",
+    "ecuaciones2"
+   ],
+   "explanation": [
+    "La función y = ax² + bx + c tiene como gráfica una parábola. Si a es positivo, se abre hacia arriba y tiene un mínimo; si a es negativo, se abre hacia abajo y tiene un máximo.",
+    "El vértice es el punto más bajo o más alto. Su coordenada x es x = −b / 2a; la y se obtiene sustituyendo. La parábola es simétrica respecto a la recta vertical que pasa por el vértice.",
+    "Corta al eje Y en (0, c). Los cortes con el eje X son las soluciones de ax² + bx + c = 0: puede haber dos, uno o ninguno."
+   ],
+   "deeper": "Las parábolas describen la trayectoria de un balón, la forma de las antenas parabólicas y los problemas de optimización: el máximo de un área o de un beneficio está en el vértice.",
+   "alternative": "Lanza una pelota: sube, se frena, llega a lo más alto (el vértice) y baja de forma simétrica. Esa curva es una parábola con a negativo.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Halla el vértice de y = x² − 6x + 5 y sus cortes con los ejes.",
+    "steps": [
+     "x_v = −(−6) / 2 = 3; y_v = 9 − 18 + 5 = −4. Vértice (3, −4), un mínimo.",
+     "Eje Y: (0, 5).",
+     "Eje X: x² − 6x + 5 = 0 → x = 1 y x = 5."
+    ],
+    "answer": "Vértice (3, −4); cortes (0, 5), (1, 0) y (5, 0)"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿cómo se calcula el vértice de una parábola? ¿Cómo sabes si tiene un máximo o un mínimo?",
+    "keyPoints": [
+     "x = −b / 2a; la y, sustituyendo.",
+     "a > 0: mínimo (abre hacia arriba).",
+     "a < 0: máximo (abre hacia abajo)."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "vertice",
+       "label": "El vértice está en x = −b / 2a",
+       "anyOf": [
+        "vertice",
+        "-b entre 2a",
+        "menos b entre",
+        "2a"
+       ],
+       "patterns": [
+        "[-−]?\\s*\\(?[-−]?\\d+\\)?\\s+entre\\s+2"
+       ],
+       "required": true
+      },
+      {
+       "id": "signo",
+       "label": "El signo de a decide si hay máximo o mínimo",
+       "anyOf": [
+        "a positivo",
+        "a negativo",
+        "maximo",
+        "minimo",
+        "hacia arriba",
+        "hacia abajo"
+       ]
+      },
+      {
+       "id": "cortes",
+       "label": "Los cortes con el eje X son las soluciones de la ecuación",
+       "anyOf": [
+        "corta",
+        "eje x",
+        "soluciones",
+        "ecuacion",
+        "y = 0"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "vertice-signo",
+       "label": "Olvidar el signo menos en x = −b / 2a",
+       "allOf": [
+        "b entre 2a"
+       ],
+       "correction": "La fórmula es x = −b / 2a: no olvides el signo menos.",
+       "unless": [
+        "menos b",
+        "-b"
+       ]
+      },
+      {
+       "id": "vertice-x",
+       "label": "Dar la x del vértice cuando se pide el máximo",
+       "allOf": [
+        "maximo",
+        "es la x"
+       ],
+       "correction": "El máximo es la y del vértice; la x dice cuándo o dónde se alcanza.",
+       "unless": [
+        "no"
+       ]
+      }
+     ],
+     "followUp": "Un balón sigue h = 20t − 5t². ¿Qué altura máxima alcanza y en qué momento?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "vertice",
+       "label": "The vertex is at x = −b / 2a",
+       "anyOf": [
+        "vertex",
+        "-b over 2a",
+        "minus b over",
+        "2a"
+       ],
+       "patterns": [
+        "[-−]?\\s*\\(?[-−]?\\d+\\)?\\s+(entre|over|by)\\s+2"
+       ],
+       "required": true
+      },
+      {
+       "id": "signo",
+       "label": "The sign of a decides maximum or minimum",
+       "anyOf": [
+        "a positive",
+        "a negative",
+        "maximum",
+        "minimum",
+        "opens up",
+        "opens down"
+       ]
+      },
+      {
+       "id": "cortes",
+       "label": "The x-intercepts are the solutions of the equation",
+       "anyOf": [
+        "crosses",
+        "x-axis",
+        "solutions",
+        "equation",
+        "y = 0"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "vertice-signo",
+       "label": "Forgetting the minus sign in x = −b / 2a",
+       "allOf": [
+        "b over 2a"
+       ],
+       "correction": "The formula is x = −b / 2a: don't forget the minus sign.",
+       "unless": [
+        "minus b",
+        "-b"
+       ]
+      },
+      {
+       "id": "vertice-x",
+       "label": "Giving the vertex x when the maximum is asked",
+       "allOf": [
+        "maximum",
+        "is the x"
+       ],
+       "correction": "The maximum is the vertex's y; x says when or where it happens.",
+       "unless": [
+        "not"
+       ]
+      }
+     ],
+     "followUp": "A ball follows h = 20t − 5t². What maximum height does it reach, and when?"
+    }
+   },
+   "hints": {
+    "conceptual": "La gráfica de y = ax² + bx + c es una parábola. Su vértice está en x = −b / 2a; si a > 0 tiene un mínimo y si a < 0, un máximo.",
+    "representation": "Haz una tabla de valores alrededor del vértice: la parábola es simétrica respecto a él.",
+    "analogous": "y = x² − 6x + 5: x_v = 6 / 2 = 3; y_v = 9 − 18 + 5 = −4. Vértice (3, −4).",
+    "partialStep": "Calcula x = −b / 2a y sustituye para obtener la y."
+   },
+   "exploration": {
+    "questions": [
+     "¿Por qué las antenas parabólicas y los faros de los coches tienen forma de parábola?",
+     "¿Con qué ángulo hay que lanzar un balón para que llegue lo más lejos posible (sin rozamiento)?"
+    ],
+    "resources": [
+     {
+      "title": "GeoGebra: gráficas",
+      "kind": "simulation",
+      "source": "GeoGebra",
+      "whyTrust": "Calculadora gráfica gratuita: cambia a, b y c y observa el vértice.",
+      "url": "https://www.geogebra.org/graphing"
+     },
+     {
+      "title": "Movimiento de proyectiles",
+      "kind": "simulation",
+      "source": "PhET, Universidad de Colorado",
+      "whyTrust": "Simulación gratuita de lanzamientos parabólicos.",
+      "url": "https://phet.colorado.edu/es/simulations/projectile-motion"
+     }
+    ],
+    "projects": [
+     "Graba un vídeo de una pelota lanzada al aire, mide su altura en varios instantes y comprueba si los puntos forman una parábola."
+    ],
+    "compare": {
+     "question": "¿Qué respuesta a «¿qué altura máxima alcanza un balón con h = 20t − 5t²?» es correcta?",
+     "a": "2 segundos, porque el vértice está en t = 2.",
+     "b": "20 metros: el vértice está en t = 2 s y h(2) = 40 − 20 = 20 m.",
+     "better": 1,
+     "why": "A da el momento del máximo, no la altura; B calcula la y del vértice."
+    }
+   },
+   "activities": [
+    {
+     "id": "cu.vertice",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "h",
+       "oneOf": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "name": "c",
+       "oneOf": [
+        1,
+        3,
+        5,
+        7
+       ]
+      }
+     ],
+     "prompt": "¿Cuál es la coordenada x del vértice de y = x² − {2 * h}x + {c}?",
+     "answer": {
+      "type": "number",
+      "expr": "h",
+      "unit": ""
+     },
+     "solution": [
+      "x_v = −b / 2a, con a = 1 y b = −{2 * h}.",
+      "x_v = {2 * h} / 2 = {h}."
+     ],
+     "success": "Aplicaste x = −b / 2a con el signo correcto.",
+     "action": "Usa x = −b / 2a; como b es negativo, −b es positivo.",
+     "diagnoses": [
+      {
+       "if": "approx(x, 2 * h)",
+       "message": "Olvidaste dividir entre 2a = 2.",
+       "tag": "verticeFormula"
+      },
+      {
+       "if": "approx(x, -h)",
+       "message": "Te faltó el signo menos de la fórmula: −b = −(−{2 * h}) = {2 * h}.",
+       "tag": "verticeFormula"
+      }
+     ]
+    },
+    {
+     "id": "cu.cortey",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "r1",
+       "oneOf": [
+        2,
+        3
+       ]
+      },
+      {
+       "name": "r2",
+       "oneOf": [
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "s",
+       "expr": "r1 + r2"
+      },
+      {
+       "name": "p",
+       "expr": "r1 * r2"
+      }
+     ],
+     "prompt": "¿En qué valor de y corta al eje Y la parábola y = x² − {s}x + {p}?",
+     "answer": {
+      "type": "number",
+      "expr": "p",
+      "unit": ""
+     },
+     "solution": [
+      "En el eje Y, x = 0.",
+      "y = 0 − 0 + {p} = {p}."
+     ],
+     "success": "Sustituiste x = 0.",
+     "action": "Corte con el eje Y: haz x = 0.",
+     "diagnoses": [
+      {
+       "if": "approx(x, r1) || approx(x, r2)",
+       "message": "Ese es un corte con el eje X (donde y = 0). En el eje Y, x = 0.",
+       "tag": "verticeFormula"
+      }
+     ]
+    },
+    {
+     "id": "cu.maximo",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "v",
+       "oneOf": [
+        10,
+        20,
+        30,
+        40
+       ]
+      }
+     ],
+     "prompt": "Un balón lanzado hacia arriba está a una altura h = {v}t − 5t² metros. ¿Qué altura máxima alcanza?",
+     "answer": {
+      "type": "number",
+      "expr": "v * v / 20",
+      "unit": "m"
+     },
+     "solution": [
+      "Vértice: t = −{v} / (2 · (−5)) = {v / 10} s.",
+      "h = {v} · {v / 10} − 5 · {v / 10}² = {v * v / 20} m."
+     ],
+     "success": "Calculaste la y del vértice, que es el máximo.",
+     "action": "Primero el instante del vértice; después sustituye para la altura.",
+     "diagnoses": [
+      {
+       "if": "approx(x, v / 10)",
+       "message": "Ese es el momento en que alcanza el máximo ({v / 10} s). Te piden la altura: sustituye t = {v / 10}.",
+       "tag": "verticeX"
+      }
+     ]
+    },
+    {
+     "id": "cu.forma",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "En y = ax² + bx + c, si a es negativo, la parábola…",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "se abre hacia abajo y tiene un máximo",
+        "correct": true
+       },
+       {
+        "text": "se abre hacia arriba y tiene un mínimo",
+        "diagnosis": {
+         "message": "Eso pasa con a positivo. Con a negativo, ax² hace que y baje al alejarse del vértice."
+        }
+       },
+       {
+        "text": "es una recta",
+        "diagnosis": {
+         "message": "Mientras a no sea 0, hay término en x²: es una parábola."
+        }
+       },
+       {
+        "text": "no corta nunca al eje X",
+        "diagnosis": {
+         "message": "Puede cortarlo o no; eso depende del discriminante, no solo del signo de a."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "a < 0: los valores de y bajan al alejarse del vértice.",
+      "La parábola tiene forma de ∩: un máximo."
+     ],
+     "success": "Relacionaste el signo de a con la forma."
+    },
+    {
+     "id": "cu.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: halla el vértice de y = x² − 6x + 5. ¿En qué paso se equivoca Leo?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 0,
+      "steps": [
+       "x_v = b / 2a = −6 / 2 = −3.",
+       "y_v = (−3)² − 6 · (−3) + 5 = 32.",
+       "Vértice: (−3, 32)."
+      ]
+     },
+     "hints": {
+      "conceptual": "La gráfica de y = ax² + bx + c es una parábola. Su vértice está en x = −b / 2a; si a > 0 tiene un mínimo y si a < 0, un máximo.",
+      "representation": "Haz una tabla de valores alrededor del vértice: la parábola es simétrica respecto a él.",
+      "analogous": "y = x² − 6x + 5: x_v = 6 / 2 = 3; y_v = 9 − 18 + 5 = −4. Vértice (3, −4).",
+      "partialStep": "Calcula x = −b / 2a y sustituye para obtener la y."
+     },
+     "solution": [
+      "La fórmula es x_v = −b / 2a = 6 / 2 = 3.",
+      "y_v = 9 − 18 + 5 = −4: vértice (3, −4)."
+     ],
+     "success": "Detectaste el signo menos olvidado."
+    },
+    {
+     "id": "cu.compara",
+     "taskType": "compare",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Con 20 m de valla quieres cercar un rectángulo con la mayor área posible: A = x(10 − x). ¿Quién razona bien?",
+     "shown": [
+      {
+       "author": "Ana",
+       "steps": [
+        "A = −x² + 10x es una parábola con a negativo.",
+        "El máximo está en el vértice: x = 5. Un cuadrado de 5 m da 25 m²."
+       ]
+      },
+      {
+       "author": "Leo",
+       "steps": [
+        "Cuanto más largo sea el rectángulo, más área.",
+        "Mejor x = 9: A = 9 · 1 = 9 m²."
+       ]
+      }
+     ],
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "Ana",
+        "correct": true
+       },
+       {
+        "text": "Leo",
+        "diagnosis": {
+         "message": "Al alargar un lado se acorta el otro: el área máxima está en el vértice, x = 5."
+        }
+       },
+       {
+        "text": "Los dos"
+       },
+       {
+        "text": "Ninguno"
+       }
+      ]
+     },
+     "hints": {
+      "conceptual": "La gráfica de y = ax² + bx + c es una parábola. Su vértice está en x = −b / 2a; si a > 0 tiene un mínimo y si a < 0, un máximo.",
+      "representation": "Haz una tabla de valores alrededor del vértice: la parábola es simétrica respecto a él.",
+      "analogous": "y = x² − 6x + 5: x_v = 6 / 2 = 3; y_v = 9 − 18 + 5 = −4. Vértice (3, −4).",
+      "partialStep": "Calcula x = −b / 2a y sustituye para obtener la y."
+     },
+     "solution": [
+      "A = −x² + 10x: vértice en x = −10 / (−2) = 5.",
+      "A(5) = 25 m², el máximo."
+     ],
+     "success": "Usaste el vértice para optimizar.",
+     "action": "Cuando busques un máximo o un mínimo, busca el vértice."
+    },
+    {
+     "id": "cu.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo hallarías la altura máxima de un balón con h = 20t − 5t² y por qué la parábola tiene un máximo.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: como a es negativo (−5), la parábola se abre hacia abajo y tiene un máximo en el vértice. El vértice está en t = −b / 2a = −20 entre −10 = 2 s. La altura máxima es h(2) = 40 − 20 = 20 m. Los cortes con el eje t son el lanzamiento y la caída."
+     ]
+    },
+    {
+     "id": "cu.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "La gráfica de y = ax² + bx + c es una parábola. Su vértice está en x = −b / 2a; si a > 0 tiene un mínimo y si a < 0, un máximo.",
+      "representation": "Haz una tabla de valores alrededor del vértice: la parábola es simétrica respecto a él.",
+      "analogous": "y = x² − 6x + 5: x_v = 6 / 2 = 3; y_v = 9 − 18 + 5 = −4. Vértice (3, −4).",
+      "partialStep": "Calcula x = −b / 2a y sustituye para obtener la y."
+     },
+     "success": "Usaste una parábola en una situación nueva.",
+     "action": "Busca el vértice: ahí está el máximo o el mínimo.",
+     "variants": [
+      {
+       "interests": [
+        "dinero"
+       ],
+       "prompt": "El beneficio de una tienda es B = −2x² + 40x euros, con x el precio en euros. ¿Qué precio da el beneficio máximo?",
+       "answer": {
+        "type": "number",
+        "expr": "10",
+        "unit": "€"
+       },
+       "solution": [
+        "x = −40 / (2 · (−2)) = 10 €."
+       ],
+       "tag": "Dinero"
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un balón sigue h = 30t − 5t² metros. ¿Qué altura máxima alcanza?",
+       "answer": {
+        "type": "number",
+        "expr": "45",
+        "unit": "m"
+       },
+       "solution": [
+        "t = 3 s.",
+        "h = 90 − 45 = 45 m."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "arte"
+       ],
+       "prompt": "Con 40 cm de listón quieres un marco rectangular de área máxima: A = x(20 − x). ¿Cuánto mide el lado?",
+       "answer": {
+        "type": "number",
+        "expr": "10",
+        "unit": "cm"
+       },
+       "solution": [
+        "Vértice en x = 10: un cuadrado de 10 cm."
+       ],
+       "tag": "Arte"
+      },
+      {
+       "interests": [],
+       "prompt": "¿Cuál es el valor mínimo de y = x² − 8x + 20?",
+       "answer": {
+        "type": "number",
+        "expr": "4",
+        "unit": ""
+       },
+       "solution": [
+        "x_v = 8 / 2 = 4.",
+        "y = 16 − 32 + 20 = 4."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geometria",
+   "title": "Teorema de Pitágoras y semejanza",
+   "short": "c² = a² + b²; razón de semejanza",
+   "goal": "Hoy podrás calcular lados de triángulos rectángulos, resolver problemas de alturas con sombras y saber cómo cambian las áreas al ampliar una figura.",
+   "prerequisites": [],
+   "explanation": [
+    "El teorema de Pitágoras solo vale en triángulos rectángulos: el cuadrado de la hipotenusa (el lado más largo, opuesto al ángulo recto) es igual a la suma de los cuadrados de los catetos: c² = a² + b².",
+    "Para la hipotenusa: suma los cuadrados y haz la raíz (c = √(a² + b²)). Para un cateto: resta (a = √(c² − b²)). La raíz va al final, no se puede hacer término a término: √(9 + 16) = 5, no 3 + 4.",
+    "Dos figuras son semejantes si tienen la misma forma y sus lados son proporcionales, con una razón k. Las longitudes se multiplican por k, pero las áreas por k² y los volúmenes por k³."
+   ],
+   "deeper": "La semejanza permite medir lo que no se alcanza: con la sombra de un palo y la de un árbol a la misma hora se calcula la altura del árbol (Tales). Y explica por qué una pizza de 30 cm tiene más del doble de pizza que una de 20 cm.",
+   "alternative": "Si amplías una foto al doble de ancho y de alto, necesitas cuatro veces más papel, no el doble: cada medida se duplica y el área es ancho por alto.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Una escalera de 5 m se apoya en una pared con el pie a 3 m. ¿A qué altura llega?",
+    "steps": [
+     "La escalera es la hipotenusa: c = 5; un cateto a = 3.",
+     "b² = 5² − 3² = 25 − 9 = 16.",
+     "b = √16 = 4 m."
+    ],
+    "answer": "4 m"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿qué dice el teorema de Pitágoras y en qué triángulos vale? Si amplías una figura al doble, ¿qué le pasa a su área?",
+    "keyPoints": [
+     "c² = a² + b², en triángulos rectángulos.",
+     "Hipotenusa: suma y raíz; cateto: resta y raíz.",
+     "Las áreas se multiplican por k²: al doble, ×4."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "formula",
+       "label": "c² = a² + b² (cuadrados, no lados)",
+       "anyOf": [
+        "cuadrado",
+        "al cuadrado",
+        "c2 = a2 + b2",
+        "suma de los cuadrados"
+       ],
+       "patterns": [
+        "\\b\\d+\\s*(\\^|²)",
+        "\\b\\d+\\s+por\\s+\\d+"
+       ],
+       "required": true
+      },
+      {
+       "id": "rectangulo",
+       "label": "Solo vale en triángulos rectángulos (hipotenusa = lado mayor)",
+       "anyOf": [
+        "rectangulo",
+        "angulo recto",
+        "hipotenusa",
+        "catetos"
+       ]
+      },
+      {
+       "id": "raiz",
+       "label": "La raíz cuadrada se hace al final",
+       "anyOf": [
+        "raiz",
+        "al final",
+        "√"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "pitagoras-suma",
+       "label": "Sumar los lados en lugar de sus cuadrados",
+       "allOf": [
+        "sumo los lados"
+       ],
+       "correction": "Pitágoras suma los cuadrados: c = √(a² + b²), no a + b.",
+       "alsoAllOf": [
+        [
+         "3 + 4 = 7"
+        ],
+        [
+         "hipotenusa",
+         "suma de los catetos"
+        ]
+       ],
+       "unless": [
+        "no",
+        "cuadrados"
+       ]
+      },
+      {
+       "id": "area-lineal",
+       "label": "Creer que el área se duplica al duplicar los lados",
+       "allOf": [
+        "doble",
+        "area",
+        "doble"
+       ],
+       "correction": "Al multiplicar los lados por k, el área se multiplica por k²: al doble, cuatro veces.",
+       "unless": [
+        "no",
+        "cuatro",
+        "k2"
+       ]
+      }
+     ],
+     "followUp": "Si un cuadrado de 3 cm de lado se amplía al doble, ¿cuántas veces mayor es su área? ¿Por qué?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "formula",
+       "label": "c² = a² + b² (squares, not sides)",
+       "anyOf": [
+        "square",
+        "squared",
+        "c2 = a2 + b2",
+        "sum of the squares"
+       ],
+       "patterns": [
+        "\\b\\d+\\s*(\\^|²)",
+        "\\b\\d+\\s+por\\s+\\d+"
+       ],
+       "required": true
+      },
+      {
+       "id": "rectangulo",
+       "label": "Only for right-angled triangles (hypotenuse = longest side)",
+       "anyOf": [
+        "right-angled",
+        "right angle",
+        "hypotenuse",
+        "legs"
+       ]
+      },
+      {
+       "id": "raiz",
+       "label": "Take the square root at the end",
+       "anyOf": [
+        "square root",
+        "at the end",
+        "√"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "pitagoras-suma",
+       "label": "Adding the sides instead of their squares",
+       "allOf": [
+        "add the sides"
+       ],
+       "correction": "Pythagoras adds the squares: c = √(a² + b²), not a + b.",
+       "unless": [
+        "not",
+        "squares"
+       ]
+      },
+      {
+       "id": "area-lineal",
+       "label": "Believing area doubles when sides double",
+       "allOf": [
+        "double",
+        "area",
+        "double"
+       ],
+       "correction": "When sides are multiplied by k, area is multiplied by k²: doubling gives four times.",
+       "unless": [
+        "not",
+        "four"
+       ]
+      }
+     ],
+     "followUp": "If a 3 cm square is enlarged to double its side, how many times larger is its area? Why?"
+    }
+   },
+   "hints": {
+    "conceptual": "En un triángulo rectángulo, el cuadrado de la hipotenusa es la suma de los cuadrados de los catetos: c² = a² + b².",
+    "representation": "Dibuja cuadrados sobre cada lado: el de la hipotenusa tiene tanta área como los otros dos juntos.",
+    "analogous": "Catetos 3 y 4: c² = 9 + 16 = 25 → c = 5.",
+    "partialStep": "Eleva al cuadrado, suma (o resta si buscas un cateto) y haz la raíz cuadrada al final."
+   },
+   "exploration": {
+    "questions": [
+     "¿Cómo midió Tales de Mileto la altura de las pirámides de Egipto con su sombra?",
+     "¿Cuántas pizzas de 20 cm equivalen a una de 40 cm?"
+    ],
+    "resources": [
+     {
+      "title": "Teorema de Pitágoras",
+      "kind": "reading",
+      "source": "Wikipedia en español",
+      "whyTrust": "Demostraciones visuales e historia.",
+      "url": "https://es.wikipedia.org/wiki/Teorema_de_Pit%C3%A1goras"
+     },
+     {
+      "title": "GeoGebra: geometría",
+      "kind": "simulation",
+      "source": "GeoGebra",
+      "whyTrust": "Herramienta gratuita para construir triángulos y comprobar el teorema.",
+      "url": "https://www.geogebra.org/geometry"
+     }
+    ],
+    "projects": [
+     "Mide tu sombra y la de una farola o un árbol a la misma hora, y calcula su altura con semejanza de triángulos."
+    ],
+    "compare": {
+     "question": "¿Qué cálculo de la hipotenusa con catetos 6 y 8 es correcto?",
+     "a": "6 + 8 = 14.",
+     "b": "√(6² + 8²) = √(36 + 64) = √100 = 10.",
+     "better": 1,
+     "why": "A suma los lados; B suma los cuadrados y hace la raíz al final."
+    }
+   },
+   "activities": [
+    {
+     "id": "ge.hipo",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "triangulos",
+     "prompt": "Los catetos de un triángulo rectángulo miden {s.a} cm y {s.b} cm. ¿Cuánto mide la hipotenusa?",
+     "answer": {
+      "type": "number",
+      "expr": "s.c",
+      "unit": "cm"
+     },
+     "solution": [
+      "c² = {s.a}² + {s.b}² = {s.a * s.a} + {s.b * s.b} = {s.c * s.c}.",
+      "c = √{s.c * s.c} = {s.c} cm."
+     ],
+     "success": "Sumaste los cuadrados y hiciste la raíz al final.",
+     "action": "Eleva al cuadrado, suma y haz la raíz.",
+     "diagnoses": [
+      {
+       "if": "approx(x, s.a + s.b)",
+       "message": "Sumaste los catetos. Pitágoras suma sus cuadrados: c = √({s.a}² + {s.b}²).",
+       "tag": "pitagorasSuma"
+      },
+      {
+       "if": "approx(x, s.a * s.a + s.b * s.b)",
+       "message": "Eso es c². Falta hacer la raíz cuadrada.",
+       "tag": "raizOlvidada"
+      }
+     ]
+    },
+    {
+     "id": "ge.cateto",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "triangulos",
+     "prompt": "Una escalera de {s.c} m se apoya en una pared con el pie a {s.a} m de ella. ¿A qué altura llega?",
+     "answer": {
+      "type": "number",
+      "expr": "s.b",
+      "unit": "m"
+     },
+     "solution": [
+      "La escalera es la hipotenusa: {s.c}² = {s.a}² + h².",
+      "h² = {s.c * s.c} − {s.a * s.a} = {s.b * s.b}.",
+      "h = {s.b} m."
+     ],
+     "success": "Restaste para hallar un cateto.",
+     "action": "Si buscas un cateto, resta: h² = c² − a².",
+     "diagnoses": [
+      {
+       "if": "approx(x, sqrt(s.c * s.c + s.a * s.a))",
+       "message": "Sumaste los cuadrados, pero la escalera ya es la hipotenusa: para un cateto se resta.",
+       "tag": "catetoSuma"
+      },
+      {
+       "if": "approx(x, s.c - s.a)",
+       "message": "Restaste los lados. Hay que restar sus cuadrados: h = √({s.c}² − {s.a}²).",
+       "tag": "pitagorasSuma"
+      }
+     ]
+    },
+    {
+     "id": "ge.cuando",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "¿En qué triángulos se puede usar el teorema de Pitágoras?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "Solo en los triángulos rectángulos",
+        "correct": true
+       },
+       {
+        "text": "En todos los triángulos",
+        "diagnosis": {
+         "message": "Solo vale si hay un ángulo de 90°. Con lados 4, 5 y 6, por ejemplo, 16 + 25 ≠ 36."
+        }
+       },
+       {
+        "text": "Solo en los equiláteros",
+        "diagnosis": {
+         "message": "Un equilátero tiene ángulos de 60°: no es rectángulo."
+        }
+       },
+       {
+        "text": "En los que tienen dos lados iguales",
+        "diagnosis": {
+         "message": "Lo que importa es el ángulo recto, no que dos lados sean iguales."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "c² = a² + b² caracteriza a los triángulos rectángulos."
+     ],
+     "success": "Recordaste la condición del teorema."
+    },
+    {
+     "id": "ge.area",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "l",
+       "oneOf": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        2,
+        3
+       ]
+      }
+     ],
+     "prompt": "Un cuadrado de {l} cm de lado se amplía multiplicando el lado por {k}. ¿Cuál es el área del cuadrado ampliado?",
+     "answer": {
+      "type": "number",
+      "expr": "(k * l) * (k * l)",
+      "unit": "cm²"
+     },
+     "solution": [
+      "Nuevo lado: {k} · {l} = {k * l} cm.",
+      "Área: {k * l}² = {(k * l) * (k * l)} cm² ({k * k} veces la original)."
+     ],
+     "success": "El área se multiplicó por {k}² = {k * k}.",
+     "action": "Calcula el nuevo lado y después el área.",
+     "diagnoses": [
+      {
+       "if": "approx(x, k * l * l)",
+       "message": "Multiplicaste el área por {k}. Si cada lado se multiplica por {k}, el área se multiplica por {k}² = {k * k}.",
+       "tag": "semejanzaAreas"
+      }
+     ]
+    },
+    {
+     "id": "ge.sombra",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "p",
+       "oneOf": [
+        1,
+        1.5,
+        2
+       ]
+      },
+      {
+       "name": "s",
+       "oneOf": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "k",
+       "oneOf": [
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "constraints": [
+      "p != s"
+     ],
+     "prompt": "Un palo de {p} m da una sombra de {s} m. A la misma hora, un árbol da una sombra de {s * k} m. ¿Cuánto mide el árbol?",
+     "answer": {
+      "type": "number",
+      "expr": "p * k",
+      "unit": "m"
+     },
+     "solution": [
+      "Los triángulos son semejantes: altura / sombra es igual en los dos.",
+      "La sombra del árbol es {k} veces la del palo: altura = {p} · {k} = {p * k} m."
+     ],
+     "success": "Usaste la proporción entre triángulos semejantes.",
+     "action": "Las alturas guardan la misma proporción que las sombras.",
+     "diagnoses": [
+      {
+       "if": "approx(x, p + s * k - s)",
+       "message": "Sumaste la diferencia de sombras. En figuras semejantes las medidas se multiplican, no se suman.",
+       "tag": "semejanzaSuma"
+      }
+     ]
+    },
+    {
+     "id": "ge.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: ¿cuánto mide la hipotenusa de un triángulo rectángulo con catetos 6 y 8? ¿En qué paso se equivoca Ana?",
+     "answer": {
+      "type": "findError",
+      "author": "Ana",
+      "wrongStep": 1,
+      "steps": [
+       "c² = 6² + 8² = 36 + 64.",
+       "c = √36 + √64 = 6 + 8 = 14.",
+       "La hipotenusa mide 14."
+      ]
+     },
+     "hints": {
+      "conceptual": "En un triángulo rectángulo, el cuadrado de la hipotenusa es la suma de los cuadrados de los catetos: c² = a² + b².",
+      "representation": "Dibuja cuadrados sobre cada lado: el de la hipotenusa tiene tanta área como los otros dos juntos.",
+      "analogous": "Catetos 3 y 4: c² = 9 + 16 = 25 → c = 5.",
+      "partialStep": "Eleva al cuadrado, suma (o resta si buscas un cateto) y haz la raíz cuadrada al final."
+     },
+     "solution": [
+      "La raíz no se reparte en la suma: c = √100 = 10.",
+      "Comprobación: un lado no puede ser igual a la suma de los otros dos."
+     ],
+     "success": "Detectaste la raíz hecha término a término."
+    },
+    {
+     "id": "ge.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo calcularías la hipotenusa de un triángulo con catetos 3 y 4, y por qué no es 3 + 4.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: el teorema de Pitágoras dice que en un triángulo rectángulo el cuadrado de la hipotenusa es la suma de los cuadrados de los catetos: 3² + 4² = 9 + 16 = 25. La raíz se hace al final: √25 = 5. No es 7 porque se suman las áreas de los cuadrados, no los lados."
+     ]
+    },
+    {
+     "id": "ge.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "En un triángulo rectángulo, el cuadrado de la hipotenusa es la suma de los cuadrados de los catetos: c² = a² + b².",
+      "representation": "Dibuja cuadrados sobre cada lado: el de la hipotenusa tiene tanta área como los otros dos juntos.",
+      "analogous": "Catetos 3 y 4: c² = 9 + 16 = 25 → c = 5.",
+      "partialStep": "Eleva al cuadrado, suma (o resta si buscas un cateto) y haz la raíz cuadrada al final."
+     },
+     "success": "Aplicaste Pitágoras o la semejanza a una situación nueva.",
+     "action": "Dibuja el triángulo rectángulo o las figuras semejantes.",
+     "variants": [
+      {
+       "interests": [
+        "videojuegos"
+       ],
+       "prompt": "Una pantalla mide 48 cm de ancho y 36 cm de alto. ¿Cuánto mide su diagonal?",
+       "answer": {
+        "type": "number",
+        "expr": "60",
+        "unit": "cm"
+       },
+       "solution": [
+        "√(48² + 36²) = √(2304 + 1296) = √3600 = 60 cm."
+       ],
+       "tag": "Videojuegos"
+      },
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un campo de fútbol mide 100 m de largo y 75 m de ancho. ¿Cuánto recorres en diagonal de esquina a esquina?",
+       "answer": {
+        "type": "number",
+        "expr": "125",
+        "unit": "m"
+       },
+       "solution": [
+        "√(100² + 75²) = √15 625 = 125 m."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "cocina"
+       ],
+       "prompt": "Una pizza de 20 cm de diámetro cuesta 8 €. Una de 40 cm, ¿cuántas veces más superficie tiene?",
+       "answer": {
+        "type": "number",
+        "expr": "4",
+        "unit": "veces"
+       },
+       "solution": [
+        "Diámetro ×2 → área ×2² = 4."
+       ],
+       "tag": "Cocina"
+      },
+      {
+       "interests": [],
+       "prompt": "En un mapa a escala, un parque cuadrado mide 2 cm de lado y en la realidad 200 m. Si en el mapa ocupa 4 cm², ¿cuántos m² ocupa en la realidad?",
+       "answer": {
+        "type": "number",
+        "expr": "40000",
+        "unit": "m²"
+       },
+       "solution": [
+        "Razón: 1 cm → 100 m.",
+        "Área: 200 · 200 = 40 000 m²."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "probabilidad",
+   "title": "Estadística y probabilidad",
+   "short": "Media, mediana y regla de Laplace",
+   "goal": "Hoy podrás calcular media y mediana, aplicar la regla de Laplace y detectar los errores de intuición más comunes con el azar.",
+   "prerequisites": [],
+   "explanation": [
+    "La media es la suma de los datos dividida entre cuántos hay. La mediana es el valor central cuando los datos están ordenados; resiste mejor a los valores extremos (por ejemplo, un sueldo altísimo sube mucho la media, pero apenas la mediana).",
+    "Regla de Laplace: si todos los resultados son igual de probables, la probabilidad de un suceso es casos favorables entre casos posibles. Al lanzar un dado, P(sacar un 6) = 1/6.",
+    "Cuidado con la intuición. Si una moneda ha salido cara cinco veces seguidas, la siguiente sigue teniendo un 50 % de cara: la moneda no tiene memoria. Y al sumar dos dados, el 7 es mucho más probable que el 2, porque se puede obtener de más maneras."
+   ],
+   "deeper": "La probabilidad se expresa entre 0 (imposible) y 1 (seguro), o en porcentaje. La frecuencia relativa de un suceso al repetir un experimento muchas veces se acerca a su probabilidad (ley de los grandes números).",
+   "alternative": "Piensa en la media como repartir: si cinco amigos tienen 7, 3, 9, 4 y 5 €, y lo juntáis todo y lo repartís a partes iguales, cada uno tendría 5,60 €. La mediana es lo que tiene el que queda en el medio si os ponéis en fila de menos a más.",
+   "worked": {
+    "title": "Ejemplo resuelto",
+    "problem": "Calcula la media y la mediana de 7, 3, 9, 4, 5. ¿Qué probabilidad hay de sacar un número par al lanzar un dado?",
+    "steps": [
+     "Media: (7 + 3 + 9 + 4 + 5) ÷ 5 = 28 ÷ 5 = 5,6.",
+     "Ordenados: 3, 4, 5, 7, 9 → mediana 5.",
+     "Pares: 2, 4, 6 → 3 de 6 = 1/2 = 50 %."
+    ],
+    "answer": "Media 5,6; mediana 5; 50 %"
+   },
+   "recall": {
+    "prompt": "Sin mirar: ¿cómo se calcula la mediana? ¿Qué dice la regla de Laplace? Si sale cara cinco veces seguidas, ¿qué probabilidad hay de cara en la siguiente?",
+    "keyPoints": [
+     "Ordenar y tomar el valor central.",
+     "Casos favorables entre casos posibles (equiprobables).",
+     "Sigue siendo el 50 %."
+    ]
+   },
+   "rubric": {
+    "es": {
+     "ideas": [
+      {
+       "id": "laplace",
+       "label": "Probabilidad = casos favorables entre casos posibles",
+       "anyOf": [
+        "favorables entre",
+        "casos favorables",
+        "casos posibles",
+        "entre el total",
+        "de cada"
+       ],
+       "patterns": [
+        "\\b\\d+\\s+entre\\s+\\d+\\b",
+        "\\b\\d+\\s*de\\s*\\d+\\b"
+       ],
+       "required": true
+      },
+      {
+       "id": "equiprobable",
+       "label": "Solo si todos los casos son igual de probables",
+       "anyOf": [
+        "igual de probables",
+        "equiprobables",
+        "misma probabilidad",
+        "igual de posibles"
+       ]
+      },
+      {
+       "id": "memoria",
+       "label": "Los sucesos independientes no tienen memoria",
+       "anyOf": [
+        "no tiene memoria",
+        "independiente",
+        "sigue siendo",
+        "no influye",
+        "no depende de lo anterior",
+        "50"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "falacia-jugador",
+       "label": "Creer que tras una racha es más probable lo contrario",
+       "allOf": [
+        "toca",
+        "cruz"
+       ],
+       "correction": "La moneda no tiene memoria: cada lanzamiento sigue teniendo un 50 %.",
+       "alsoAllOf": [
+        [
+         "mas probable",
+         "despues de",
+         "seguidas"
+        ]
+       ],
+       "unless": [
+        "no",
+        "sigue siendo"
+       ]
+      },
+      {
+       "id": "laplace-casos",
+       "label": "Dividir casos favorables entre desfavorables",
+       "allOf": [
+        "favorables entre desfavorables"
+       ],
+       "correction": "Laplace divide entre todos los casos posibles, no entre los desfavorables.",
+       "unless": [
+        "no"
+       ]
+      }
+     ],
+     "followUp": "En una ruleta ha salido rojo diez veces seguidas. ¿Es más probable que ahora salga negro? ¿Por qué?"
+    },
+    "en": {
+     "ideas": [
+      {
+       "id": "laplace",
+       "label": "Probability = favourable outcomes over possible outcomes",
+       "anyOf": [
+        "favourable over",
+        "favorable over",
+        "favourable outcomes",
+        "favorable outcomes",
+        "possible outcomes",
+        "out of"
+       ],
+       "patterns": [
+        "\\b\\d+\\s+(entre|out of|over)\\s+\\d+\\b"
+       ],
+       "required": true
+      },
+      {
+       "id": "equiprobable",
+       "label": "Only if all outcomes are equally likely",
+       "anyOf": [
+        "equally likely",
+        "same probability"
+       ]
+      },
+      {
+       "id": "memoria",
+       "label": "Independent events have no memory",
+       "anyOf": [
+        "no memory",
+        "independent",
+        "still 50",
+        "doesn't affect",
+        "does not affect",
+        "50"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "falacia-jugador",
+       "label": "Believing the opposite is due after a streak",
+       "allOf": [
+        "due",
+        "tails"
+       ],
+       "correction": "The coin has no memory: every toss is still 50 %.",
+       "alsoAllOf": [
+        [
+         "more likely",
+         "after",
+         "in a row"
+        ]
+       ],
+       "unless": [
+        "not",
+        "still"
+       ]
+      },
+      {
+       "id": "laplace-casos",
+       "label": "Dividing favourable by unfavourable outcomes",
+       "allOf": [
+        "favourable over unfavourable"
+       ],
+       "correction": "Laplace divides by all possible outcomes, not the unfavourable ones.",
+       "unless": [
+        "not"
+       ]
+      }
+     ],
+     "followUp": "A roulette wheel has landed on red ten times in a row. Is black more likely now? Why?"
+    }
+   },
+   "hints": {
+    "conceptual": "Media: suma entre número de datos. Mediana: el dato central una vez ordenados. Probabilidad (Laplace): casos favorables entre casos posibles, si todos son igual de probables.",
+    "representation": "Ordena los datos en una fila antes de buscar la mediana; para la probabilidad, haz una tabla con todos los casos.",
+    "analogous": "Datos 7, 3, 9, 4, 5 → ordenados 3, 4, 5, 7, 9: mediana 5; media 28 ÷ 5 = 5,6.",
+    "partialStep": "Ordena primero; cuenta todos los casos posibles antes de dividir."
+   },
+   "exploration": {
+    "questions": [
+     "¿Por qué los medios dan a veces el salario mediano y no el medio? ¿Qué diferencia hay?",
+     "¿Cuántas personas tiene que haber en una clase para que sea probable que dos cumplan años el mismo día? (paradoja del cumpleaños)"
+    ],
+    "resources": [
+     {
+      "title": "Instituto Nacional de Estadística (INE)",
+      "kind": "data",
+      "source": "INE",
+      "whyTrust": "Fuente oficial de datos de España: salarios, población, educación.",
+      "url": "https://www.ine.es"
+     },
+     {
+      "title": "Probabilidad",
+      "kind": "simulation",
+      "source": "PhET, Universidad de Colorado",
+      "whyTrust": "Simulación gratuita de experimentos aleatorios con muchas repeticiones.",
+      "url": "https://phet.colorado.edu/es/simulations/plinko-probability"
+     }
+    ],
+    "projects": [
+     "Lanza dos dados 50 veces y anota las sumas. Compara las frecuencias con las probabilidades teóricas (el 7 sale de 6 maneras de 36)."
+    ],
+    "compare": {
+     "question": "¿Qué respuesta sobre una moneda que ha salido cara cinco veces seguidas es correcta?",
+     "a": "Ahora es más probable cruz, para compensar.",
+     "b": "Sigue siendo 50 %: cada lanzamiento es independiente y la moneda no recuerda lo anterior.",
+     "better": 1,
+     "why": "A cae en la falacia del jugador; B entiende la independencia."
+    }
+   },
+   "activities": [
+    {
+     "id": "pr.media",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "datos",
+     "prompt": "Calcula la media de estos datos: {s.lista}.",
+     "answer": {
+      "type": "number",
+      "expr": "s.media",
+      "unit": ""
+     },
+     "solution": [
+      "Suma todos los datos y divide entre 5.",
+      "Media = {s.media}."
+     ],
+     "success": "Calculaste la media correctamente.",
+     "action": "Suma los cinco datos y divide entre 5.",
+     "diagnoses": [
+      {
+       "if": "approx(x, s.mediana) && !approx(s.mediana, s.media)",
+       "message": "Esa es la mediana (el dato central). La media es la suma entre el número de datos.",
+       "tag": "mediaMediana"
+      }
+     ]
+    },
+    {
+     "id": "pr.mediana",
+     "taskType": "apply",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "scenario": "datos",
+     "prompt": "Calcula la mediana de estos datos: {s.lista}.",
+     "answer": {
+      "type": "number",
+      "expr": "s.mediana",
+      "unit": ""
+     },
+     "solution": [
+      "Ordena los datos de menor a mayor.",
+      "El dato central (el tercero de cinco) es {s.mediana}."
+     ],
+     "success": "Ordenaste antes de buscar el valor central.",
+     "action": "Ordena primero; después toma el dato del medio.",
+     "diagnoses": [
+      {
+       "if": "approx(x, s.centro) && !approx(s.centro, s.mediana)",
+       "message": "Tomaste el dato del medio sin ordenar. Hay que ordenarlos primero.",
+       "tag": "medianaSinOrdenar"
+      },
+      {
+       "if": "approx(x, s.media) && !approx(s.media, s.mediana)",
+       "message": "Esa es la media. La mediana es el valor central de los datos ordenados.",
+       "tag": "mediaMediana"
+      }
+     ]
+    },
+    {
+     "id": "pr.laplace",
+     "taskType": "apply",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "params": [
+      {
+       "name": "r",
+       "oneOf": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9
+       ]
+      },
+      {
+       "name": "a",
+       "oneOf": [
+        1,
+        3,
+        4,
+        6,
+        16
+       ]
+      }
+     ],
+     "constraints": [
+      "(r * 100) % (r + a) == 0",
+      "r != a"
+     ],
+     "prompt": "Una bolsa tiene {r} bolas rojas y {a} azules. Sacas una al azar. ¿Qué probabilidad hay de que sea roja? (en %)",
+     "answer": {
+      "type": "number",
+      "expr": "r * 100 / (r + a)",
+      "unit": "%"
+     },
+     "solution": [
+      "Casos posibles: {r} + {a} = {r + a}; favorables: {r}.",
+      "P = {r} / {r + a} = {r * 100 / (r + a)} %."
+     ],
+     "success": "Dividiste entre todos los casos posibles.",
+     "action": "Favorables entre posibles (todas las bolas).",
+     "diagnoses": [
+      {
+       "if": "approx(x, r * 100 / a)",
+       "message": "Dividiste las rojas entre las azules. Laplace divide entre todas las bolas: {r + a}.",
+       "tag": "laplaceCasos"
+      }
+     ]
+    },
+    {
+     "id": "pr.dados",
+     "taskType": "recall",
+     "uses": [
+      "diagnostic",
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Lanzas dos dados y sumas los puntos. ¿Qué suma es más probable?",
+     "answer": {
+      "type": "choice",
+      "shuffle": true,
+      "options": [
+       {
+        "text": "7",
+        "correct": true
+       },
+       {
+        "text": "Todas son igual de probables",
+        "diagnosis": {
+         "message": "Las sumas no son equiprobables: el 7 sale de 6 maneras (1+6, 2+5…) y el 2 solo de una (1+1).",
+         "tag": "noEquiprobable"
+        }
+       },
+       {
+        "text": "12",
+        "diagnosis": {
+         "message": "12 solo sale con 6+6: 1 caso de 36."
+        }
+       },
+       {
+        "text": "2",
+        "diagnosis": {
+         "message": "2 solo sale con 1+1: 1 caso de 36."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "Hay 36 combinaciones igual de probables.",
+      "El 7 aparece en 6: P = 6/36 = 1/6."
+     ],
+     "success": "Contaste las combinaciones en lugar de las sumas."
+    },
+    {
+     "id": "pr.moneda",
+     "taskType": "recall",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Una moneda normal ha salido cara cinco veces seguidas. ¿Qué probabilidad hay de cara en el siguiente lanzamiento?",
+     "answer": {
+      "type": "choice",
+      "shuffle": false,
+      "options": [
+       {
+        "text": "50 %",
+        "correct": true
+       },
+       {
+        "text": "Menos del 50 %: toca cruz",
+        "diagnosis": {
+         "message": "La moneda no tiene memoria: cada lanzamiento es independiente.",
+         "tag": "falaciaJugador"
+        }
+       },
+       {
+        "text": "Más del 50 %: está en racha",
+        "diagnosis": {
+         "message": "Una moneda normal no tiene rachas: sigue siendo 50 %.",
+         "tag": "falaciaJugador"
+        }
+       },
+       {
+        "text": "No se puede saber",
+        "diagnosis": {
+         "message": "Sí se puede: con una moneda normal, cada lanzamiento es 50 %."
+        }
+       }
+      ]
+     },
+     "solution": [
+      "Los lanzamientos son independientes.",
+      "P(cara) = 1/2 siempre."
+     ],
+     "success": "No caíste en la falacia del jugador."
+    },
+    {
+     "id": "pr.error",
+     "taskType": "detectError",
+     "uses": [
+      "practice",
+      "check",
+      "review"
+     ],
+     "prompt": "Problema: calcula la mediana de 12, 8, 15, 10, 20. ¿En qué paso se equivoca Leo?",
+     "answer": {
+      "type": "findError",
+      "author": "Leo",
+      "wrongStep": 0,
+      "steps": [
+       "El dato central de 12, 8, 15, 10, 20 es el tercero: 15.",
+       "Hay 5 datos, así que la mediana es el tercero.",
+       "Mediana: 15."
+      ]
+     },
+     "hints": {
+      "conceptual": "Media: suma entre número de datos. Mediana: el dato central una vez ordenados. Probabilidad (Laplace): casos favorables entre casos posibles, si todos son igual de probables.",
+      "representation": "Ordena los datos en una fila antes de buscar la mediana; para la probabilidad, haz una tabla con todos los casos.",
+      "analogous": "Datos 7, 3, 9, 4, 5 → ordenados 3, 4, 5, 7, 9: mediana 5; media 28 ÷ 5 = 5,6.",
+      "partialStep": "Ordena primero; cuenta todos los casos posibles antes de dividir."
+     },
+     "solution": [
+      "Hay que ordenar primero: 8, 10, 12, 15, 20.",
+      "Mediana: 12."
+     ],
+     "success": "Detectaste que no ordenó los datos."
+    },
+    {
+     "id": "pr.explica",
+     "taskType": "explain",
+     "uses": [
+      "practice",
+      "check"
+     ],
+     "prompt": "Explica cómo calcularías la probabilidad de sacar una bola roja de una bolsa con 3 rojas y 7 azules, y si cambia después de sacar varias azules seguidas devolviéndolas a la bolsa.",
+     "answer": {
+      "type": "explain"
+     },
+     "solution": [
+      "Ejemplo: con la regla de Laplace, casos favorables entre casos posibles, si todos son igual de probables: 3 de 10, un 30 %. Si devuelvo las bolas, cada extracción es independiente y la bolsa no tiene memoria, así que la probabilidad sigue siendo el 30 %."
+     ]
+    },
+    {
+     "id": "pr.tr",
+     "taskType": "transfer",
+     "uses": [
+      "transfer"
+     ],
+     "hints": {
+      "conceptual": "Media: suma entre número de datos. Mediana: el dato central una vez ordenados. Probabilidad (Laplace): casos favorables entre casos posibles, si todos son igual de probables.",
+      "representation": "Ordena los datos en una fila antes de buscar la mediana; para la probabilidad, haz una tabla con todos los casos.",
+      "analogous": "Datos 7, 3, 9, 4, 5 → ordenados 3, 4, 5, 7, 9: mediana 5; media 28 ÷ 5 = 5,6.",
+      "partialStep": "Ordena primero; cuenta todos los casos posibles antes de dividir."
+     },
+     "success": "Usaste estadística o probabilidad en una situación nueva.",
+     "action": "Decide si te piden media, mediana o probabilidad, y cuenta todos los casos.",
+     "variants": [
+      {
+       "interests": [
+        "deporte"
+       ],
+       "prompt": "Un jugador ha marcado 2, 0, 1, 3 y 4 goles en cinco partidos. ¿Cuál es su media de goles?",
+       "answer": {
+        "type": "number",
+        "expr": "2",
+        "unit": "goles"
+       },
+       "solution": [
+        "(2 + 0 + 1 + 3 + 4) ÷ 5 = 10 ÷ 5 = 2."
+       ],
+       "tag": "Deporte"
+      },
+      {
+       "interests": [
+        "videojuegos"
+       ],
+       "prompt": "Un cofre da un objeto legendario en 1 de cada 20 aperturas. ¿Qué probabilidad hay en una apertura? (en %)",
+       "answer": {
+        "type": "number",
+        "expr": "5",
+        "unit": "%"
+       },
+       "solution": [
+        "1 / 20 = 0,05 = 5 %."
+       ],
+       "tag": "Videojuegos"
+      },
+      {
+       "interests": [
+        "dinero"
+       ],
+       "prompt": "Cinco personas cobran 1200, 1300, 1400, 1500 y 9000 € al mes. ¿Cuál es la mediana?",
+       "answer": {
+        "type": "number",
+        "expr": "1400",
+        "unit": "€"
+       },
+       "solution": [
+        "Ordenados, el central es 1400 €.",
+        "La media (2880 €) está muy influida por el sueldo de 9000 €."
+       ],
+       "tag": "Dinero"
+      },
+      {
+       "interests": [],
+       "prompt": "En una clase de 25 alumnos, 10 tienen gafas. Si eliges uno al azar, ¿qué probabilidad hay de que lleve gafas? (en %)",
+       "answer": {
+        "type": "number",
+        "expr": "40",
+        "unit": "%"
+       },
+       "solution": [
+        "10 / 25 = 0,4 = 40 %."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
