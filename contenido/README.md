@@ -30,6 +30,15 @@ Para leer o imprimir sin la app, cada materia tiene un cuaderno en PDF con las e
 
 Tienen la misma licencia CC BY-NC-SA 4.0.
 
+## En Procomún (INTEF)
+
+Los cuatro cuadernos están publicados también en Procomún, el repositorio de recursos educativos abiertos del Ministerio de Educación, donde se pueden descargar como PDF, SCORM o HTML:
+
+- [Razonamiento proporcional](https://procomun.intef.es/ode/view/es_2026120212_9174311)
+- [Matemáticas de ESO](https://procomun.intef.es/ode/view/es_2026120212_9174708)
+- [Física de 3.º y 4.º de ESO](https://procomun.intef.es/ode/view/es_2026120212_9174933)
+- [Química de 3.º y 4.º de ESO](https://procomun.intef.es/ode/view/es_2026120212_9175103)
+
 ## Uso en clase
 
 Puedes reutilizar los enunciados, las pistas y las explicaciones de errores en tus materiales, citando la autoría como indica la licencia. Si encuentras un error o quieres proponer una mejora, escríbelo en el [foro](https://github.com/xavichu/umbral-app/discussions) (categoría «Errores en ejercicios») o en appsupportxav@gmail.com.
