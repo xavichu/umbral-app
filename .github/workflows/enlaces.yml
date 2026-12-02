@@ -1,0 +1,36 @@
+name: Revisar enlaces rotos
+
+# Cada mes (día 1) y a mano: comprueba los enlaces de la web, el README y el contenido abierto.
+on:
+  schedule:
+    - cron: '17 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar enlaces
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 8 --timeout 30 --max-retries 2
+            --accept 200,206,403,429
+            --exclude 'testflight\.apple\.com'
+            --exclude 'apps\.apple\.com'
+            --exclude 'mailto:'
+            --root-dir ${{ github.workspace }}
+            './**/*.html' README.md 'contenido/*.json' 'contenido/*.md'
+          output: lychee-informe.md
+          fail: false
+      - name: Resumen
+        run: cat lychee-informe.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: informe-enlaces
+          path: lychee-informe.md
