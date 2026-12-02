@@ -1,6 +1,6 @@
 # Licencia del contenido de ESO de UMBRAL
 
-Los archivos de esta carpeta (`proporciones.json`, `matematicas.json`, `fisica.json` y `quimica.json`) son © 2026 Javier González Uclés y se publican con la licencia **Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**.
+Los archivos de esta carpeta (`proporciones.json`, `matematicas.json`, `fisica.json` y `quimica.json`, y los cuadernos PDF generados a partir de ellos) son © 2026 Javier González Uclés y se publican con la licencia **Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**.
 
 Texto completo: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
 

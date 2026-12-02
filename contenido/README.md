@@ -19,6 +19,17 @@ Estas son las cuatro materias de ESO de [UMBRAL – Tutor](https://xavichu.githu
 
 El formato es JSON y lo interpreta la app UMBRAL para iPhone y iPad, donde estas materias son gratuitas y completas: https://apps.apple.com/app/id6837676410
 
+## Cuadernos en PDF
+
+Para leer o imprimir sin la app, cada materia tiene un cuaderno en PDF con las explicaciones, los ejemplos resueltos, las pistas y los errores típicos de cada unidad:
+
+- [Razonamiento proporcional](cuaderno-razonamiento-proporcional.pdf)
+- [Matemáticas de ESO](cuaderno-matematicas-eso.pdf)
+- [Física de ESO](cuaderno-fisica-eso.pdf)
+- [Química de ESO](cuaderno-quimica-eso.pdf)
+
+Tienen la misma licencia CC BY-NC-SA 4.0.
+
 ## Uso en clase
 
 Puedes reutilizar los enunciados, las pistas y las explicaciones de errores en tus materiales, citando la autoría como indica la licencia. Si encuentras un error o quieres proponer una mejora, escríbelo en el [foro](https://github.com/xavichu/umbral-app/discussions) (categoría «Errores en ejercicios») o en appsupportxav@gmail.com.
