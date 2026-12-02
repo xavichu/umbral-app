@@ -41,9 +41,18 @@
 - [«Sube el precio y baja la demanda»: el error de la curva que no se mueve](https://xavichu.github.io/umbral-app/errores/cantidad-demandada-y-demanda.html)
 - [La elasticidad no es la pendiente de la demanda](https://xavichu.github.io/umbral-app/errores/elasticidad-no-es-la-pendiente.html)
 - [¿Es 0,999… igual a 1? Sí, y así se demuestra](https://xavichu.github.io/umbral-app/errores/cero-coma-nueve-periodico.html)
+- [Desviación típica: ¿se divide entre n o entre n − 1?](https://xavichu.github.io/umbral-app/errores/desviacion-tipica-n-o-n-menos-1.html)
+- [Sucesos independientes no es lo mismo que incompatibles](https://xavichu.github.io/umbral-app/errores/independientes-o-incompatibles.html)
+- [La integral de 1/x es ln|x|: no olvides el valor absoluto](https://xavichu.github.io/umbral-app/errores/integral-de-1-entre-x.html)
+- [Continua no implica derivable: el ejemplo de |x|](https://xavichu.github.io/umbral-app/errores/continua-no-implica-derivable.html)
+- [Rouché-Frobenius: determinante nulo no significa «sin solución»](https://xavichu.github.io/umbral-app/errores/teorema-de-rouche-frobenius.html)
+- [Integración por partes: cómo elegir u sin dar vueltas](https://xavichu.github.io/umbral-app/errores/integracion-por-partes.html)
+- [Raíz doble en la ecuación característica: falta multiplicar por x](https://xavichu.github.io/umbral-app/errores/raiz-doble-ecuacion-caracteristica.html)
 
 ## Sobre este repositorio
 
 Contiene la web estática publicada con GitHub Pages. Se genera con `web/build.py` desde el repositorio (privado) de la app; no edites los HTML a mano.
 
-No borres `google4e8c6391d0ae7235.html`: es la verificación de Google Search Console.
+Al publicar cambios, el flujo `indexnow.yml` avisa a Bing y otros buscadores (IndexNow).
+
+No borres `google4e8c6391d0ae7235.html` (verificación de Google Search Console) ni el archivo `.txt` de la clave de IndexNow.

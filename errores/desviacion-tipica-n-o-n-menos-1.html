@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desviación típica: ¿se divide entre n o entre n − 1? | UMBRAL</title>
+<meta name="description" content="La varianza poblacional divide entre n y la cuasivarianza muestral entre n − 1. Cuándo usar cada una y por qué cambia el resultado.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/desviacion-tipica-n-o-n-menos-1.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Desviación típica: ¿se divide entre n o entre n − 1? | UMBRAL">
+<meta property="og:description" content="La varianza poblacional divide entre n y la cuasivarianza muestral entre n − 1. Cuándo usar cada una y por qué cambia el resultado.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/desviacion-tipica-n-o-n-menos-1.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/icon-512.png">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Desviación típica: ¿se divide entre n o entre n − 1?", "description": "La varianza poblacional divide entre n y la cuasivarianza muestral entre n − 1. Cuándo usar cada una y por qué cambia el resultado.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Desviación típica: ¿se divide entre n o entre n − 1?</h1>
+
+<p>Con los datos 2, 4 y 6, unos compañeros obtienen una desviación típica de 1,63 y otros de 2. Los dos cálculos pueden estar bien: depende de si se divide entre <span class="math">n</span> o entre <span class="math">n − 1</span>.</p>
+<h2>Las dos fórmulas</h2>
+<p>La media es 4 y la suma de cuadrados de las desviaciones es <span class="math">(−2)² + 0² + 2² = 8</span>.</p>
+<ul><li><strong>Varianza (dividiendo entre n):</strong> <span class="math">σ² = 8/3 ≈ 2,67</span>, así que <span class="math">σ ≈ 1,63</span>. Describe los datos que tienes cuando son toda la población.</li>
+<li><strong>Cuasivarianza o varianza muestral (dividiendo entre n − 1):</strong> <span class="math">s² = 8/2 = 4</span>, así que <span class="math">s = 2</span>. Se usa para estimar la varianza de la población a partir de una muestra.</li></ul>
+<h2>Por qué n − 1</h2>
+<p>Las desviaciones se miden respecto a la media de la propia muestra, que está siempre «en el centro» de esos datos. Por eso tienden a salir algo más pequeñas que respecto a la media real de la población. Dividir entre <span class="math">n − 1</span> corrige ese sesgo.</p>
+<div class="note"><strong>Regla práctica:</strong> si vas a hacer inferencia (intervalos de confianza, contrastes con la t de Student), usa <span class="math">s</span>, con <span class="math">n − 1</span>. Si solo describes un conjunto de datos completo, usa <span class="math">σ</span>, con <span class="math">n</span>.</div>
+<h2>Cómo evitarlo</h2>
+<ul><li>Fíjate en la notación del enunciado y de tu calculadora: suelen aparecer como σ<sub>n</sub> y σ<sub>n−1</sub> (o s<sub>x</sub>).</li>
+<li>Con muestras grandes la diferencia es pequeña; con muestras de 5 o 10 datos, no.</li></ul>
+
+<h2>Otros errores de Estadística</h2><ul><li><a href="probabilidad-condicionada-al-reves.html">P(A|B) no es P(B|A): el error de la probabilidad condicionada</a></li><li><a href="que-es-el-p-valor.html">El p-valor no es la probabilidad de que H₀ sea cierta</a></li><li><a href="independientes-o-incompatibles.html">Sucesos independientes no es lo mismo que incompatibles</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/estadistica.html">Estadística</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/id6837676410">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/JTySGGSJ">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/id6837676410">App Store</a><br><a href="https://testflight.apple.com/join/JTySGGSJ">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

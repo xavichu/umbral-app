@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integración por partes: cómo elegir u sin dar vueltas | UMBRAL</title>
+<meta name="description" content="Si eliges mal u y dv, la integral se complica. La regla ALPES para elegir bien, con ejemplos resueltos de x·eˣ y ln x.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/integracion-por-partes.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Integración por partes: cómo elegir u sin dar vueltas | UMBRAL">
+<meta property="og:description" content="Si eliges mal u y dv, la integral se complica. La regla ALPES para elegir bien, con ejemplos resueltos de x·eˣ y ln x.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/integracion-por-partes.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/icon-512.png">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Integración por partes: cómo elegir u sin dar vueltas", "description": "Si eliges mal u y dv, la integral se complica. La regla ALPES para elegir bien, con ejemplos resueltos de x·eˣ y ln x.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Integración por partes: cómo elegir u sin dar vueltas</h1>
+
+<p>La fórmula de la integración por partes es sencilla, pero el error está en el reparto: si eliges mal quién es <span class="math">u</span>, la integral que queda es más difícil que la original.</p>
+<div class="note"><span class="math">∫ u dv = u·v − ∫ v du</span></div>
+<h2>Elegir mal y elegir bien</h2>
+<p>En <span class="math">∫ x eˣ dx</span>:</p>
+<ul><li><strong>Bien:</strong> <span class="math">u = x</span>, <span class="math">dv = eˣ dx</span>. Entonces <span class="math">du = dx</span>, <span class="math">v = eˣ</span> y queda <span class="math">x eˣ − ∫ eˣ dx = x eˣ − eˣ + C</span>.</li>
+<li><strong>Mal:</strong> <span class="math">u = eˣ</span>, <span class="math">dv = x dx</span>. Queda <span class="math">(x²/2)eˣ − ∫ (x²/2)eˣ dx</span>: el polinomio ha subido de grado.</li></ul>
+<h2>La regla ALPES</h2>
+<p>Elige como <span class="math">u</span> la función que aparezca antes en esta lista: <strong>A</strong>rcos (arcsen, arctg), <strong>L</strong>ogaritmos, <strong>P</strong>olinomios, <strong>E</strong>xponenciales, <strong>S</strong>enos y cosenos. La idea es derivar lo que se simplifica al derivar.</p>
+<p>Por eso en <span class="math">∫ ln x dx</span> se toma <span class="math">u = ln x</span> y <span class="math">dv = dx</span>: <span class="math">x ln x − ∫ x · (1/x) dx = x ln x − x + C</span>.</p>
+<h2>Cómo evitarlo</h2>
+<ul><li>Si tras aplicar partes la integral nueva parece peor, vuelve atrás y cambia el reparto.</li>
+<li>Comprueba el resultado derivándolo.</li></ul>
+
+<h2>Otros errores de Matemáticas II y PAU</h2><ul><li><a href="uno-elevado-a-infinito.html">Por qué 1^∞ no vale 1: la indeterminación del número e</a></li><li><a href="regla-de-la-cadena.html">Regla de la cadena: el error de olvidar la derivada de dentro</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/matematicas-ii-pau.html">Matemáticas II y PAU</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/id6837676410">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/JTySGGSJ">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/id6837676410">App Store</a><br><a href="https://testflight.apple.com/join/JTySGGSJ">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

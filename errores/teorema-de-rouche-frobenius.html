@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rouché-Frobenius: determinante nulo no significa «sin solución» | UMBRAL</title>
+<meta name="description" content="Si el determinante de un sistema es 0, el sistema puede no tener solución o tener infinitas. Cómo decidirlo comparando rangos.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/teorema-de-rouche-frobenius.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rouché-Frobenius: determinante nulo no significa «sin solución» | UMBRAL">
+<meta property="og:description" content="Si el determinante de un sistema es 0, el sistema puede no tener solución o tener infinitas. Cómo decidirlo comparando rangos.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/teorema-de-rouche-frobenius.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/icon-512.png">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rouché-Frobenius: determinante nulo no significa «sin solución»", "description": "Si el determinante de un sistema es 0, el sistema puede no tener solución o tener infinitas. Cómo decidirlo comparando rangos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Rouché-Frobenius: determinante nulo no significa «sin solución»</h1>
+
+<p>En la discusión de sistemas, un error muy extendido es concluir «<span class="math">det A = 0</span>, luego el sistema no tiene solución». Un determinante nulo solo dice que el sistema no tiene solución única.</p>
+<h2>El teorema</h2>
+<p>Sea <span class="math">A</span> la matriz de coeficientes, <span class="math">A*</span> la ampliada y <span class="math">n</span> el número de incógnitas.</p>
+<div class="note"><ul style="margin:0"><li><span class="math">rg A = rg A* = n</span>: sistema compatible determinado (una solución).</li>
+<li><span class="math">rg A = rg A* &lt; n</span>: compatible indeterminado (infinitas soluciones, con <span class="math">n − rg A</span> parámetros).</li>
+<li><span class="math">rg A ≠ rg A*</span>: incompatible (sin solución).</li></ul></div>
+<h2>Dos sistemas con el mismo determinante</h2>
+<ul><li><span class="math">x + y = 2</span>, <span class="math">2x + 2y = 5</span>: <span class="math">rg A = 1</span> y <span class="math">rg A* = 2</span>. Incompatible: son dos rectas paralelas.</li>
+<li><span class="math">x + y = 2</span>, <span class="math">2x + 2y = 4</span>: <span class="math">rg A = rg A* = 1 &lt; 2</span>. Compatible indeterminado: la misma recta, con soluciones <span class="math">(λ, 2 − λ)</span>.</li></ul>
+<p>En los dos, <span class="math">det A = 0</span>. Lo que decide es la ampliada.</p>
+<h2>Cómo evitarlo</h2>
+<ul><li>Cuando el determinante se anule para un valor del parámetro, sustituye ese valor y calcula los dos rangos.</li>
+<li>Nunca cierres la discusión sin mirar la matriz ampliada.</li></ul>
+
+<h2>Otros errores de Álgebra lineal</h2><ul><li><a href="producto-de-matrices-no-conmutativo.html">AB ≠ BA: el producto de matrices no es conmutativo</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/algebra-lineal.html">Álgebra lineal</a>.</p>
+<div class="btns"><a class="btn primary" href="https://testflight.apple.com/join/JTySGGSJ">Probarla gratis en la beta</a><a class="btn secondary" href="https://apps.apple.com/es/app/id6837676410">Ver UMBRAL en el App Store</a></div><p class="small">Esta materia está ahora en la beta pública (TestFlight), con todo desbloqueado y gratis. Instala antes TestFlight desde el App Store y abre el enlace desde el iPhone o el iPad. Muy pronto estará también en la versión del App Store.</p>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/id6837676410">App Store</a><br><a href="https://testflight.apple.com/join/JTySGGSJ">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>
