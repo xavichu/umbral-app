@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB ≠ BA: el producto de matrices no es conmutativo | UMBRAL</title>
+<meta name="description" content="Con matrices, el orden importa: AB y BA suelen ser distintas, (A + B)² no es A² + 2AB + B² y det(A + B) no es det A + det B.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/producto-de-matrices-no-conmutativo.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AB ≠ BA: el producto de matrices no es conmutativo | UMBRAL">
+<meta property="og:description" content="Con matrices, el orden importa: AB y BA suelen ser distintas, (A + B)² no es A² + 2AB + B² y det(A + B) no es det A + det B.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/producto-de-matrices-no-conmutativo.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/icon-512.png">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AB ≠ BA: el producto de matrices no es conmutativo", "description": "Con matrices, el orden importa: AB y BA suelen ser distintas, (A + B)² no es A² + 2AB + B² y det(A + B) no es det A + det B.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>AB ≠ BA: el producto de matrices no es conmutativo</h1>
+
+<p>Con números, <span class="math">3·5 = 5·3</span>. Con matrices no: <span class="math">AB</span> y <span class="math">BA</span> suelen ser distintas, y muchas fórmulas que se usan sin pensar dejan de valer.</p>
+<h2>Un ejemplo de 2 × 2</h2>
+<p>Sean <span class="math">A = [[1, 1], [0, 1]]</span> y <span class="math">B = [[1, 0], [1, 1]]</span>. Entonces <span class="math">AB = [[2, 1], [1, 1]]</span>, pero <span class="math">BA = [[1, 1], [1, 2]]</span>. Son distintas.</p>
+<h2>Fórmulas que cambian</h2>
+<ul><li><span class="math">(A + B)² = A² + AB + BA + B²</span>. Solo es <span class="math">A² + 2AB + B²</span> si <span class="math">AB = BA</span>.</li>
+<li><span class="math">(AB)⁻¹ = B⁻¹A⁻¹</span>: al invertir se cambia el orden. Lo mismo con la traspuesta: <span class="math">(AB)ᵀ = BᵀAᵀ</span>.</li>
+<li>De <span class="math">AX = B</span> se despeja <span class="math">X = A⁻¹B</span> (multiplicando por la izquierda), no <span class="math">BA⁻¹</span>.</li></ul>
+<h2>Y el determinante</h2>
+<p>El determinante sí respeta el producto, <span class="math">det(AB) = det A · det B</span>, pero no la suma. Con las matrices de antes, <span class="math">det(A + B) = det [[2, 1], [1, 2]] = 3</span>, mientras que <span class="math">det A + det B = 2</span>. Además, para una matriz <span class="math">n × n</span>, <span class="math">det(kA) = kⁿ det A</span>.</p>
+<div class="note"><strong>Regla:</strong> al operar con matrices, conserva el orden de los factores y multiplica siempre por el mismo lado en los dos miembros.</div>
+
+<h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/algebra-lineal.html">Álgebra lineal</a>.</p>
+<div class="btns"><a class="btn primary" href="https://testflight.apple.com/join/JTySGGSJ">Probarla gratis en la beta</a><a class="btn secondary" href="https://apps.apple.com/es/app/id6837676410">Ver UMBRAL en el App Store</a></div><p class="small">Esta materia está ahora en la beta pública (TestFlight), con todo desbloqueado y gratis. Instala antes TestFlight desde el App Store y abre el enlace desde el iPhone o el iPad. Muy pronto estará también en la versión del App Store.</p>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/id6837676410">App Store</a><br><a href="https://testflight.apple.com/join/JTySGGSJ">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>
