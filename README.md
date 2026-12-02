@@ -5,6 +5,7 @@
 - Web: https://xavichu.github.io/umbral-app/
 - App Store: https://apps.apple.com/app/id6837676410
 - Soporte: https://xavichu.github.io/umbral-app/soporte.html · Privacidad: https://xavichu.github.io/umbral-app/privacidad.html
+- Foro de usuarios y probadores: [Discussions](https://github.com/xavichu/umbral-app/discussions)
 
 <p align="center">
   <img src="img/iphone-1-hoy.jpg" width="240" alt="Pantalla Hoy: sesión del día, repasos y comprobaciones">
