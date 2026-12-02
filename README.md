@@ -6,6 +6,24 @@
 - App Store: https://apps.apple.com/app/id6837676410
 - Soporte: https://xavichu.github.io/umbral-app/soporte.html · Privacidad: https://xavichu.github.io/umbral-app/privacidad.html
 
+<p align="center">
+  <img src="img/iphone-1-hoy.jpg" width="240" alt="Pantalla Hoy: sesión del día, repasos y comprobaciones">
+  <img src="img/iphone-2-mapa.jpg" width="240" alt="Mapa de la materia: unidades y sus dependencias">
+  <img src="img/iphone-3-progreso.jpg" width="240" alt="Progreso: resolución sin ayuda y temas dominados">
+</p>
+
+## Qué hace distinto
+
+- **Pistas de menos a más**: primero una pista, luego otra forma de verlo, un ejemplo parecido y, si hace falta, un paso resuelto. Nunca la solución de golpe.
+- **Te dice por qué te has equivocado**: reconoce cientos de errores típicos clasificados por materia y te explica el tuyo.
+- **Repasa cuando estás a punto de olvidar**: al día siguiente, a los tres días, a la semana y al mes.
+- **Privacidad**: sin cuentas, sin anuncios y sin seguimiento; funciona sin conexión y tus datos se quedan en tu dispositivo.
+
+## Pruébala
+
+- [Descárgala en el App Store](https://apps.apple.com/app/id6837676410). Las materias de ESO y Bachillerato son gratuitas y completas.
+- [Beta pública en TestFlight](https://testflight.apple.com/join/JTySGGSJ), con todas las materias desbloqueadas.
+
 ## Materias
 
 - [Razonamiento proporcional](https://xavichu.github.io/umbral-app/materias/proporcionalidad.html) — Proporcionalidad, porcentajes y escalas con pistas (1.º y 2.º de ESO)
