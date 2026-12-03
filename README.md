@@ -3,7 +3,7 @@
 **UMBRAL** es un tutor adaptativo en español: te guía con pistas de menos a más, reconoce el error concreto que has cometido, te lo explica y repasa contigo antes de que lo olvides. De la ESO a la universidad y las oposiciones.
 
 - Web: https://xavichu.github.io/umbral-app/
-- App Store: https://apps.apple.com/app/id6837676410
+- App Store: https://apps.apple.com/app/apple-store/id6837676410?pt=129671301&ct=github&mt=8
 - Soporte: https://xavichu.github.io/umbral-app/soporte.html · Privacidad: https://xavichu.github.io/umbral-app/privacidad.html
 - Foro de usuarios y probadores: [Discussions](https://github.com/xavichu/umbral-app/discussions)
 
@@ -22,8 +22,8 @@
 
 ## Pruébala
 
-- [Descárgala en el App Store](https://apps.apple.com/app/id6837676410). Las materias de ESO y Bachillerato son gratuitas y completas.
-- [Beta pública en TestFlight](https://testflight.apple.com/join/JTySGGSJ), con todas las materias desbloqueadas.
+- [Descárgala en el App Store](https://apps.apple.com/app/apple-store/id6837676410?pt=129671301&ct=github&mt=8). Las materias de ESO y Bachillerato son gratuitas y completas.
+- [Beta pública en TestFlight](https://testflight.apple.com/join/3ZCqRpR1), con todas las materias desbloqueadas.
 
 ## Materias
 
