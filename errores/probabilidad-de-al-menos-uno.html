@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probabilidad de «al menos uno»: usa el suceso contrario, no sumes | UMBRAL</title>
+<meta name="description" content="Por qué la probabilidad de sacar al menos un seis en tres tiradas no es 3/6, y cómo calcularla en una línea con el complementario.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/probabilidad-de-al-menos-uno.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Probabilidad de «al menos uno»: usa el suceso contrario, no sumes | UMBRAL">
+<meta property="og:description" content="Por qué la probabilidad de sacar al menos un seis en tres tiradas no es 3/6, y cómo calcularla en una línea con el complementario.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/probabilidad-de-al-menos-uno.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Probabilidad de «al menos uno»: usa el suceso contrario, no sumes", "description": "Por qué la probabilidad de sacar al menos un seis en tres tiradas no es 3/6, y cómo calcularla en una línea con el complementario.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-08", "dateModified": "2026-12-08"}</script>
+<script data-goatcounter="https://umbral-app.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Probabilidad de «al menos uno»: usa el suceso contrario, no sumes</h1>
+
+<p>¿Cuál es la probabilidad de sacar al menos un seis al tirar un dado tres veces? La respuesta rápida es <span class="math">1/6 + 1/6 + 1/6 = 1/2</span>. Es falsa: la probabilidad correcta es <span class="math">91/216 ≈ 0,421</span>.</p>
+<h2>Por qué no se puede sumar</h2>
+<p>Los sucesos «seis en la primera», «seis en la segunda» y «seis en la tercera» no son incompatibles: pueden ocurrir a la vez. Al sumar, los casos con dos o tres seises se cuentan varias veces. Con seis tiradas el método llevaría a <span class="math">6/6 = 1</span>, como si sacar algún seis fuera seguro, y con siete tiradas daría más de 1, que es imposible.</p>
+<h2>El suceso contrario</h2>
+<p>Lo contrario de «al menos un seis» es «ningún seis». En cada tirada no sale seis con probabilidad <span class="math">5/6</span>, y las tiradas son independientes:</p>
+<p><span class="math">P(ningún seis) = (5/6)³ = 125/216</span>, así que <span class="math">P(al menos uno) = 1 − 125/216 = 91/216 ≈ 0,421</span>.</p>
+<div class="note"><strong>Regla:</strong> <span class="math">P(al menos uno) = 1 − P(ninguno)</span>. Con <span class="math">n</span> repeticiones independientes de probabilidad <span class="math">p</span>: <span class="math">1 − (1 − p)ⁿ</span>.</div>
+<h2>Comprobación</h2>
+<p>El resultado tiene que estar entre 0 y 1 y crecer con <span class="math">n</span> sin llegar nunca a 1. Con seis tiradas: <span class="math">1 − (5/6)⁶ ≈ 0,665</span>, no 1.</p>
+<h2>Cómo evitarlo</h2>
+<ul><li>Cuando leas «al menos uno», «alguno» o «como mínimo uno», piensa primero en el contrario.</li>
+<li>Solo puedes sumar probabilidades de sucesos incompatibles; si pueden ocurrir a la vez, resta la intersección o usa el complementario.</li>
+<li>En una binomial, <span class="math">P(X ≥ 1) = 1 − P(X = 0)</span>.</li></ul>
+
+<h2>Otros errores de Estadística</h2><ul><li><a href="probabilidad-condicionada-al-reves.html">P(A|B) no es P(B|A): el error de la probabilidad condicionada</a></li><li><a href="que-es-el-p-valor.html">El p-valor no es la probabilidad de que H₀ sea cierta</a></li><li><a href="desviacion-tipica-n-o-n-menos-1.html">Desviación típica: ¿se divide entre n o entre n − 1?</a></li><li><a href="independientes-o-incompatibles.html">Sucesos independientes no es lo mismo que incompatibles</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/estadistica.html">Estadística</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/3ZCqRpR1">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">App Store</a><br><a href="https://testflight.apple.com/join/3ZCqRpR1">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a><br><a href="https://github.com/xavichu/umbral-app/discussions">Foro de usuarios</a><br><a href="../prensa.html">Prensa</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

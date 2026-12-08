@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tipo de interés real: no restes la inflación, usa la ecuación de Fisher | UMBRAL</title>
+<meta name="description" content="Por qué un 5 % de interés con un 3 % de inflación no da un 2 % real, cómo se calcula el tipo real con la ecuación de Fisher y cuándo la resta es solo una aproximación.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/tipo-de-interes-real-fisher.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tipo de interés real: no restes la inflación, usa la ecuación de Fisher | UMBRAL">
+<meta property="og:description" content="Por qué un 5 % de interés con un 3 % de inflación no da un 2 % real, cómo se calcula el tipo real con la ecuación de Fisher y cuándo la resta es solo una aproximación.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/tipo-de-interes-real-fisher.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tipo de interés real: no restes la inflación, usa la ecuación de Fisher", "description": "Por qué un 5 % de interés con un 3 % de inflación no da un 2 % real, cómo se calcula el tipo real con la ecuación de Fisher y cuándo la resta es solo una aproximación.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-08", "dateModified": "2026-12-08"}</script>
+<script data-goatcounter="https://umbral-app.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Tipo de interés real: no restes la inflación, usa la ecuación de Fisher</h1>
+
+<p>Un depósito paga un 5 % anual y la inflación es del 3 %. La respuesta habitual es que el tipo real es <span class="math">5 % − 3 % = 2 %</span>. Es una aproximación; el valor exacto es <span class="math">1,94 %</span>.</p>
+<h2>Por qué</h2>
+<p>Con 1000 € al 5 % tienes 1050 € dentro de un año. Lo que hoy cuesta 1000 € costará 1030 €. Tu poder de compra ha crecido en la proporción <span class="math">1050 / 1030 ≈ 1,0194</span>: un 1,94 %, no un 2 %. La inflación no se resta del tipo: divide el capital final.</p>
+<div class="note"><strong>Regla (ecuación de Fisher):</strong> <span class="math">1 + i = (1 + r)(1 + π)</span>, así que <span class="math">r = (1 + i)/(1 + π) − 1</span>, donde <span class="math">i</span> es el tipo nominal, <span class="math">π</span> la inflación y <span class="math">r</span> el tipo real.</div>
+<h2>Cuándo importa la diferencia</h2>
+<p>Con tipos bajos, <span class="math">r ≈ i − π</span> se acerca mucho. Con tipos altos, no: con un 30 % de interés y un 25 % de inflación, la resta da un 5 %, pero <span class="math">1,30/1,25 − 1 = 4 %</span>. En un examen que pide el tipo real, la resta suele contar como error.</p>
+<h2>Comprobación</h2>
+<p>Multiplica: <span class="math">1,0194 · 1,03 ≈ 1,05</span>. Si al recomponer no vuelves al tipo nominal, algo falla.</p>
+<h2>Cómo evitarlo</h2>
+<ul><li>Trabaja con factores (<span class="math">1 + tipo</span>) y multiplica o divide, igual que con los porcentajes encadenados.</li>
+<li>Usa la resta solo si el enunciado pide expresamente una aproximación.</li></ul>
+
+<h2>Otros errores de Matemáticas financieras</h2><ul><li><a href="tin-y-tae.html">TIN y TAE no son lo mismo: cómo pasar de uno a otro</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/matematicas-financieras.html">Matemáticas financieras</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/3ZCqRpR1">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">App Store</a><br><a href="https://testflight.apple.com/join/3ZCqRpR1">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a><br><a href="https://github.com/xavichu/umbral-app/discussions">Foro de usuarios</a><br><a href="../prensa.html">Prensa</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

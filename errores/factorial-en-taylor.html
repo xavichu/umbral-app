@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polinomio de Taylor: no olvides dividir entre n! | UMBRAL</title>
+<meta name="description" content="Por qué cada término del polinomio de Taylor lleva un factorial en el denominador, un ejemplo numérico con eˣ y sen x, y cómo comprobar tu desarrollo.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/factorial-en-taylor.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Polinomio de Taylor: no olvides dividir entre n! | UMBRAL">
+<meta property="og:description" content="Por qué cada término del polinomio de Taylor lleva un factorial en el denominador, un ejemplo numérico con eˣ y sen x, y cómo comprobar tu desarrollo.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/factorial-en-taylor.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Polinomio de Taylor: no olvides dividir entre n!", "description": "Por qué cada término del polinomio de Taylor lleva un factorial en el denominador, un ejemplo numérico con eˣ y sen x, y cómo comprobar tu desarrollo.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-08", "dateModified": "2026-12-08"}</script>
+<script data-goatcounter="https://umbral-app.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Polinomio de Taylor: no olvides dividir entre n!</h1>
+
+<p>Al escribir un polinomio de Taylor de memoria es muy fácil poner <span class="math">eˣ ≈ 1 + x + x² + x³</span>. Parece razonable, porque todas las derivadas de <span class="math">eˣ</span> valen 1 en el origen, pero falta dividir cada término entre su factorial.</p>
+<h2>La fórmula</h2>
+<div class="note"><strong>Regla:</strong> el término de grado <span class="math">n</span> es <span class="math">f⁽ⁿ⁾(a) · (x − a)ⁿ / n!</span>. El coeficiente no es la derivada, sino la derivada dividida entre <span class="math">n!</span>.</div>
+<p>Por eso <span class="math">eˣ ≈ 1 + x + x²/2 + x³/6</span> (porque <span class="math">2! = 2</span> y <span class="math">3! = 6</span>) y <span class="math">sen x ≈ x − x³/6 + x⁵/120</span>.</p>
+<h2>Un ejemplo numérico</h2>
+<p>Con <span class="math">x = 0,5</span>, el valor exacto es <span class="math">e<sup>0,5</sup> ≈ 1,64872</span>.</p>
+<ul><li>Con factoriales: <span class="math">1 + 0,5 + 0,125 + 0,02083 ≈ 1,64583</span>. Muy cerca.</li>
+<li>Sin factoriales: <span class="math">1 + 0,5 + 0,25 + 0,125 = 1,875</span>. Un error de más del 13 %.</li></ul>
+<p>Con <span class="math">sen 0,1 ≈ 0,0998334</span> pasa lo mismo: <span class="math">0,1 − 0,1³/6 ≈ 0,0998333</span> acierta seis cifras, mientras que <span class="math">0,1 − 0,1³/3 ≈ 0,0996667</span> ya falla en la cuarta.</p>
+<h2>Por qué aparece el factorial</h2>
+<p>El polinomio se construye para que sus derivadas en <span class="math">a</span> coincidan con las de <span class="math">f</span>. Al derivar <span class="math">n</span> veces <span class="math">xⁿ</span> sale <span class="math">n!</span>, así que hay que dividir entre <span class="math">n!</span> para que quede exactamente <span class="math">f⁽ⁿ⁾(a)</span>.</p>
+<h2>Comprobación</h2>
+<p>Deriva tu polinomio <span class="math">n</span> veces y evalúa en <span class="math">a</span>: tiene que salir <span class="math">f⁽ⁿ⁾(a)</span>. Si con <span class="math">x³</span> te sale 6 cuando la derivada tercera vale 1, te falta el <span class="math">3!</span>.</p>
+<h2>Cómo evitarlo</h2>
+<ul><li>Haz una tabla con tres columnas: <span class="math">n</span>, <span class="math">f⁽ⁿ⁾(a)</span> y <span class="math">f⁽ⁿ⁾(a)/n!</span>, y escribe el polinomio con la última.</li>
+<li>Recuerda los desarrollos de <span class="math">eˣ</span>, <span class="math">sen x</span> y <span class="math">cos x</span> con sus factoriales: sirven de modelo para los demás.</li></ul>
+
+<h2>Otros errores de Cálculo I</h2><ul><li><a href="regla-de-lhopital-mal-aplicada.html">La regla de L&#x27;Hôpital solo vale para 0/0 e ∞/∞</a></li><li><a href="integral-de-1-entre-x.html">La integral de 1/x es ln|x|: no olvides el valor absoluto</a></li><li><a href="continua-no-implica-derivable.html">Continua no implica derivable: el ejemplo de |x|</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/calculo-i.html">Cálculo I</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/3ZCqRpR1">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">App Store</a><br><a href="https://testflight.apple.com/join/3ZCqRpR1">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a><br><a href="https://github.com/xavichu/umbral-app/discussions">Foro de usuarios</a><br><a href="../prensa.html">Prensa</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

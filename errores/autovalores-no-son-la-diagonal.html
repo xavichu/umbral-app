@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Los valores propios no son los números de la diagonal | UMBRAL</title>
+<meta name="description" content="Leer los autovalores en la diagonal solo vale para matrices triangulares o diagonales. Cómo calcularlos con el polinomio característico y comprobarlos con la traza y el determinante.">
+<link rel="canonical" href="https://xavichu.github.io/umbral-app/errores/autovalores-no-son-la-diagonal.html">
+<meta name="apple-itunes-app" content="app-id=6837676410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Los valores propios no son los números de la diagonal | UMBRAL">
+<meta property="og:description" content="Leer los autovalores en la diagonal solo vale para matrices triangulares o diagonales. Cómo calcularlos con el polinomio característico y comprobarlos con la traza y el determinante.">
+<meta property="og:url" content="https://xavichu.github.io/umbral-app/errores/autovalores-no-son-la-diagonal.html">
+<meta property="og:image" content="https://xavichu.github.io/umbral-app/img/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Los valores propios no son los números de la diagonal", "description": "Leer los autovalores en la diagonal solo vale para matrices triangulares o diagonales. Cómo calcularlos con el polinomio característico y comprobarlos con la traza y el determinante.", "inLanguage": "es", "author": {"@type": "Person", "name": "Javier González Uclés"}, "datePublished": "2026-12-08", "dateModified": "2026-12-08"}</script>
+<script data-goatcounter="https://umbral-app.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-180.png" alt="">UMBRAL</a>
+<nav class="main"><a href="../index.html#materias">Materias</a><a href="../errores/index.html">Errores típicos</a><a href="../soporte.html">Soporte</a></nav>
+</div></header>
+<main class="wrap">
+
+<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="index.html">Errores típicos</a></p>
+<article>
+<h1>Los valores propios no son los números de la diagonal</h1>
+
+<p>Ante la matriz <span class="math">A = [[1, 2], [3, 2]]</span>, muchos responden que sus valores propios son 1 y 2, los números de la diagonal. Los valores propios reales son <span class="math">4</span> y <span class="math">−1</span>.</p>
+<h2>Cuándo se leen en la diagonal</h2>
+<p>Solo si la matriz es <strong>triangular</strong> (o diagonal). Por ejemplo, <span class="math">[[1, 2], [0, 2]]</span> sí tiene valores propios 1 y 2, porque su polinomio característico es <span class="math">(1 − λ)(2 − λ)</span>. En cuanto hay algo distinto de cero a los dos lados de la diagonal, hay que calcular.</p>
+<h2>El cálculo correcto</h2>
+<p><span class="math">det(A − λI) = (1 − λ)(2 − λ) − 2·3 = λ² − 3λ − 4 = (λ − 4)(λ + 1)</span>, así que <span class="math">λ = 4</span> y <span class="math">λ = −1</span>.</p>
+<div class="note"><strong>Regla:</strong> los valores propios son las raíces de <span class="math">det(A − λI) = 0</span>. Solo en una matriz triangular coinciden con la diagonal.</div>
+<h2>Comprobación</h2>
+<ul><li>La suma de los valores propios es la traza: <span class="math">4 + (−1) = 3 = 1 + 2</span>.</li>
+<li>Su producto es el determinante: <span class="math">4 · (−1) = −4 = 1·2 − 2·3</span>.</li>
+<li>Con un vector propio: <span class="math">A·(2, 3) = (8, 12) = 4·(2, 3)</span> y <span class="math">A·(1, −1) = (−1, 1) = −1·(1, −1)</span>.</li></ul>
+<p>Fíjate en que la traza coincide aunque leas la diagonal (1 + 2 = 3), pero el determinante no (1 · 2 = 2 ≠ −4): por eso conviene comprobar las dos cosas.</p>
+<h2>Cómo evitarlo</h2>
+<ul><li>Antes de leer la diagonal, mira si la matriz es triangular.</li>
+<li>Escalonar la matriz cambia sus valores propios: no sirve para hallarlos.</li></ul>
+
+<h2>Otros errores de Álgebra lineal</h2><ul><li><a href="producto-de-matrices-no-conmutativo.html">AB ≠ BA: el producto de matrices no es conmutativo</a></li><li><a href="teorema-de-rouche-frobenius.html">Rouché-Frobenius: determinante nulo no significa «sin solución»</a></li></ul><h2>Practícalo con UMBRAL</h2>
+<p>UMBRAL reconoce este error cuando lo cometes, te lo explica y te propone un ejercicio parecido para comprobar que lo has entendido. Está en la materia <a href="../materias/algebra-lineal.html">Álgebra lineal</a>.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">Descargar en el App Store</a><a class="btn secondary" href="https://testflight.apple.com/join/3ZCqRpR1">Probar la beta con todo desbloqueado</a></div>
+</article>
+
+</main>
+<footer><div class="wrap cols">
+<div><strong>UMBRAL – Tutor</strong><br>Comprende con ayuda. Avanza por ti mismo.</div>
+<div><a href="https://apps.apple.com/es/app/apple-store/id6837676410?pt=129671301&amp;ct=web-errores&amp;mt=8">App Store</a><br><a href="https://testflight.apple.com/join/3ZCqRpR1">Beta gratuita (TestFlight)</a></div>
+<div><a href="../privacidad.html">Privacidad</a><br><a href="../soporte.html">Soporte</a><br><a href="https://github.com/xavichu/umbral-app/discussions">Foro de usuarios</a><br><a href="../prensa.html">Prensa</a></div>
+<div>© 2026 Javier González Uclés<br><a href="mailto:appsupportxav@gmail.com">appsupportxav@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

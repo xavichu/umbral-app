@@ -67,6 +67,13 @@
 - [Rouché-Frobenius: determinante nulo no significa «sin solución»](https://xavichu.github.io/umbral-app/errores/teorema-de-rouche-frobenius.html)
 - [Integración por partes: cómo elegir u sin dar vueltas](https://xavichu.github.io/umbral-app/errores/integracion-por-partes.html)
 - [Raíz doble en la ecuación característica: falta multiplicar por x](https://xavichu.github.io/umbral-app/errores/raiz-doble-ecuacion-caracteristica.html)
+- [Polinomio de Taylor: no olvides dividir entre n!](https://xavichu.github.io/umbral-app/errores/factorial-en-taylor.html)
+- [Probabilidad de «al menos uno»: usa el suceso contrario, no sumes](https://xavichu.github.io/umbral-app/errores/probabilidad-de-al-menos-uno.html)
+- [Los valores propios no son los números de la diagonal](https://xavichu.github.io/umbral-app/errores/autovalores-no-son-la-diagonal.html)
+- [Tipo de interés real: no restes la inflación, usa la ecuación de Fisher](https://xavichu.github.io/umbral-app/errores/tipo-de-interes-real-fisher.html)
+- [Monopolio: el óptimo es IMg = CMg, no P = CMg](https://xavichu.github.io/umbral-app/errores/monopolio-ingreso-marginal-igual-coste-marginal.html)
+- [|kA| no es k|A|: el determinante de una matriz multiplicada por un número](https://xavichu.github.io/umbral-app/errores/determinante-de-k-por-a.html)
+- [(−3)² = 9 pero −3² = −9: potencias de números negativos](https://xavichu.github.io/umbral-app/errores/potencia-de-un-numero-negativo.html)
 
 ## Contenido abierto
 
